@@ -1,0 +1,9 @@
+# Cloudflare Pages : JSON toujours revalidé, images et code mis en cache.
+/data/*
+  Cache-Control: no-cache
+/images/*
+  Cache-Control: public, max-age=86400
+/css/*
+  Cache-Control: public, max-age=3600
+/js/*
+  Cache-Control: public, max-age=3600

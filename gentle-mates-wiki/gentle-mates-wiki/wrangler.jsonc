@@ -1,0 +1,10 @@
+{
+  // Site 100 % statique : Cloudflare Workers + Static Assets, aucun code serveur (pas de "main").
+  // "name" doit être IDENTIQUE au nom du Worker affiché dans le tableau de bord Cloudflare.
+  "name": "gentle-mates-wiki",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    // Racine du projet. Ce qui n'est pas public est exclu par le fichier .assetsignore.
+    "directory": "."
+  }
+}
