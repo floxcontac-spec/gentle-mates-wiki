@@ -1,0 +1,41 @@
+// Chargement des données (data/*.json) puis des scripts du site, dans l'ordre.
+// Les JSON sont exposés en variables globales sous les noms utilisés par le code historique.
+(function(){
+  var FILES=["site","persons","games","matches","news","videos","media","club","sponsors","logos","flags","timeline"];
+  var SCRIPTS=["logos","state","core","games","players","sources","palmares","calendar","gallery","timeline","media","pages","players-list","router","search","init"];
+  var fail=function(msg){
+    var a=document.getElementById("app");
+    if(a)a.innerHTML='<div class="warn"><b>Le site n’a pas pu charger ses données.</b><p>'+msg+'</p><p>Si vous ouvrez le fichier directement (file://), lancez un serveur local : <code>python3 -m http.server</code> puis ouvrez http://localhost:8000.</p></div>';
+    console.error(msg);
+  };
+  var get=function(f){
+    return fetch("data/"+f+".json",{cache:"no-cache"}).then(function(r){
+      if(!r.ok)throw new Error("data/"+f+".json : HTTP "+r.status);
+      return r.json();
+    }).catch(function(e){throw new Error("data/"+f+".json : "+e.message)});
+  };
+  Promise.all(FILES.map(get)).then(function(D){
+    var d={};FILES.forEach(function(f,i){d[f]=D[i]});
+    var site=d.site,logos=d.logos;
+    Object.assign(window,{
+      SITE_ASSETS:site.assets,LOGO:site.assets.logo,LOGO2:site.assets.logo2,PICTO:site.assets.picto,
+      DONATE_URL:site.donate_url,YT_CHANNEL_ID:site.youtube_channel_id,FEATURED:site.featured,NAV:site.nav,
+      HERO:{W:site.hero.W,H:site.hero.H,layers:site.hero.layers,polys:site.hero.polys},HERO_IDS:site.hero.ids,
+      GMD:{persons:d.persons,games:d.games.data},
+      GAMES:d.games.games,FGCAT:d.games.fighting_games_category,FG:d.games.fighting_games_subgames,NOTES:d.games.notes,
+      MATCHES:d.matches.manual,LIQUIPEDIA_MATCHES:d.matches.auto,
+      NEWS:d.news,VIDEOS:d.videos,MEDIA:d.media,
+      SRC:d.club.sources,SRC_EXTRA:d.club.sources_extra,DIR:d.club.directors,
+      SP_NOW:d.sponsors.now,SP_OLD:d.sponsors.old,TLE:d.timeline,
+      FLAG:d.flags.svg,FLAGFR:d.flags.names_fr,
+      GLOGO:logos.games,GINV:logos.invert,GINV2:logos.invert2,SLOGO:logos.sponsors
+    });
+    var left=SCRIPTS.length;
+    SCRIPTS.forEach(function(n){
+      var s=document.createElement("script");
+      s.src="js/"+n+".js";s.async=false;
+      s.onerror=function(){fail("js/"+n+".js introuvable")};
+      document.body.appendChild(s);
+    });
+  }).catch(function(e){fail(e.message)});
+})();
