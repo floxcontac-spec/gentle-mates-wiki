@@ -1,5 +1,5 @@
 """Outils communs aux scripts d'automatisation (stdlib uniquement, sauf Pillow pour les images)."""
-import json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
+import gzip, json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 
@@ -40,11 +40,14 @@ def user_agent():
     return ua
 
 def http_get(url, headers=None, gap=2.0, timeout=30):
-    """GET avec délai minimal entre deux requêtes vers le même hôte (respect des limites d'API) et gzip."""
+    """GET avec délai minimal entre deux requêtes vers le même hôte (limites d'API) ; gzip exigé par Liquipedia."""
     _throttle(urllib.parse.urlparse(url).netloc, gap)
-    req = urllib.request.Request(url, headers={"Accept-Encoding": "identity", **(headers or {})})
+    req = urllib.request.Request(url, headers={"Accept-Encoding": "gzip", **(headers or {})})
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            data = r.read()
+            if r.headers.get("Content-Encoding", "").lower() == "gzip": data = gzip.decompress(data)
+            return data
     except urllib.error.HTTPError as e:
         if e.code == 429: sys.exit(f"429 (limite d'API atteinte) pour {url} : arrêt volontaire, réessayez plus tard.")
         raise
