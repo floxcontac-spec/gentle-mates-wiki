@@ -1,0 +1,67 @@
+{
+  "games": {
+    "age-of-empires-iv": "images/logos/games/age-of-empires-iv.png",
+    "call-of-duty-warzone": "images/logos/games/call-of-duty-warzone.png",
+    "fighting-games": "images/logos/games/fighting-games.png",
+    "counter-strike": "images/logos/games/counter-strike.png",
+    "fortnite": "images/logos/games/fortnite.png",
+    "league-of-legends": "images/logos/games/league-of-legends.png",
+    "call-of-duty": "images/logos/games/call-of-duty.png",
+    "rocket-league": "images/logos/games/rocket-league.png",
+    "teamfight-tactics": "images/logos/games/teamfight-tactics.png",
+    "valorant-game-changers": "images/logos/games/valorant-game-changers.png",
+    "valorant": "images/logos/games/valorant.png"
+  },
+  "invert": ["counter-strike", "call-of-duty-warzone"],
+  "invert2": ["rocket-league"],
+  "sponsors": {
+    "visa-premier": {
+      "file": "images/logos/sponsors/visa-premier.webp",
+      "bg": "#f2f2f2"
+    },
+    "volvic-juicy": {
+      "file": "images/logos/sponsors/volvic-juicy.webp",
+      "bg": "#f2f2f2"
+    },
+    "scuf": {
+      "file": "images/logos/sponsors/scuf.webp",
+      "bg": "#f2f2f2"
+    },
+    "lofi-girl": {
+      "file": "images/logos/sponsors/lofi-girl.webp",
+      "bg": "#f2f2f2"
+    },
+    "logitech-g": {
+      "file": "images/logos/sponsors/logitech-g.webp",
+      "bg": "#f2f2f2"
+    },
+    "fyzio": {
+      "file": "images/logos/sponsors/fyzio.webp",
+      "bg": "#f2f2f2"
+    },
+    "hellowork": {
+      "file": "images/logos/sponsors/hellowork.webp",
+      "bg": "#f2f2f2"
+    },
+    "aldi": {
+      "file": "images/logos/sponsors/aldi.webp",
+      "bg": "#f2f2f2"
+    },
+    "alpine": {
+      "file": "images/logos/sponsors/alpine.webp",
+      "bg": "#f2f2f2"
+    },
+    "deezer": {
+      "file": "images/logos/sponsors/deezer.webp",
+      "bg": "#f2f2f2"
+    },
+    "bitstack": {
+      "file": "images/logos/sponsors/bitstack.webp",
+      "bg": "#3d5cff"
+    },
+    "tcl": {
+      "file": "images/logos/sponsors/tcl.webp",
+      "bg": "#f2f2f2"
+    }
+  }
+}

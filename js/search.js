@@ -1,0 +1,20 @@
+// Recherche globale.
+const SEARCH=()=>{const o=[];
+PLAYERS.forEach(p=>o.push({ty:"Joueur",l:p.pseudo,s:(p.type=="coach"?(p.role||"Coach")+" · ":"")+p.games.join(", ")+(p.real?" · "+p.real:""),k:p.pseudo+" "+(p.real||"")+" "+p.games.join(" "),h:"#joueur/"+p.id,bt:p.type=="coach"?(p.role||"Coach").toUpperCase():"JOUEUR",bc:p.type=="coach"?"tc":p.status=="Ancien"?"tg":"tp",b:""}));
+GAMES.forEach(g=>o.push({ty:"Jeu",l:g[1],s:g[3]?"Ancien jeu":"",k:g[1],h:"#jeux/"+g[0],b:""}));
+o.push({ty:"Jeu",l:"2XKO",s:"Fighting Games",k:"2XKO fighting games jeux de combat",h:"#jeux/fighting-games/2xko",b:""});
+Object.entries(DATA).forEach(([slug,d])=>{if(slug=="2xko")return;["titles","results","awards"].forEach(k=>(d[k]||[]).forEach((t,i)=>{const aw=k=="awards";o.push({ty:"Tournoi",l:t.c+" ("+yr(t.d)+")",s:GN(slug)+" · "+(aw?"Distinction":t.p),k:t.c+" "+GN(slug)+" "+(aw?t.a:""),a:"openR('"+slug+"','"+k+"',"+i+")",b:""})}))});
+SP_NOW.concat(SP_OLD).forEach(x=>o.push({ty:"Sponsor",l:x[1],s:x[2],k:x[1]+" "+x[2],h:"#sponsors/"+x[0],b:SP_OLD.includes(x)?"Ancien":""}));
+Object.entries(DIR).forEach(([k,x])=>o.push({ty:"Dirigeant",l:x.pseudo,s:x.real,k:x.pseudo+" "+x.real,a:"openD('"+k+"')",b:""}));
+NAV.concat([["sources","Sources"],["mentions","Mentions légales"],["media","Média"],["don","Faire un don"],["confidentialite","Confidentialité"]]).forEach(n=>o.push({ty:"Page",l:n[1],s:"",k:n[1],h:"#"+n[0],b:""}));
+o.forEach(x=>x.n=nz(x.k+" "+x.l));return o};
+const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const TYO=["Joueur","Jeu","Tournoi","Sponsor","Dirigeant","Page"];var SIDX=null;
+function gsearch(raw){const v=nz(raw).trim();if(!v)return null;SIDX=SIDX||SEARCH();
+const sc=x=>{const l=nz(x.l);return l==v?0:l.startsWith(v)?1:x.n.split(/\s+/).some(w=>w.startsWith(v))?2:x.n.includes(v)?3:9};
+const m=SIDX.map(x=>[sc(x),x]).filter(a=>a[0]<9);return TYO.map(t=>{const l=m.filter(a=>a[1].ty==t).sort((a,b)=>a[0]-b[0]||a[1].l.localeCompare(b[1].l)).filter((x,i,r)=>r.findIndex(y=>y[1].l==x[1].l&&y[1].s==x[1].s)==i);return[t,l.slice(0,t=="Joueur"?12:t=="Tournoi"?8:6).map(a=>a[1]),l.length?l[0][0]:9]}).filter(g=>g[1].length).sort((a,b)=>a[2]-b[2]||TYO.indexOf(a[0])-TYO.indexOf(b[0]))}
+function srender(raw){const G=gsearch(raw),r=$("#res");if(G===null){r.style.display="none";return}
+r.innerHTML=G.length?G.map(g=>`<div class="rg">${g[0]}${g[1].length?"":""}</div>`+g[1].map(x=>`<a class="ri" ${x.h?`href="${x.h}"`:`href="#" onclick="${x.a};return false"`}><span class="rt ${x.bc||"t"+TYO.indexOf(x.ty)}">${x.bt||x.ty}</span><span class="rl2"><b>${x.l}</b>${x.s?`<small>${x.s}</small>`:""}</span>${x.b?`<em>${x.b}</em>`:""}</a>`).join("")).join(""):`<div class="rn0">Aucun résultat pour « ${esc(raw.trim())} ». Essaie un pseudo, un nom, un jeu ou un tournoi.</div>`;r.style.display="block"}
+$("#q").oninput=e=>srender(e.target.value);
+$("#q").addEventListener("keydown",e=>{if(e.key=="Escape"){$("#q").value="";$("#res").style.display="none";$("#q").blur()}else if(e.key=="Enter"){const a=document.querySelector("#res a.ri");if(a)a.click()}});
+document.addEventListener("click",e=>{if(e.target.closest(".res a")){$("#res").style.display="none";$("#q").value=""}else if(!e.target.closest(".search"))$("#res").style.display="none"});
