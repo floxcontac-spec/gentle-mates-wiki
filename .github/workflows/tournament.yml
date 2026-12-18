@@ -1,0 +1,45 @@
+name: Importer un tournoi (Liquipedia)
+# Lit UNE page de tournoi Liquipedia, cherche l'équipe dans le prize pool et PROPOSE une entrée de résultat
+# (placement, date, tier, dotation) dans proposals/tournois/. Rien n'est écrit dans data/ : on relit la Pull Request,
+# puis on recopie l'entrée dans data/games.json.
+on:
+  workflow_dispatch:
+    inputs:
+      page:
+        description: "Page Liquipedia du tournoi (URL complète, ex. https://liquipedia.net/valorant/VCT/...)"
+        required: true
+      team:
+        description: "Nom de l'équipe à chercher"
+        default: "Gentle Mates"
+      game_slug:
+        description: "Jeu concerné dans data/games.json (valorant, rocket-league, fortnite…)"
+        default: "valorant"
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  tournament:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Lire le tournoi sur Liquipedia
+        env:
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+          IN_PAGE: ${{ inputs.page }}
+          IN_TEAM: ${{ inputs.team }}
+          IN_GAME: ${{ inputs.game_slug }}
+        run: python3 scripts/fetch_tournament.py "$IN_PAGE" --team "$IN_TEAM" --game "$IN_GAME"
+      - name: Ouvrir la Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: proposals/
+          branch: auto/tournoi-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "proposition: résultat de tournoi"
+          title: "Tournoi : proposition à vérifier"
+          body: |
+            Proposition générée depuis Liquipedia (fichier dans proposals/tournois/).
+            Vérifier le placement, la date et le tier, compléter les joueurs, puis recopier l'entrée dans data/games.json.
+          labels: automatique
