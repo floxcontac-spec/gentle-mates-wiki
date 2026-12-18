@@ -1,2 +1,0 @@
-// Démarrage. (le chemin du picto est rendu absolu : une variable CSS est résolue relativement au fichier .css, pas à la page)
-document.documentElement.style.setProperty("--picto","url("+new URL(SITE_ASSETS.picto,document.baseURI).href+")");["#dlg","#lb"].forEach(q=>{const d=$(q);d.addEventListener("click",e=>{const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()})});addEventListener("hashchange",route);route();
