@@ -1,0 +1,22 @@
+# Fichiers exclus de ce que Cloudflare publie (syntaxe .gitignore, relative à la racine).
+# Publié : index.html, css/, js/, data/ (sauf les 4 fichiers internes ci-dessous), images/, _headers.
+
+# Configuration et outils
+.assetsignore
+wrangler.jsonc
+.git
+.github
+.gitignore
+.nojekyll
+.wrangler
+node_modules
+.dev.vars*
+scripts
+backup
+*.md
+
+# Données internes de l'automatisation (jamais publiques)
+data/sources.json
+data/photo-candidates.json
+data/photo-credits.json
+data/proposals
