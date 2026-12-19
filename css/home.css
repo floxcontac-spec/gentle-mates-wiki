@@ -25,3 +25,10 @@
 .h3p{position:relative;z-index:5;background:#000;margin:0 -18px;padding:20px 18px 4px;text-align:center}.h3p p{margin:0 auto;font-size:18px;max-width:64ch}
 @media(max-width:760px){.h3team{width:96%;margin-top:-3%}}
 .hero3{padding-top:0}.h3stage{position:relative;isolation:isolate;padding-top:26px}.h3svg{z-index:0}.h3svg *{vector-effect:non-scaling-stroke}
+/* Dernières vidéos : même défilement que News (gal), miniatures 16:9 sans cadre, titres limités à 2 lignes */
+.gal .vid{display:block;width:min(300px,78vw);border:0;background:none}
+.vid .vt{aspect-ratio:16/9;overflow:hidden;border:0;background:none}
+.vid .vt img{display:block;width:100%;height:100%;object-fit:cover}
+.vid h3{margin:10px 0 4px;padding:0;line-height:1.3;height:2.6em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis}
+.vid small{display:block;color:var(--mu)}
+a.vid:hover h3{color:var(--p)}
