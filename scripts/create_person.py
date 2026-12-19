@@ -58,10 +58,18 @@ def nationality(country, flags):
     if c in ("Great Britain", "Northern Ireland", "Wales") and "United Kingdom" in flags: return "United Kingdom", ""
     return c, (f"nationalité « {c} » absente de data/flags.json : le drapeau ne s'affichera pas (à ajouter)" if c else "nationalité non trouvée")
 
-def find_photo(pid):
-    """Chemin d'une photo déjà dans le dépôt (nom exact <id>.webp uniquement : on ne renomme rien)."""
-    rel = f"images/players/{pid}.webp"
-    return rel if os.path.isfile(os.path.join(lib.ROOT, rel)) else ""
+def find_photo(pid, pseudo=""):
+    """Photo déjà présente dans images/players/ : nom exact <id>.webp en priorité, sinon même nom sans tenir compte des
+    majuscules, du pseudo ou de l'extension (webp, png, jpg). Rien n'est renommé : le chemin réel du fichier est repris."""
+    d = os.path.join(lib.ROOT, "images/players")
+    if not os.path.isdir(d): return ""
+    keys = {lib.norm(pid), lib.norm(pseudo)} - {""}; best = None
+    for f in sorted(os.listdir(d)):
+        stem, ext = os.path.splitext(f); ext = ext.lower()
+        if ext not in (".webp", ".png", ".jpg", ".jpeg") or lib.norm(stem) not in keys: continue
+        rank = (f != f"{pid}.webp", ext != ".webp", f)
+        if best is None or rank < best[0]: best = (rank, f)
+    return f"images/players/{best[1]}" if best else ""
 
 def add_one(url, a, persons, games, flags, get):
     wiki, title = parse_url(url); ua = lib.user_agent() if get is lib.http_json else "test"
@@ -86,7 +94,7 @@ def add_one(url, a, persons, games, flags, get):
         if pid in persons: return {"url": url, "ok": False, "msg": f"id « {pid} » déjà pris"}
     nat, w = nationality(info["country"], flags)
     if w: warn.append(w)
-    photo = find_photo(pid)
+    photo = find_photo(pid, pseudo)
     persons[pid] = {"id": pid, "pseudo": pseudo, "real": info["real"], "nat": nat, "type": kind, "status": "Actuel", "join": a.join or "",
                     "games": [gname], "role": label, "hist": [[gname, a.team or "", label, "", a.join or "", "", "current", ""]],
                     "lq": [[gname, page_url]], "bio": "", "stats": [], "photo": photo, "num": ""}
