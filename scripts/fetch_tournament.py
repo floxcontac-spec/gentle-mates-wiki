@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Importe UN tournoi depuis Liquipedia et PROPOSE une entrée de résultat pour games.json.
-
-Rien n'est écrit dans data/ : le script crée proposals/tournois/<slug>.json (hors de data/, donc non publié sur le site),
-que l'on relit dans la Pull Request avant de recopier l'entrée dans data/games.json (titles ou results).
+"""Importe UN tournoi depuis Liquipedia : crée une proposition (proposals/tournois/<slug>.json) et, avec --apply,
+ajoute l'entrée dans data/games.json (titles si 1re place, sinon results). Dans le workflow, cela se passe dans une Pull Request :
+rien n'est publié tant que vous ne l'avez pas relue et fusionnée. Sans doublon (même compétition et même date).
 
 Une seule requête API (wikicode, 1 requête / 2 s autorisée par Liquipedia). Variable obligatoire : LIQUIPEDIA_USER_AGENT.
 Usage : python3 scripts/fetch_tournament.py "https://liquipedia.net/valorant/VCT/2026/..." --team "Gentle Mates" --game valorant"""
 import argparse, json, os, re, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
-from lib import ROOT, user_agent, http_json, norm
+from lib import ROOT, user_agent, http_json, norm, load, save
 
 TIERS = {"1": "S-Tier", "2": "A-Tier", "3": "B-Tier", "4": "C-Tier", "5": "D-Tier", "s": "S-Tier", "a": "A-Tier", "b": "B-Tier", "c": "C-Tier"}
 
@@ -53,9 +52,17 @@ def iso(s):
     m = re.search(r"\d{4}-\d{2}-\d{2}", s or ""); return m.group(0) if m else ""
 
 def ordinal(place):
+    """Format du site : « 1er », « 2e », « 5e - 8e »."""
     nums = re.findall(r"\d+", place)
     fr = lambda n: "1er" if n == "1" else f"{n}e"
-    return "–".join(fr(n) for n in nums[:2]) if nums else place
+    return " - ".join(fr(n) for n in nums[:2]) if nums else place
+
+def raw_place(place):
+    """Format du site : « 1st », « 2nd », « 5th - 8th »."""
+    def en(n):
+        i = int(n); suf = "th" if 10 <= i % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(i % 10, "th"); return f"{i}{suf}"
+    nums = re.findall(r"\d+", place)
+    return " - ".join(en(n) for n in nums[:2]) if nums else place
 
 def find_slot(text, team):
     """Cherche la ligne du prize pool qui contient l'équipe. Retourne (place, usdprize, extrait) ou None."""
@@ -81,16 +88,32 @@ def build(title, text, wiki, team, game, page_url):
     if slot:
         place, usd, extract = slot
         out["placement"] = {"place_raw": place, "usd_prize": usd, "wikitext_extract": extract}
-        out["proposal"] = {"target": f"data/games.json > data.{game}." + ("titles" if place.strip() == "1" else "results"),
-                           "entry": {"d": end, "p": ordinal(place), "t": tier, "c": name, "u": page_url, "pl": [], "pr": usd and f"${usd}", "loc": loc, "raw": place},
-                           "to_complete": ["pl (joueurs)", "s / o (score et adversaire de la finale)", "vérifier d (date de fin) et p"]}
+        pr = "" if not usd else (usd if usd.startswith("$") else f"${usd}")
+        entry = {"d": end, "p": ordinal(place), "t": tier, "c": name, "u": page_url, "pl": "", "pr": pr, "s": "", "o": "", "tm": "", "raw": raw_place(place)}
+        if loc: entry["loc"] = loc
+        out["proposal"] = {"target": f"data/games.json > data.{game}." + ("titles" if entry["raw"] == "1st" else "results"), "entry": entry,
+                           "to_complete": ["pl (joueurs)", "s et o (score et adversaire de la finale)", "vérifier d (date de fin) et p"]}
     else:
         out["message"] = (f"« {team} » introuvable dans le prize pool de cette page : l'équipe n'a peut-être pas participé, "
                           "ou la page n'a pas (encore) de prize pool au format attendu. Rien n'est proposé.")
     return out
 
+def apply_entry(res, load_fn=load, save_fn=save):
+    """Ajoute l'entrée proposée dans games.json. Retourne un message ; ne fait rien si doublon ou données manquantes."""
+    if not res.get("matched"): return "équipe non trouvée : rien à ajouter"
+    G = load_fn("games"); d = G["data"].get(res["game_slug"])
+    if d is None: return f"jeu « {res['game_slug']} » inconnu dans games.json"
+    e = res["proposal"]["entry"]
+    if not e["d"] or not e["p"]: return "date ou placement manquant : rien ajouté (voir le fichier de proposition)"
+    key = (norm(e["c"]), e["d"])
+    if any((norm(r["c"]), r["d"]) == key for r in d["titles"] + d["results"]): return "déjà présent dans games.json : rien ajouté"
+    lst = d["titles"] if e["raw"] == "1st" else d["results"]
+    i = next((k for k, r in enumerate(lst) if r["d"] < e["d"]), len(lst))      # listes triées du plus récent au plus ancien
+    lst.insert(i, e); save_fn("games", G)
+    return f"ajouté à data.{res['game_slug']}.{'titles' if lst is d['titles'] else 'results'}"
+
 def main(argv=None, get=http_json):
-    ap = argparse.ArgumentParser(); ap.add_argument("page"); ap.add_argument("--team", default="Gentle Mates"); ap.add_argument("--game", default="valorant")
+    ap = argparse.ArgumentParser(); ap.add_argument("page"); ap.add_argument("--team", default="Gentle Mates"); ap.add_argument("--game", default="valorant"); ap.add_argument("--apply", action="store_true")
     a = ap.parse_args(argv); ua = user_agent(); wiki, title = parse_page(a.page)
     real_title, text = fetch_wikitext(wiki, title, ua, get)
     page_url = f"https://liquipedia.net/{wiki}/{urllib.parse.quote(real_title.replace(' ', '_'), safe='/:_')}"
@@ -101,6 +124,7 @@ def main(argv=None, get=http_json):
     with open(p, "w", encoding="utf-8") as f: json.dump(res, f, ensure_ascii=False, indent=2); f.write("\n")
     print(json.dumps({k: res[k] for k in ("tournament", "matched")}, ensure_ascii=False, indent=2))
     print("->", os.path.relpath(p, ROOT) if res["matched"] else "aucune entrée proposée (voir le message dans " + os.path.relpath(p, ROOT) + ")")
+    if a.apply: print("games.json :", apply_entry(res))
     return res
 
 if __name__ == "__main__": main()
