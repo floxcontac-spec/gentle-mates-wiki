@@ -1,0 +1,25 @@
+name: Validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: pip install pillow
+      - name: Données (JSON, références, doublons, Base64 interdit)
+        run: python3 scripts/validate.py
+      - name: Poids des photos
+        run: python3 scripts/optimize_images.py --check
+      - name: Syntaxe JavaScript
+        run: for f in js/*.js; do node --check "$f"; done
+      - name: Tests des scripts d'automatisation
+        run: python3 -m unittest discover -s scripts/tests
