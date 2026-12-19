@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 concurrency:
   group: fetch-photos
   cancel-in-progress: false
@@ -42,6 +43,7 @@ jobs:
       - run: python3 scripts/validate.py
       - name: Ouvrir / mettre à jour la Pull Request
         uses: peter-evans/create-pull-request@v7
+        id: cpr
         with:
           branch: auto/photos
           delete-branch: true
@@ -49,3 +51,8 @@ jobs:
           title: "Photos : nouvelles photos à valider"
           body: "Photos ajoutées dans images/players/. Les licences sont dans data/photo-credits.json. Vérifier chaque photo avant de fusionner."
           labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
