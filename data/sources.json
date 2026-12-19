@@ -10,7 +10,7 @@
   },
   "feeds": {
     "news": [],
-    "videos": []
+    "videos": [{"name": "Gentle Mates", "youtube_channel_id": "UCpihR1Q2f5EQTEn5UfVlRrw"}]
   },
   "photos": {
     "allowed_licenses": ["CC0", "CC BY", "CC BY-SA", "Public domain"],
