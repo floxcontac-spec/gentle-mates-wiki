@@ -1,0 +1,29 @@
+name: Actualités et vidéos
+on:
+  schedule:
+    - cron: "41 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: fetch-feeds
+  cancel-in-progress: false
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - run: python3 scripts/fetch_feeds.py
+      - run: python3 scripts/validate.py
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/feeds
+          delete-branch: true
+          commit-message: "data: nouvelles actualités / vidéos"
+          title: "Actualités et vidéos : mise à jour automatique"
+          body: "Éléments issus des flux déclarés dans data/sources.json > feeds. Ajout seulement, aucune suppression."
+          labels: automatique
