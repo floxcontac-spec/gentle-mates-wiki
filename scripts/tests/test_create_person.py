@@ -27,6 +27,15 @@ class T(unittest.TestCase):
         self.tmp = tempfile.mkdtemp(); shutil.copytree(os.path.join(PROJECT, "data"), os.path.join(self.tmp, "data"))
         os.makedirs(os.path.join(self.tmp, "images/players")); self.old = (lib.ROOT, lib.DATA)
         lib.ROOT = self.tmp; lib.DATA = os.path.join(self.tmp, "data")
+        # Les vraies données contiennent désormais ces personnes (créées par le workflow) : on les retire du bac à sable
+        # pour que les tests ne dépendent jamais de l'état du dépôt.
+        P, G = lib.load("persons"), lib.load("games")
+        for pid in ("boaster", "kaplan"):
+            P.pop(pid, None)
+            for d in G["data"].values():
+                for k in ("players", "coaches", "staff", "former", "inactive"):
+                    if pid in d.get(k, []): d[k].remove(pid)
+        lib.save("persons", P); lib.save("games", G)
     def tearDown(self): lib.ROOT, lib.DATA = self.old; shutil.rmtree(self.tmp)
     def get(self, pages):
         def g(url, h=None, gap=0):
