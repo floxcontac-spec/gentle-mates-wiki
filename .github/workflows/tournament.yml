@@ -1,57 +1,58 @@
-name: Importer un tournoi (Liquipedia)
-# Lit UNE page de tournoi Liquipedia, cherche l'équipe dans le prize pool et ajoute le résultat (placement, date, tier, dotation, lieu)
-# dans data/games.json, DANS UNE PULL REQUEST : rien n'est publié tant que vous ne l'avez pas relue et fusionnée.
-# Les joueurs, le score et l'adversaire de la finale restent à compléter à la main.
+name: Photos des joueurs
 on:
+  schedule:
+    - cron: "17 5 * * 1"
   workflow_dispatch:
     inputs:
-      page:
-        description: "Page Liquipedia du tournoi (URL complète, ex. https://liquipedia.net/valorant/VCT/...)"
-        required: true
-      team:
-        description: "Nom de l'équipe à chercher"
-        default: "Gentle Mates"
-      game_slug:
-        description: "Jeu concerné dans data/games.json (valorant, rocket-league, fortnite…)"
-        default: "valorant"
-      apply:
-        description: "Ajouter le résultat dans data/games.json (décoché : proposition seule)"
-        type: boolean
-        default: true
+      limit:
+        description: "Nombre de fiches examinées (respect des limites de Liquipedia)"
+        default: "40"
+      only_ids:
+        description: "Limiter à ces ids (séparés par des virgules) — optionnel"
+        default: ""
+      accept_ids:
+        description: "Ids dont la photo candidate a été vérifiée à la main (droits OK) : elle sera téléchargée"
+        default: ""
 permissions:
   contents: write
   pull-requests: write
+  actions: write
+concurrency:
+  group: fetch-photos
+  cancel-in-progress: false
 jobs:
-  tournament:
+  photos:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Lire le tournoi sur Liquipedia
+      - run: pip install pillow
+      - name: Chercher les photos (licence vérifiée uniquement)
         env:
           LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
-          IN_PAGE: ${{ inputs.page }}
-          IN_TEAM: ${{ inputs.team }}
-          IN_GAME: ${{ inputs.game_slug }}
-          IN_APPLY: ${{ inputs.apply }}
+          IN_LIMIT: ${{ inputs.limit }}
+          IN_ONLY: ${{ inputs.only_ids }}
+          IN_ACCEPT: ${{ inputs.accept_ids }}
         run: |
-          ARGS=""
-          [ "$IN_APPLY" = "true" ] && ARGS="--apply"
-          python3 scripts/fetch_tournament.py "$IN_PAGE" --team "$IN_TEAM" --game "$IN_GAME" $ARGS
-      - name: Valider avant toute publication
-        run: python3 scripts/validate.py
-      - name: Ouvrir la Pull Request
+          ARGS="--limit ${IN_LIMIT:-40}"
+          [ -n "$IN_ONLY" ] && ARGS="$ARGS --only $IN_ONLY"
+          [ -n "$IN_ACCEPT" ] && ARGS="$ARGS --accept $IN_ACCEPT"
+          python3 scripts/fetch_photos.py $ARGS
+      - run: python3 scripts/optimize_images.py
+      - run: python3 scripts/validate.py
+      - name: Ouvrir / mettre à jour la Pull Request
         uses: peter-evans/create-pull-request@v7
+        id: cpr
         with:
-          add-paths: |
-            proposals/
-            data/games.json
-          branch: auto/tournoi-${{ github.run_id }}
+          branch: auto/photos
           delete-branch: true
-          commit-message: "data: résultat de tournoi"
-          title: "Tournoi : résultat à vérifier"
-          body: |
-            Résultat lu sur Liquipedia (détail dans proposals/tournois/). Vérifier le placement, la date et le tier ; compléter les joueurs,
-            le score et l'adversaire de la finale dans data/games.json si besoin. En fusionnant, le résultat apparaît sur le site.
+          commit-message: "images: nouvelles photos de joueurs"
+          title: "Photos : nouvelles photos à valider"
+          body: "Photos ajoutées dans images/players/. Les licences sont dans data/photo-credits.json. Vérifier chaque photo avant de fusionner."
           labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
