@@ -1,0 +1,56 @@
+name: Photos du site officiel Gentle Mates
+# Ouvre les pages esports de gentlemates.com dans un vrai navigateur (le site s'affiche en JavaScript), repère la photo de chaque
+# joueur d'après son pseudo et propose images/players/<id>.webp. Première exécution : laisser « download » décoché = rapport seul.
+on:
+  workflow_dispatch:
+    inputs:
+      download:
+        description: "Enregistrer les photos trouvées (décoché : rapport seul, aucune image enregistrée)"
+        type: boolean
+        default: false
+      only_ids:
+        description: "Limiter à ces ids de joueurs (séparés par des virgules) — optionnel"
+        default: ""
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: official-photos
+  cancel-in-progress: false
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Lire le site officiel
+        env:
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+          IN_DOWNLOAD: ${{ inputs.download }}
+          IN_ONLY: ${{ inputs.only_ids }}
+        run: |
+          ARGS=""
+          [ "$IN_DOWNLOAD" = "true" ] && ARGS="--download"
+          [ -n "$IN_ONLY" ] && ARGS="$ARGS --only $IN_ONLY"
+          python3 scripts/fetch_official_photos.py $ARGS
+      - run: python3 scripts/optimize_images.py
+      - run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            images/players
+            data/persons.json
+            data/photo-credits.json
+            proposals/officiel
+          branch: auto/photos-officiel
+          delete-branch: true
+          commit-message: "images: photos du site officiel"
+          title: "Photos du site officiel : à vérifier"
+          body: |
+            Photos lues sur gentlemates.com. Le détail (joueurs reconnus, cas douteux, images non associées) est dans proposals/officiel/report.json.
+            Regarder chaque photo (onglet Files changed) avant de fusionner. Une fiche qui avait déjà une photo n'est jamais modifiée.
+          labels: automatique
