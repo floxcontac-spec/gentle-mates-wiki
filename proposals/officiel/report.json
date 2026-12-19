@@ -45,22 +45,33 @@
       "pseudo": "04",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/f034f474-8de4-4905-844c-698950f1e7ef.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "abuzah",
       "pseudo": "Abuzah",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/643287f6-b757-4782-a1f9-04c9d78ae3c9.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "berryx",
       "pseudo": "berryx",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-8-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
+      "id": "boaster",
+      "pseudo": "Boaster",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/ee59bb3b-3a61-40eb-b3f7-f2245322a4ed.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": false,
       "downloaded": true
     },
@@ -69,56 +80,63 @@
       "pseudo": "Drazah",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/de7fd84c-4f87-41f1-8008-de772e5a454f.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "enkeo",
       "pseudo": "Enkeo",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-ENKEO-2026-BY-MAXIME-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=warzone",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "gromalok",
       "pseudo": "Gromalok",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-GROMALOK-2-2026-BY-MAXIME-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=warzone",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "jedusor",
       "pseudo": "Jedusor",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-JEDUSOR-BY-MAXIME-2-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "joedeceives",
       "pseudo": "JoeDeceives",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/8%20-%20Players%202026/CDL/JoeDeceives2026.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "l3scoco",
       "pseudo": "L3SCoco",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-L3SCOCO-BY-MAXIME-6-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "marti",
       "pseudo": "Marti",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-14-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "nami",
@@ -127,47 +145,52 @@
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "photo déjà présente (conservée)"
+      "skipped": "hors --only"
     },
     {
       "id": "pollo",
       "pseudo": "Pollo",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/c156e6a5-fb41-4f22-8e5b-3322eae944ce.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "rax",
       "pseudo": "Rax",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/e8bcaf65-a28f-49f0-9bca-8dd7a8584344.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "safiaa",
       "pseudo": "safiaa",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant-game-changers/c4abbceb-975f-4231-9dc3-26407c629869.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "wawa",
       "pseudo": "Wawa",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-WAWA-BY-MAXIME-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fighting-games",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "wens",
       "pseudo": "wens",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-5-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     }
   ],
   "doubtful": [],
@@ -203,14 +226,6 @@
       "href": "https://www.gentlemates.com/",
       "w": 774,
       "h": 750
-    },
-    {
-      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/ee59bb3b-3a61-40eb-b3f7-f2245322a4ed.png?width=500&height=667&quality=75",
-      "alt": "Boaster",
-      "text": "VOIR LE PROFIL",
-      "href": "https://www.gentlemates.com/esports/player/Boaster",
-      "w": 230,
-      "h": 307
     },
     {
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
@@ -489,6 +504,14 @@
       "alt": "COD - KICKOFF TOURNAMENT - GROUPE D - M8GREEN - MATCH 3 VS LAT",
       "text": "59:14",
       "href": "https://www.youtube.com/watch?v=oSl3Q55-9RI",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FFYpXZx0xh8I%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - GROUPE A - PARISM8 - MATCH 3 VS HUNTSMEN",
+      "text": "59:48",
+      "href": "https://www.youtube.com/watch?v=FYpXZx0xh8I",
       "w": 220,
       "h": 165
     }

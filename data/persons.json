@@ -2443,5 +2443,22 @@
     "stats": [],
     "photo": "",
     "num": ""
+  },
+  "boaster": {
+    "id": "boaster",
+    "pseudo": "Boaster",
+    "real": "Jake Howlett",
+    "nat": "United Kingdom",
+    "type": "player",
+    "status": "Actuel",
+    "join": "",
+    "games": ["VALORANT"],
+    "role": "Joueur",
+    "hist": [["VALORANT", "", "Joueur", "", "", "", "current", ""]],
+    "lq": [["VALORANT", "https://liquipedia.net/valorant/Boaster"]],
+    "bio": "",
+    "stats": [],
+    "photo": "images/players/boaster.webp",
+    "num": ""
   }
 }
