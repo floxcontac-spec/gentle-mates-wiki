@@ -54,7 +54,10 @@ class TestRun(T):
         a = self.args(apply=True); ur.run(a, self.get()); r = ur.run(a, self.get()); self.assertEqual((r["arrivals"], r["created"]), ([], []))
     def test_page_incomprise_ne_touche_rien(self):
         P, G = lib.load("persons"), lib.load("games")
-        with self.assertRaises(SystemExit): ur.run(self.args(apply=True, departures=True), self.get("<p>rien</p>"))
+        import io, contextlib
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf), self.assertRaises(SystemExit): ur.run(self.args(apply=True, departures=True), self.get('<h2><span>Players</span></h2><div class="table2__row">x</div><a href="/valorant/Foo">F</a>'))
+        self.assertIn("DIAGNOSTIC", buf.getvalue()); self.assertIn("table2__row", buf.getvalue()); self.assertTrue(os.path.exists(os.path.join(self.tmp, "proposals/roster/debug-valorant.html")))
         self.assertEqual((P, G), (lib.load("persons"), lib.load("games")))
 
 class TestDeuxSources(T):
