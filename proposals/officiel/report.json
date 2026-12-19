@@ -135,8 +135,9 @@
       "pseudo": "kozzy",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/11e4d144-13d1-403c-8f8b-5afb375f1c2b.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "l3scoco",
@@ -182,6 +183,14 @@
       "had_photo": true,
       "downloaded": false,
       "skipped": "hors --only"
+    },
+    {
+      "id": "ruxic",
+      "pseudo": "Ruxic",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/2be71817-0174-4e85-ae8f-996c9d4c5e4b.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "safiaa",
@@ -250,14 +259,6 @@
       "alt": "MAGNUM",
       "text": "VOIR LE PROFIL",
       "href": "https://www.gentlemates.com/esports/player/MAGNUM",
-      "w": 230,
-      "h": 307
-    },
-    {
-      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/2be71817-0174-4e85-ae8f-996c9d4c5e4b.png?width=500&height=667&quality=75",
-      "alt": "Ruxic",
-      "text": "VOIR LE PROFIL",
-      "href": "https://www.gentlemates.com/esports/player/Ruxic",
       "w": 230,
       "h": 307
     },
@@ -530,6 +531,14 @@
       "alt": "COD - KICKOFF TOURNAMENT - GROUPE B - M8PINK - MATCH 2 VS BOS",
       "text": "1:17:13",
       "href": "https://www.youtube.com/watch?v=LEgCItn5WEs",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Flay5pvjxICE%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - GROUPE A - PARISM8 - MATCH 2 VS HOUSTON EMPIRE",
+      "text": "1:45:01",
+      "href": "https://www.youtube.com/watch?v=lay5pvjxICE",
       "w": 220,
       "h": 165
     }

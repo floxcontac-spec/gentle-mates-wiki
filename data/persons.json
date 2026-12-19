@@ -2494,5 +2494,22 @@
     "stats": [],
     "photo": "images/players/kozzy.webp",
     "num": ""
+  },
+  "ruxic": {
+    "id": "ruxic",
+    "pseudo": "Ruxic",
+    "real": "Uğur Güç",
+    "nat": "Turkey",
+    "type": "player",
+    "status": "Actuel",
+    "join": "",
+    "games": ["VALORANT"],
+    "role": "Joueur",
+    "hist": [["VALORANT", "", "Joueur", "", "", "", "current", ""]],
+    "lq": [["VALORANT", "https://liquipedia.net/valorant/Ruxic"]],
+    "bio": "",
+    "stats": [],
+    "photo": "images/players/ruxic.webp",
+    "num": ""
   }
 }
