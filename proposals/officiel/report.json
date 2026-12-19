@@ -153,8 +153,9 @@
       "pseudo": "Magnum",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "marti",
