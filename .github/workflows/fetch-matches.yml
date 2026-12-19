@@ -1,0 +1,43 @@
+name: Matchs et résultats
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      results:
+        description: "Proposer aussi les derniers résultats (data/proposals/results.json)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: fetch-matches
+  cancel-in-progress: false
+jobs:
+  matches:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Récupérer les matchs
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+          WITH_RESULTS: ${{ inputs.results }}
+        run: |
+          if [ -z "$PANDASCORE_TOKEN" ]; then echo "Secret PANDASCORE_TOKEN absent : rien à faire."; exit 0; fi
+          python3 scripts/fetch_matches.py
+          if [ "$WITH_RESULTS" = "true" ]; then python3 scripts/fetch_matches.py --results; fi
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Ouvrir / mettre à jour la Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: auto/matches
+          delete-branch: true
+          commit-message: "data: mise à jour automatique des matchs"
+          title: "Matchs : mise à jour automatique"
+          body: "Matchs récupérés via PandaScore (clé « auto » de data/matches.json uniquement). Les matchs manuels ne sont pas touchés. Vérifier puis fusionner."
+          labels: automatique
