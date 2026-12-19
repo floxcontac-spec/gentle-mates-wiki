@@ -50,6 +50,14 @@ class TestCreate(T):
         open(os.path.join(self.tmp, "images/players/boaster.webp"), "wb").write(b"x")
         create_person.run(Args(urls="https://liquipedia.net/valorant/Boaster"), self.get({"Boaster": BOASTER}))
         self.assertEqual(lib.load("persons")["boaster"]["photo"], "images/players/boaster.webp")
+    def test_photo_majuscule_ou_autre_extension(self):
+        open(os.path.join(self.tmp, "images/players/Boaster.png"), "wb").write(b"x")
+        create_person.run(Args(urls="https://liquipedia.net/valorant/Boaster"), self.get({"Boaster": BOASTER}))
+        self.assertEqual(lib.load("persons")["boaster"]["photo"], "images/players/Boaster.png")
+    def test_photo_webp_prioritaire(self):
+        for n in ("Boaster.png", "boaster.webp"): open(os.path.join(self.tmp, "images/players", n), "wb").write(b"x")
+        create_person.run(Args(urls="https://liquipedia.net/valorant/Boaster"), self.get({"Boaster": BOASTER}))
+        self.assertEqual(lib.load("persons")["boaster"]["photo"], "images/players/boaster.webp")
     def test_pas_de_doublon_ni_ecrasement(self):
         g = self.get({"Boaster": BOASTER}); a = Args(urls="https://liquipedia.net/valorant/Boaster")
         create_person.run(a, g); P1 = lib.load("persons"); G1 = lib.load("games")
