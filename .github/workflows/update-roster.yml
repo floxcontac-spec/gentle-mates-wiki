@@ -76,6 +76,7 @@ jobs:
           [ -n "$IN_ACCEPT" ] && ARGS+=(--accept "$IN_ACCEPT")
           python3 scripts/update_roster.py "$IN_URL" "${ARGS[@]}"
       - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
         with:
           name: rapport-roster
           path: proposals/roster/
