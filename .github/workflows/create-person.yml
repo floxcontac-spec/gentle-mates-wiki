@@ -1,0 +1,102 @@
+name: Créer une fiche joueur (Liquipedia)
+# Colle l'adresse Liquipedia d'une personne (ou plusieurs, séparées par des espaces ou des virgules) :
+# la fiche est créée dans data/persons.json, ajoutée au roster du jeu dans data/games.json, et la photo est liée
+# si elle existe déjà dans images/players/. Option : chercher aussi la photo sur le site officiel Gentle Mates.
+# Tout passe par une Pull Request : rien n'est publié tant que tu ne l'as pas relue et fusionnée.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Adresse(s) Liquipedia de la personne (ex. https://liquipedia.net/valorant/Boaster), séparées par des espaces ou des virgules"
+        required: true
+      game_slug:
+        description: "Jeu (auto = déduit de l'adresse ; à préciser pour valorant-game-changers et call-of-duty-warzone)"
+        type: choice
+        default: auto
+        options: [auto, valorant, valorant-game-changers, rocket-league, fortnite, call-of-duty, call-of-duty-warzone, teamfight-tactics, fighting-games, age-of-empires-iv, counter-strike, league-of-legends]
+      person_type:
+        description: "Type (auto = déduit du rôle Liquipedia)"
+        type: choice
+        default: auto
+        options: [auto, player, coach, staff]
+      role_label:
+        description: "Rôle affiché (ex. Head Coach, Manager) — vide = Joueur / Coach / rôle Liquipedia"
+        default: ""
+      join_date:
+        description: "Date d'arrivée AAAA-MM-JJ — vide si inconnue (rien n'est inventé)"
+        default: ""
+      subteam:
+        description: "Sous-équipe (ex. Paris Gentle Mates) — vide la plupart du temps"
+        default: ""
+      attach:
+        description: "Si la fiche existe déjà : la rattacher au jeu choisi (sans rien écraser)"
+        type: boolean
+        default: false
+      official_photo:
+        description: "Chercher aussi la photo sur le site officiel gentlemates.com"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: create-person
+  cancel-in-progress: false
+jobs:
+  person:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Créer la fiche depuis Liquipedia
+        id: create
+        env:
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+          IN_URLS: ${{ inputs.urls }}
+          IN_GAME: ${{ inputs.game_slug }}
+          IN_TYPE: ${{ inputs.person_type }}
+          IN_ROLE: ${{ inputs.role_label }}
+          IN_JOIN: ${{ inputs.join_date }}
+          IN_TEAM: ${{ inputs.subteam }}
+          IN_ATTACH: ${{ inputs.attach }}
+        run: |
+          ARGS=(--game "$IN_GAME" --type "$IN_TYPE")
+          [ -n "$IN_ROLE" ] && ARGS+=(--role "$IN_ROLE")
+          [ -n "$IN_JOIN" ] && ARGS+=(--join "$IN_JOIN")
+          [ -n "$IN_TEAM" ] && ARGS+=(--team "$IN_TEAM")
+          [ "$IN_ATTACH" = "true" ] && ARGS+=(--attach)
+          python3 scripts/create_person.py "$IN_URLS" "${ARGS[@]}"
+      - name: Installer le navigateur (photo officielle)
+        if: ${{ inputs.official_photo && steps.create.outputs.ids != '' }}
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Photo depuis le site officiel
+        if: ${{ inputs.official_photo && steps.create.outputs.ids != '' }}
+        env:
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+          IDS: ${{ steps.create.outputs.ids }}
+        run: python3 scripts/fetch_official_photos.py --download --only "$IDS"
+      - run: python3 scripts/optimize_images.py
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+            data/photo-credits.json
+            images/players
+            proposals/officiel
+          branch: auto/fiche-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "data: nouvelle(s) fiche(s) ${{ steps.create.outputs.ids }}"
+          title: "Fiche(s) à vérifier : ${{ steps.create.outputs.ids }}"
+          body: |
+            Fiche(s) créée(s) depuis Liquipedia : ${{ steps.create.outputs.ids }}.
+            Vérifier dans Files changed : pseudo, vrai nom, nationalité, jeu et rôle. Les dates d'arrivée inconnues restent vides.
+            Si une photo du site officiel a été ajoutée, regarder qu'elle correspond bien à la personne (images/players/).
+          labels: automatique
