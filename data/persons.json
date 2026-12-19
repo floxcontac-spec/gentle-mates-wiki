@@ -2528,5 +2528,22 @@
     "stats": [],
     "photo": "images/players/magnum.webp",
     "num": ""
+  },
+  "double61": {
+    "id": "double61",
+    "pseudo": "Double61",
+    "real": "Emre Demirtas",
+    "nat": "France",
+    "type": "player",
+    "status": "Actuel",
+    "join": "",
+    "games": ["Teamfight Tactics"],
+    "role": "Joueur",
+    "hist": [["Teamfight Tactics", "", "Joueur", "", "", "", "current", ""]],
+    "lq": [["Teamfight Tactics", "https://liquipedia.net/tft/Double61"]],
+    "bio": "",
+    "stats": [],
+    "photo": "",
+    "num": ""
   }
 }
