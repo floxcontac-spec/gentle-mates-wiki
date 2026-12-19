@@ -39,6 +39,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write
 concurrency:
   group: create-person
   cancel-in-progress: false
@@ -84,6 +85,7 @@ jobs:
         run: python3 scripts/validate.py
       - name: Ouvrir la Pull Request
         uses: peter-evans/create-pull-request@v7
+        id: cpr
         with:
           add-paths: |
             data/persons.json
@@ -100,3 +102,8 @@ jobs:
             Vérifier dans Files changed : pseudo, vrai nom, nationalité, jeu et rôle. Les dates d'arrivée inconnues restent vides.
             Si une photo du site officiel a été ajoutée, regarder qu'elle correspond bien à la personne (images/players/).
           labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
