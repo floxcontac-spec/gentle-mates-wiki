@@ -1,0 +1,496 @@
+{
+  "generated": "2026-12-19",
+  "download": false,
+  "pages": {
+    "valorant": {
+      "url": "https://www.gentlemates.com/esports?game=valorant",
+      "status": "ok",
+      "images": 43
+    },
+    "call-of-duty": {
+      "url": "https://www.gentlemates.com/esports?game=call-of-duty",
+      "status": "ok",
+      "images": 42
+    },
+    "fortnite": {
+      "url": "https://www.gentlemates.com/esports?game=fortnite",
+      "status": "ok",
+      "images": 30
+    },
+    "warzone": {
+      "url": "https://www.gentlemates.com/esports?game=warzone",
+      "status": "ok",
+      "images": 27
+    },
+    "teamfight-tactics": {
+      "url": "https://www.gentlemates.com/esports?game=teamfight-tactics",
+      "status": "ok",
+      "images": 30
+    },
+    "valorant-game-changers": {
+      "url": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "status": "ok",
+      "images": 29
+    },
+    "fighting-games": {
+      "url": "https://www.gentlemates.com/esports?game=fighting-games",
+      "status": "ok",
+      "images": 25
+    }
+  },
+  "images_found": 226,
+  "matched": [
+    {
+      "id": "04",
+      "pseudo": "04",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/f034f474-8de4-4905-844c-698950f1e7ef.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "abuzah",
+      "pseudo": "Abuzah",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/643287f6-b757-4782-a1f9-04c9d78ae3c9.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "berryx",
+      "pseudo": "berryx",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-8-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "drazah",
+      "pseudo": "Drazah",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/de7fd84c-4f87-41f1-8008-de772e5a454f.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "enkeo",
+      "pseudo": "Enkeo",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-ENKEO-2026-BY-MAXIME-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=warzone",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "gromalok",
+      "pseudo": "Gromalok",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-GROMALOK-2-2026-BY-MAXIME-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=warzone",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "jedusor",
+      "pseudo": "Jedusor",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-JEDUSOR-BY-MAXIME-2-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "joedeceives",
+      "pseudo": "JoeDeceives",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/8%20-%20Players%202026/CDL/JoeDeceives2026.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "l3scoco",
+      "pseudo": "L3SCoco",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-L3SCOCO-BY-MAXIME-6-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "marti",
+      "pseudo": "Marti",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-14-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "nami",
+      "pseudo": "Nami",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/NAMI-3-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "pollo",
+      "pseudo": "Pollo",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/c156e6a5-fb41-4f22-8e5b-3322eae944ce.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=fortnite",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "rax",
+      "pseudo": "Rax",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/e8bcaf65-a28f-49f0-9bca-8dd7a8584344.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=fortnite",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "safiaa",
+      "pseudo": "safiaa",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant-game-changers/c4abbceb-975f-4231-9dc3-26407c629869.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "wawa",
+      "pseudo": "Wawa",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-WAWA-BY-MAXIME-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=fighting-games",
+      "had_photo": false,
+      "downloaded": false
+    },
+    {
+      "id": "wens",
+      "pseudo": "wens",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-5-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
+      "had_photo": false,
+      "downloaded": false
+    }
+  ],
+  "doubtful": [],
+  "unmatched_sample": [
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffrance.0e9gnr.fpt-vz.png&w=3840&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "FR flag",
+      "text": "FR",
+      "href": "",
+      "w": 1280,
+      "h": 853
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuk.0b32i6k3-fw_8.png&w=3840&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "EN",
+      "text": "EN",
+      "href": "",
+      "w": 1280,
+      "h": 768
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fspain.0_rjnuu4bnjb9.png&w=1920&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "ES",
+      "text": "ES",
+      "href": "",
+      "w": 960,
+      "h": 593
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FM8PatchWhite.0jc45mlc~1dj2.png&w=1920&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "M8",
+      "text": "FR\nEN\nES",
+      "href": "https://www.gentlemates.com/",
+      "w": 774,
+      "h": 750
+    },
+    {
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/ee59bb3b-3a61-40eb-b3f7-f2245322a4ed.png?width=500&height=667&quality=75",
+      "alt": "Boaster",
+      "text": "VOIR LE PROFIL",
+      "href": "https://www.gentlemates.com/esports/player/Boaster",
+      "w": 230,
+      "h": 307
+    },
+    {
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
+      "alt": "MAGNUM",
+      "text": "VOIR LE PROFIL",
+      "href": "https://www.gentlemates.com/esports/player/MAGNUM",
+      "w": 230,
+      "h": 307
+    },
+    {
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/2be71817-0174-4e85-ae8f-996c9d4c5e4b.png?width=500&height=667&quality=75",
+      "alt": "Ruxic",
+      "text": "VOIR LE PROFIL",
+      "href": "https://www.gentlemates.com/esports/player/Ruxic",
+      "w": 230,
+      "h": 307
+    },
+    {
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/d45109f0-6cd0-41ec-8ed6-8947fc25814c.png?width=500&height=667&quality=75",
+      "alt": "alfaJER",
+      "text": "VOIR LE PROFIL",
+      "href": "https://www.gentlemates.com/esports/player/alfaJER",
+      "w": 230,
+      "h": 307
+    },
+    {
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/11e4d144-13d1-403c-8f8b-5afb375f1c2b.png?width=500&height=667&quality=75",
+      "alt": "kozzy",
+      "text": "VOIR LE PROFIL",
+      "href": "https://www.gentlemates.com/esports/player/kozzy",
+      "w": 230,
+      "h": 307
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3U6TTAkncNY%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VALO - PROJET BLENDER - QUARTER FINAL - VS BBL",
+      "text": "2:04:26",
+      "href": "https://www.youtube.com/watch?v=3U6TTAkncNY",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FpapeN2YG8hA%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT STAGE 2 - PLAYINS - LB ROUND 1 - VS SGE",
+      "text": "2:08:32",
+      "href": "https://www.youtube.com/watch?v=papeN2YG8hA",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoYmuVAJUmq8%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT STAGE 2 - PLAYINS - UB ROUND 2 - VS EP",
+      "text": "2:08:15",
+      "href": "https://www.youtube.com/watch?v=oYmuVAJUmq8",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FMsfAYAhPPfk%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT - STAGE 2 - MATCH 5 - VS BBL",
+      "text": "3:10:28",
+      "href": "https://www.youtube.com/watch?v=MsfAYAhPPfk",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTSeBeRyiDj4%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT - STAGE 2 - MATCH 4 - VS VITALITY",
+      "text": "3:19:13",
+      "href": "https://www.youtube.com/watch?v=TSeBeRyiDj4",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FqjwwJeFmaZ8%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT - STAGE 2 - MATCH 3 - VS NAVI",
+      "text": "2:21:07",
+      "href": "https://www.youtube.com/watch?v=qjwwJeFmaZ8",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Faxnq3KPH2mo%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT - STAGE 2 - MATCH 2 - VS FUT",
+      "text": "2:17:04",
+      "href": "https://www.youtube.com/watch?v=axnq3KPH2mo",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FBGyXVAdaYXg%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT - STAGE 2 - MATCH 1 - VS PCF",
+      "text": "2:44:23",
+      "href": "https://www.youtube.com/watch?v=BGyXVAdaYXg",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fj7QWgQWJumM%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VALORANT - EWC - PLAY OFF - QUARTER FINAL - VS NRG",
+      "text": "3:32:58",
+      "href": "https://www.youtube.com/watch?v=j7QWgQWJumM",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fzj_-C35YsbM%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VALORANT - EWC - GROUP STAGE - MATCH 2 - VS NS",
+      "text": "3:26:57",
+      "href": "https://www.youtube.com/watch?v=zj_-C35YsbM",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FjGAaIxhAURY%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VALORANT - EWC - GROUP STAGE - MATCH 1 - VS XLG",
+      "text": "2:41:07",
+      "href": "https://www.youtube.com/watch?v=jGAaIxhAURY",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fkxli17Y4ul0%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VALORANT - EWC QUALIFIER - UB ROUND 2 - VS FUT",
+      "text": "2:51:53",
+      "href": "https://www.youtube.com/watch?v=kxli17Y4ul0",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FzND5imO1Pgg%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- PLAYOFF - ROUND 2 - VS EF",
+      "text": "1:59:23",
+      "href": "https://www.youtube.com/watch?v=zND5imO1Pgg",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-yr1wtIWyqo%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- PLAYOFF - ROUND 1 - VS TL",
+      "text": "3:09:40",
+      "href": "https://www.youtube.com/watch?v=-yr1wtIWyqo",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FnSirRJwdT2s%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- MATCH 5 - VS TL",
+      "text": "1:54:12",
+      "href": "https://www.youtube.com/watch?v=nSirRJwdT2s",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FOw-tgL-g0Ao%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- MATCH 4 - VS TH",
+      "text": "1:58:24",
+      "href": "https://www.youtube.com/watch?v=Ow-tgL-g0Ao",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FTDAtRCBvqp8%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- MATCH 3 - VS NAVI",
+      "text": "2:37:25",
+      "href": "https://www.youtube.com/watch?v=TDAtRCBvqp8",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FrGKgrrQJTV8%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- MATCH 2 - VS KC",
+      "text": "3:13:12",
+      "href": "https://www.youtube.com/watch?v=rGKgrrQJTV8",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLiVSG7pgpuM%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT 2026 - STAGE 1- MATCH 1 - VS FUT",
+      "text": "3:09:11",
+      "href": "https://www.youtube.com/watch?v=LiVSG7pgpuM",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcC7ILbU34Ps%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VCT - MASTER 1 - PLAYOFFS - LB ROUND 1 - VS AG",
+      "text": "3:03:16",
+      "href": "https://www.youtube.com/watch?v=cC7ILbU34Ps",
+      "w": 0,
+      "h": 0
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Ffrance.0e9gnr.fpt-vz.png&w=3840&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "FR flag",
+      "text": "FR",
+      "href": "",
+      "w": 1280,
+      "h": 853
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fuk.0b32i6k3-fw_8.png&w=3840&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "EN",
+      "text": "EN",
+      "href": "",
+      "w": 1280,
+      "h": 768
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fspain.0_rjnuu4bnjb9.png&w=1920&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "ES",
+      "text": "ES",
+      "href": "",
+      "w": 960,
+      "h": 593
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FM8PatchWhite.0jc45mlc~1dj2.png&w=1920&q=75&dpl=dpl_5P1mwMrLyTVLvuSKbgTDqaWq2mUp",
+      "alt": "M8",
+      "text": "FR\nEN\nES",
+      "href": "https://www.gentlemates.com/",
+      "w": 774,
+      "h": 750
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoQfBY3O09Sg%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - PLAYOFF - PARISM8 - GRAND FINAL - VS FAZE",
+      "text": "1:32:09",
+      "href": "https://www.youtube.com/watch?v=oQfBY3O09Sg",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoHhBa_U7SQs%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - PLAYOFF - PARISM8 - LB FINAL - VS KOI",
+      "text": "1:29:39",
+      "href": "https://www.youtube.com/watch?v=oHhBa_U7SQs",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FEBdj0MYGrP4%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - PLAYOFF - PARISM8 - LB SEMI FINAL - VS OPTIC",
+      "text": "1:10:23",
+      "href": "https://www.youtube.com/watch?v=EBdj0MYGrP4",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FwD_fSq7vp8w%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - PLAYOFF - PARISM8 - LB QUARTER FINAL - VS M80",
+      "text": "57:35",
+      "href": "https://www.youtube.com/watch?v=wD_fSq7vp8w",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FE-mKo90mfNw%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - PLAYOFF - PARISM8 - LB ROUND 1 - VS LAT",
+      "text": "1:20:42",
+      "href": "https://www.youtube.com/watch?v=E-mKo90mfNw",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F8jOpVqvIxLQ%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - PLAYOFF - PARISM8 - UB QUARTER FINAL - VS KOI",
+      "text": "59:58",
+      "href": "https://www.youtube.com/watch?v=8jOpVqvIxLQ",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FoSl3Q55-9RI%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - GROUPE D - M8GREEN - MATCH 3 VS LAT",
+      "text": "59:14",
+      "href": "https://www.youtube.com/watch?v=oSl3Q55-9RI",
+      "w": 220,
+      "h": 165
+    }
+  ]
+}
