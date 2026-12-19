@@ -1525,7 +1525,7 @@
           "disb": ""
         }
       ],
-      "players": [],
+      "players": ["boaster"],
       "inactive": [],
       "coaches": [],
       "staff": ["azox", "beyaz", "manyfender", "placido", "luinwes"],
