@@ -59,6 +59,14 @@
       "skipped": "hors --only"
     },
     {
+      "id": "alfajer",
+      "pseudo": "Alfajer",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/d45109f0-6cd0-41ec-8ed6-8947fc25814c.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant",
+      "had_photo": false,
+      "downloaded": true
+    },
+    {
       "id": "berryx",
       "pseudo": "berryx",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-8-2.png?width=500&height=667&quality=75",
@@ -72,8 +80,9 @@
       "pseudo": "Boaster",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/ee59bb3b-3a61-40eb-b3f7-f2245322a4ed.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "drazah",
@@ -240,14 +249,6 @@
       "alt": "Ruxic",
       "text": "VOIR LE PROFIL",
       "href": "https://www.gentlemates.com/esports/player/Ruxic",
-      "w": 230,
-      "h": 307
-    },
-    {
-      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/d45109f0-6cd0-41ec-8ed6-8947fc25814c.png?width=500&height=667&quality=75",
-      "alt": "alfaJER",
-      "text": "VOIR LE PROFIL",
-      "href": "https://www.gentlemates.com/esports/player/alfaJER",
       "w": 230,
       "h": 307
     },
@@ -512,6 +513,14 @@
       "alt": "COD - KICKOFF TOURNAMENT - GROUPE A - PARISM8 - MATCH 3 VS HUNTSMEN",
       "text": "59:48",
       "href": "https://www.youtube.com/watch?v=FYpXZx0xh8I",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fj10xH3qT98A%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - GROUPE D - M8GREEN - MATCH 2 VS CAR",
+      "text": "1:33:28",
+      "href": "https://www.youtube.com/watch?v=j10xH3qT98A",
       "w": 220,
       "h": 165
     }
