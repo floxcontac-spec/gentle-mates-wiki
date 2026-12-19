@@ -2477,5 +2477,22 @@
     "stats": [],
     "photo": "images/players/alfajer.webp",
     "num": ""
+  },
+  "magnum": {
+    "id": "magnum",
+    "pseudo": "Magnum",
+    "real": "Martin Peňkov",
+    "nat": "Czech Republic",
+    "type": "player",
+    "status": "Actuel",
+    "join": "",
+    "games": ["VALORANT"],
+    "role": "Joueur",
+    "hist": [["VALORANT", "", "Joueur", "", "", "", "current", ""]],
+    "lq": [["VALORANT", "https://liquipedia.net/valorant/Magnum"]],
+    "bio": "",
+    "stats": [],
+    "photo": "images/players/magnum.webp",
+    "num": ""
   }
 }

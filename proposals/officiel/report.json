@@ -63,8 +63,9 @@
       "pseudo": "Alfajer",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/d45109f0-6cd0-41ec-8ed6-8947fc25814c.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "berryx",
@@ -137,6 +138,14 @@
       "had_photo": true,
       "downloaded": false,
       "skipped": "hors --only"
+    },
+    {
+      "id": "magnum",
+      "pseudo": "Magnum",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=valorant",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "marti",
@@ -235,14 +244,6 @@
       "href": "https://www.gentlemates.com/",
       "w": 774,
       "h": 750
-    },
-    {
-      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
-      "alt": "MAGNUM",
-      "text": "VOIR LE PROFIL",
-      "href": "https://www.gentlemates.com/esports/player/MAGNUM",
-      "w": 230,
-      "h": 307
     },
     {
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/2be71817-0174-4e85-ae8f-996c9d4c5e4b.png?width=500&height=667&quality=75",
@@ -521,6 +522,14 @@
       "alt": "COD - KICKOFF TOURNAMENT - GROUPE D - M8GREEN - MATCH 2 VS CAR",
       "text": "1:33:28",
       "href": "https://www.youtube.com/watch?v=j10xH3qT98A",
+      "w": 220,
+      "h": 165
+    },
+    {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FLEgCItn5WEs%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "COD - KICKOFF TOURNAMENT - GROUPE B - M8PINK - MATCH 2 VS BOS",
+      "text": "1:17:13",
+      "href": "https://www.youtube.com/watch?v=LEgCItn5WEs",
       "w": 220,
       "h": 165
     }
