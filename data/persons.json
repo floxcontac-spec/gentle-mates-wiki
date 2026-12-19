@@ -2460,5 +2460,22 @@
     "stats": [],
     "photo": "images/players/boaster.webp",
     "num": ""
+  },
+  "alfajer": {
+    "id": "alfajer",
+    "pseudo": "Alfajer",
+    "real": "Emir Ali Beder",
+    "nat": "Turkey",
+    "type": "player",
+    "status": "Actuel",
+    "join": "",
+    "games": ["VALORANT"],
+    "role": "Joueur",
+    "hist": [["VALORANT", "", "Joueur", "", "", "", "current", ""]],
+    "lq": [["VALORANT", "https://liquipedia.net/valorant/Alfajer"]],
+    "bio": "",
+    "stats": [],
+    "photo": "",
+    "num": ""
   }
 }
