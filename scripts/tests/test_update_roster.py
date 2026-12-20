@@ -12,6 +12,16 @@ HTML = ('<h2><span class="mw-headline">Player Roster</span></h2><table class="wi
         '<h2><span class="mw-headline">Former Players</span></h2><table class="wikitable roster-card">' + HEAD + row("Zzold", "Duelist", "2024-01-01") + '</table>')
 def infobox(pseudo, role="player"): return "{{Infobox player\n|id=%s\n|name=Nom %s\n|country=France\n|role=%s\n}}" % (pseudo, pseudo, role)
 
+def t2row(pid, pos, date, wiki="tft"):
+    return (f'<tr class="table2__row--body"><td><span class="block-player"><span class="flag"><a href="/{wiki}/Category:France">F</a></span>'
+            f'<span class="name"><a href="/{wiki}/{pid}">{pid}</a></span></span></td><td>Nom</td><td>{pos}</td><td>{date}</td></tr>')
+T2 = ('<h2><span>About</span></h2><div class="table2__title">Active Squad</div><div class="table2"><table class="table2__table table2__table--striped">'
+      '<thead><tr class="table2__row--head"><th>ID</th><th>Name</th><th>Position</th><th>Join Date</th></tr></thead><tbody>' + t2row("Zzalpha", "Player", "2026-11-27") + t2row("Zzbeta", "Player", "2026-11-27") + '</tbody></table></div>'
+      '<div class="table2__title">Active Organization</div><div class="table2"><table class="table2__table"><thead><tr><th>ID</th><th>Name</th><th>Position</th><th>Join Date</th></tr></thead><tbody>' + t2row("Zzcoach", "Head Coach", "2026-11-28") + '</tbody></table></div>'
+      '<div class="table2__title">Former Squad</div><div class="table2"><table class="table2__table"><thead><tr><th>ID</th><th>Name</th><th>Position</th><th>Join Date</th><th>Leave Date</th></tr></thead><tbody>' + t2row("Zzold", "Player", "2024-01-01").replace("</tr>", "<td>2025-01-01</td></tr>") + '</tbody></table></div>'
+      '<table class="table2__table sortable"><thead><tr><th>Date</th><th>Tournament</th><th>Place</th></tr></thead><tbody><tr><td>2026-01-01</td><td><a href="/tft/Some_Cup">Cup</a></td><td>1st</td></tr></tbody></table>'
+      '<table class="nowraplinks navbox-inner"><tr><td><a href="/tft/Gotaga">Gotaga</a></td></tr></table>')
+
 class T(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(); shutil.copytree(os.path.join(PROJECT, "data"), os.path.join(self.tmp, "data")); os.makedirs(os.path.join(self.tmp, "images/players"))
@@ -37,6 +47,16 @@ class TestParse(T):
     def test_parse_ignore_anciens(self):
         m = ur.parse_members(HTML); self.assertEqual([x["pseudo"] for x in m], ["Zzalpha", "Zzbeta", "Zzcoach"])
         self.assertEqual((m[0]["position"], m[0]["join"], m[0]["path"]), ("IGL", "2026-11-27", "/valorant/Zzalpha")); self.assertEqual(ur.kind_of(m[2]), "coach")
+
+class TestTable2(T):
+    def test_parse_table2(self):
+        m = ur.parse_members(T2)
+        self.assertEqual([y["pseudo"] for y in m], ["Zzalpha", "Zzbeta", "Zzcoach"])
+        self.assertEqual((m[0]["position"], m[0]["join"], m[0]["path"]), ("Player", "2026-11-27", "/tft/Zzalpha"))
+        self.assertEqual([ur.kind_of(y) for y in m], ["player", "player", "coach"])
+    def test_run_table2_cree_les_arrivees(self):
+        r = ur.run(self.args(team_url="https://liquipedia.net/valorant/Gentle_Mates", apply=True), self.get(T2))
+        self.assertEqual(sorted(r["created"]), ["zzalpha", "zzbeta", "zzcoach"])
 
 class TestRun(T):
     def test_rapport_ne_modifie_rien(self):
