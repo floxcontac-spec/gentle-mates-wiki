@@ -1,0 +1,122 @@
+{
+  "page": "Gentle Mates/Warzone",
+  "game": "call-of-duty-warzone",
+  "liquipedia": [
+    {
+      "pseudo": "Enkeo",
+      "path": "/callofduty/Enkeo",
+      "position": "",
+      "join": "2025-04-05",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Gromalok",
+      "path": "/callofduty/Gromalok",
+      "position": "",
+      "join": "2025-04-05",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Niasen",
+      "path": "/callofduty/Niasen",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/callofduty/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization"
+    },
+    {
+      "pseudo": "Brawks",
+      "path": "/callofduty/Brawks",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization"
+    }
+  ],
+  "officiel": [
+    {
+      "pseudo": "Enkeo",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "Équipes Esports Gentle Mates",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Gromalok",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "ENKEO",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Niasen",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "GROMALOK",
+      "kind": "player"
+    }
+  ],
+  "arrivals": [
+    {
+      "pseudo": "Niasen",
+      "path": "/callofduty/Niasen",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia",
+        "officiel"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "pending": [
+    {
+      "pseudo": "Gotaga",
+      "path": "/callofduty/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Brawks",
+      "path": "/callofduty/Brawks",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "departures": [
+    {
+      "id": "hallow",
+      "pseudo": "HalloW",
+      "kind": "player"
+    },
+    {
+      "id": "cored",
+      "pseudo": "Cored",
+      "kind": "coach"
+    }
+  ],
+  "conflicts": [],
+  "staff_non_verifie": []
+}

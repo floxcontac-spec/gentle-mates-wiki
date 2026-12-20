@@ -1888,11 +1888,11 @@
           "disb": ""
         }
       ],
-      "players": ["enkeo", "gromalok", "hallow"],
+      "players": ["enkeo", "gromalok", "niasen"],
       "inactive": [],
-      "coaches": ["cored"],
+      "coaches": [],
       "staff": [],
-      "former": []
+      "former": ["hallow", "cored"]
     }
   }
 }

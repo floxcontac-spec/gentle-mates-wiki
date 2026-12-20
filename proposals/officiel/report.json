@@ -65,7 +65,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "photo déjà présente (conservée)"
+      "skipped": "hors --only"
     },
     {
       "id": "alfajer",
@@ -194,13 +194,21 @@
       "skipped": "hors --only"
     },
     {
+      "id": "niasen",
+      "pseudo": "Niasen",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/warzone/4cfcf505-87d4-44b1-bd86-17b82011fc52.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=warzone",
+      "had_photo": false,
+      "downloaded": true
+    },
+    {
       "id": "pollo",
       "pseudo": "Pollo",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/c156e6a5-fb41-4f22-8e5b-3322eae944ce.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "photo déjà présente (conservée)"
+      "skipped": "hors --only"
     },
     {
       "id": "rax",
@@ -234,16 +242,18 @@
       "pseudo": "Scroll",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/fb84cc64-6731-4031-8748-ff3effc70161.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "sky",
       "pseudo": "Sky",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/3b5545bc-2471-4526-866d-600cea70ad2b.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "wawa",
