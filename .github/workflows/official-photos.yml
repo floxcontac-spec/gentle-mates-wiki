@@ -1,24 +1,22 @@
 name: Photos du site officiel Gentle Mates
+# Ouvre les pages esports de gentlemates.com dans un vrai navigateur (le site s'affiche en JavaScript), repère la photo de chaque
+# joueur d'après son pseudo et propose images/players/<id>.webp. Première exécution : laisser « download » décoché = rapport seul.
 on:
-  schedule:
-    - cron: "17 5 * * 1"
   workflow_dispatch:
     inputs:
-      limit:
-        description: "Nombre de fiches examinées (respect des limites de Liquipedia)"
-        default: "40"
+      download:
+        description: "Enregistrer les photos trouvées (décoché : rapport seul, aucune image enregistrée)"
+        type: boolean
+        default: false
       only_ids:
-        description: "Limiter à ces ids (séparés par des virgules) — optionnel"
-        default: ""
-      accept_ids:
-        description: "Ids dont la photo candidate a été vérifiée à la main (droits OK) : elle sera téléchargée"
+        description: "Limiter à ces ids de joueurs (séparés par des virgules) — optionnel"
         default: ""
 permissions:
   contents: write
   pull-requests: write
   actions: write
 concurrency:
-  group: fetch-photos
+  group: official-photos
   cancel-in-progress: false
 jobs:
   photos:
@@ -27,29 +25,36 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install pillow
-      - name: Chercher les photos (licence vérifiée uniquement)
+      - run: pip install pillow playwright
+      - run: python -m playwright install --with-deps chromium
+      - name: Lire le site officiel
         env:
           LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
-          IN_LIMIT: ${{ inputs.limit }}
+          IN_DOWNLOAD: ${{ inputs.download }}
           IN_ONLY: ${{ inputs.only_ids }}
-          IN_ACCEPT: ${{ inputs.accept_ids }}
         run: |
-          ARGS="--limit ${IN_LIMIT:-40}"
+          ARGS=""
+          [ "$IN_DOWNLOAD" = "true" ] && ARGS="--download"
           [ -n "$IN_ONLY" ] && ARGS="$ARGS --only $IN_ONLY"
-          [ -n "$IN_ACCEPT" ] && ARGS="$ARGS --accept $IN_ACCEPT"
-          python3 scripts/fetch_photos.py $ARGS
+          python3 scripts/fetch_official_photos.py $ARGS
       - run: python3 scripts/optimize_images.py
       - run: python3 scripts/validate.py
-      - name: Ouvrir / mettre à jour la Pull Request
+      - name: Ouvrir la Pull Request
         uses: peter-evans/create-pull-request@v7
         id: cpr
         with:
-          branch: auto/photos
+          add-paths: |
+            images/players
+            data/persons.json
+            data/photo-credits.json
+            proposals/officiel
+          branch: auto/photos-officiel
           delete-branch: true
-          commit-message: "images: nouvelles photos de joueurs"
-          title: "Photos : nouvelles photos à valider"
-          body: "Photos ajoutées dans images/players/. Les licences sont dans data/photo-credits.json. Vérifier chaque photo avant de fusionner."
+          commit-message: "images: photos du site officiel"
+          title: "Photos du site officiel : à vérifier"
+          body: |
+            Photos lues sur gentlemates.com. Le détail (joueurs reconnus, cas douteux, images non associées) est dans proposals/officiel/report.json.
+            Regarder chaque photo (onglet Files changed) avant de fusionner. Une fiche qui avait déjà une photo n'est jamais modifiée.
           labels: automatique
       - name: Lancer la validation sur la Pull Request
         if: ${{ steps.cpr.outputs.pull-request-number != '' }}
