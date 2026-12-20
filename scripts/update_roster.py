@@ -137,6 +137,19 @@ def cp_pseudo(m):
     a = (m.get("alt") or "").strip()
     return a if a and lib.norm(a) else m["slug"]
 
+def align_official(lp, off):
+    """Rapproche les pseudos du site officiel de ceux de Liquipedia quand ils ne diffèrent que par un suffixe
+    (« Double » / « Double61 »). Un seul rapprochement possible par membre, 4 caractères minimum. Retourne (off, notes)."""
+    if not off: return off, []
+    lpn = {lib.norm(m["pseudo"]): m["pseudo"] for m in lp}; out, notes = [], []
+    for m in off:
+        n = lib.norm(m["pseudo"])
+        if n in lpn: out.append(m); continue
+        cand = [v for k, v in lpn.items() if min(len(k), len(n)) >= 4 and (k.startswith(n) or n.startswith(k))]
+        if len(cand) == 1: notes.append(f"« {m['pseudo']} » (site officiel) rapproché de « {cand[0]} » (Liquipedia)"); out.append({**m, "pseudo": cand[0]})
+        else: out.append(m)
+    return out, notes
+
 def compare(lp, off, persons, games, slug, accept=()):
     """lp / off : listes de membres (off = None si le site officiel n'est pas disponible).
     Retourne arrivals (à appliquer), pending (une seule source sur deux : à valider), departures, conflicts, unchecked."""
@@ -196,6 +209,8 @@ def run(a, get=lib.http_json, scan_fn=None):
         print(f"Site officiel : {len(off)} membre(s) :")
         for x in off: print(f"   · {x['pseudo']:<18} [{x['kind']}] {x['section']}")
     elif a.official and slug not in SITE_GAME: print("Site officiel : pas de page pour ce jeu -> Liquipedia seule")
+    off, notes = align_official(lp, off)
+    for n in notes: print("Rapprochement :", n)
     arrivals, pending, departures, conflicts, unchecked = compare(lp, off, persons, games, slug, a.accept.split(","))
     tag = lambda x: f"{x['pseudo']} [{x['kind']}{', fiche existante' if x['existing_id'] else ''}; {'+'.join(x['sources'])}]"
     print(f"\n== {gname} ==\nArrivées confirmées ({len(arrivals)}) : " + (", ".join(map(tag, arrivals)) or "aucune"))
