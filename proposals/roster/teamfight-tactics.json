@@ -40,7 +40,7 @@
   ],
   "officiel": [
     {
-      "pseudo": "Double",
+      "pseudo": "Double61",
       "path": "",
       "position": "",
       "join": "",
@@ -74,8 +74,8 @@
   ],
   "arrivals": [
     {
-      "pseudo": "Gobosteur",
-      "path": "/tft/Gobosteur",
+      "pseudo": "Double61",
+      "path": "/tft/Double61",
       "position": "",
       "join": "2026-11-25",
       "section": "Active",
@@ -89,18 +89,6 @@
   ],
   "pending": [
     {
-      "pseudo": "Double61",
-      "path": "/tft/Double61",
-      "position": "",
-      "join": "2026-11-25",
-      "section": "Active",
-      "kind": "player",
-      "sources": [
-        "liquipedia"
-      ],
-      "existing_id": ""
-    },
-    {
       "pseudo": "Gotaga",
       "path": "/tft/Gotaga",
       "position": "",
@@ -111,27 +99,9 @@
         "liquipedia"
       ],
       "existing_id": ""
-    },
-    {
-      "pseudo": "Double",
-      "path": "",
-      "position": "",
-      "join": "",
-      "section": "Équipes Esports Gentle Mates",
-      "kind": "player",
-      "sources": [
-        "officiel"
-      ],
-      "existing_id": ""
     }
   ],
-  "departures": [
-    {
-      "id": "opale",
-      "pseudo": "Opale",
-      "kind": "player"
-    }
-  ],
+  "departures": [],
   "conflicts": [],
   "staff_non_verifie": []
 }
