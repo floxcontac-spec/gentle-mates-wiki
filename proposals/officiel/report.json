@@ -310,6 +310,14 @@
       "h": 750
     },
     {
+      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Fx1D_7elsiYM%2Fhqdefault.jpg&w=3840&q=75",
+      "alt": "VALO - PROJET BLENDER - SEMI FINAL - VS TL",
+      "text": "3:03:28",
+      "href": "https://www.youtube.com/watch?v=x1D_7elsiYM",
+      "w": 220,
+      "h": 165
+    },
+    {
       "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F3U6TTAkncNY%2Fhqdefault.jpg&w=3840&q=75",
       "alt": "VALO - PROJET BLENDER - QUARTER FINAL - VS BBL",
       "text": "2:04:26",
@@ -410,8 +418,8 @@
       "alt": "VCT 2026 - STAGE 1- PLAYOFF - ROUND 2 - VS EF",
       "text": "1:59:23",
       "href": "https://www.youtube.com/watch?v=zND5imO1Pgg",
-      "w": 220,
-      "h": 165
+      "w": 0,
+      "h": 0
     },
     {
       "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F-yr1wtIWyqo%2Fhqdefault.jpg&w=3840&q=75",
@@ -458,14 +466,6 @@
       "alt": "VCT 2026 - STAGE 1- MATCH 1 - VS FUT",
       "text": "3:09:11",
       "href": "https://www.youtube.com/watch?v=LiVSG7pgpuM",
-      "w": 0,
-      "h": 0
-    },
-    {
-      "src": "https://www.gentlemates.com/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FcC7ILbU34Ps%2Fhqdefault.jpg&w=3840&q=75",
-      "alt": "VCT - MASTER 1 - PLAYOFFS - LB ROUND 1 - VS AG",
-      "text": "3:03:16",
-      "href": "https://www.youtube.com/watch?v=cC7ILbU34Ps",
       "w": 0,
       "h": 0
     },
