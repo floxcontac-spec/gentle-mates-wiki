@@ -1,0 +1,247 @@
+{
+  "page": "Gentle Mates",
+  "game": "fortnite",
+  "liquipedia": [
+    {
+      "pseudo": "Vanyak3kk",
+      "path": "/fortnite/Vanyak3kk",
+      "position": "",
+      "join": "2024-06-13",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Akiira",
+      "path": "/fortnite/Akiira",
+      "position": "",
+      "join": "2024-12-04",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Rax",
+      "path": "/fortnite/Rax",
+      "position": "",
+      "join": "2026-09-22",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Pollo",
+      "path": "/fortnite/Pollo",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Scroll",
+      "path": "/fortnite/Scroll",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Sky",
+      "path": "/fortnite/Skyboy",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Brawks",
+      "path": "/fortnite/Brawks",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization"
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/fortnite/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization"
+    },
+    {
+      "pseudo": "Nikof",
+      "path": "/fortnite/Nikof",
+      "position": "",
+      "join": "2025-11-26",
+      "section": "Organization"
+    },
+    {
+      "pseudo": "Snayzy",
+      "path": "/fortnite/Snayzy",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Organization"
+    }
+  ],
+  "officiel": [
+    {
+      "pseudo": "Akiira",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "Équipes Esports Gentle Mates",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Pollo",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "AKIIRA",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Rax",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "POLLO",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Scroll",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "RAX",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Sky",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "SCROLL",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Vanyak3kk",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "SKY",
+      "kind": "player"
+    }
+  ],
+  "arrivals": [
+    {
+      "pseudo": "Akiira",
+      "path": "/fortnite/Akiira",
+      "position": "",
+      "join": "2024-12-04",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia",
+        "officiel"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Pollo",
+      "path": "/fortnite/Pollo",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia",
+        "officiel"
+      ],
+      "existing_id": "pollo"
+    },
+    {
+      "pseudo": "Scroll",
+      "path": "/fortnite/Scroll",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia",
+        "officiel"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Sky",
+      "path": "/fortnite/Skyboy",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia",
+        "officiel"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "pending": [
+    {
+      "pseudo": "Brawks",
+      "path": "/fortnite/Brawks",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/fortnite/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Nikof",
+      "path": "/fortnite/Nikof",
+      "position": "",
+      "join": "2025-11-26",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": "nikof"
+    },
+    {
+      "pseudo": "Snayzy",
+      "path": "/fortnite/Snayzy",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": "snayzy"
+    }
+  ],
+  "departures": [
+    {
+      "id": "kurama",
+      "pseudo": "Kurama",
+      "kind": "player"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "snayzy",
+      "pseudo": "Snayzy",
+      "kind": "player",
+      "liquipedia": true,
+      "officiel": false
+    }
+  ],
+  "staff_non_verifie": []
+}
