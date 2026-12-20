@@ -10,7 +10,7 @@ Principe : pour chaque page du site officiel, le script liste toutes les images 
 Les photos du site officiel appartiennent à l'organisation : voir la note de droits dans CLAUDE.md."""
 import argparse, datetime, io, json, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser
 sys.path.insert(0, os.path.dirname(__file__))
-from lib import ROOT, load, save, norm
+from lib import ROOT, load, save, norm, link_local_photos
 from fetch_photos import to_webp
 
 BASE = "https://www.gentlemates.com/esports"
@@ -94,6 +94,9 @@ def main(argv=None):
     a = ap.parse_args(argv)
     persons = load("persons"); cfg = load("sources")["photos"]; today = datetime.date.today().isoformat()
     cred = load("photo-credits") if os.path.exists(os.path.join(ROOT, "data/photo-credits.json")) else {}
+    only = set(filter(None, (a.only or "").split(","))) or None
+    for pid in link_local_photos(persons, only):
+        print(f"photo déjà présente dans le dépôt : {pid} -> {persons[pid]['photo']} (liée" + ("" if a.download else ", rapport seul : non enregistrée") + ")")
     state = {}
     def hook(pages, allc, fetch):
         sure, doubt = match(allc, persons)
