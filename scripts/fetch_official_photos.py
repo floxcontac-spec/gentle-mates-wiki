@@ -50,7 +50,7 @@ def match(cands, persons):
     """Retourne (sûrs, douteux) : sûrs = {id: candidat}, douteux = liste de {id, raison, candidat}."""
     idx = {}
     for p in persons.values():
-        for k in {norm(p.get("pseudo")), norm(p.get("real"))}:
+        for k in {norm(p.get("pseudo")), norm(p.get("real"))} | {norm(x) for x in p.get("aliases", [])}:
             if len(k) >= 2: idx.setdefault(k, set()).add(p["id"])
     sure, doubt = {}, []
     for c in filter(usable, cands):
