@@ -156,6 +156,8 @@ def compare(lp, off, persons, games, slug, accept=()):
     d = games["data"][slug]; lists = {"player": "players", "coach": "coaches", "staff": "staff"}
     wiki_ids = {k: list(d.get(v, [])) for k, v in lists.items()}; all_wiki = {i for v in wiki_ids.values() for i in v}
     by_norm = {lib.norm(p["pseudo"]): p["id"] for p in persons.values()}
+    for p in persons.values():
+        for x in p.get("aliases", []): by_norm.setdefault(lib.norm(x), p["id"])   # autres noms d'un profil fusionné
     accept = {lib.norm(x) for x in accept if x}
     seen = {}
     for src, ms in (("liquipedia", lp), ("officiel", off or [])):
