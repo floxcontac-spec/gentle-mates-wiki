@@ -1,5 +1,5 @@
 """Outils communs aux scripts d'automatisation (stdlib uniquement, sauf Pillow pour les images)."""
-import gzip, json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
+import difflib, gzip, json, os, re, sys, time, unicodedata, urllib.request, urllib.error, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 
@@ -28,18 +28,48 @@ def save(name, obj):
 
 def norm(t): return re.sub(r"[^a-z0-9]", "", str(t or "").lower())
 
+def _k(t):
+    """Clé de comparaison : sans accents, minuscules, lettres et chiffres seulement."""
+    return norm(unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode())
+
+def _files():
+    d = os.path.join(ROOT, "images/players")
+    return [f for f in sorted(os.listdir(d)) if os.path.splitext(f)[1].lower() in (".webp", ".png", ".jpg", ".jpeg")] if os.path.isdir(d) else []
+
 def local_photo(pid, pseudo=""):
     """Photo déjà présente dans images/players/ : <id>.webp en priorité, sinon même nom sans tenir compte des majuscules,
-    du pseudo ou de l'extension (webp, png, jpg). Rien n'est renommé : le chemin réel du fichier est retourné ('' si aucun)."""
-    d = os.path.join(ROOT, "images/players")
-    if not os.path.isdir(d): return ""
-    keys = {norm(pid), norm(pseudo)} - {""}; best = None
-    for f in sorted(os.listdir(d)):
-        stem, ext = os.path.splitext(f); ext = ext.lower()
-        if ext not in (".webp", ".png", ".jpg", ".jpeg") or norm(stem) not in keys: continue
-        rank = (f != f"{pid}.webp", ext != ".webp", f)
+    des accents, du pseudo ou de l'extension (webp, png, jpg). Rien n'est renommé : le chemin réel du fichier est retourné ('' si aucun).
+    Pas de recherche par nom approchant : en cas de différence (« double » / « double61 »), renommer le fichier en <id>.webp."""
+    keys = {_k(pid), _k(pseudo)} - {""}; best = None
+    for f in _files():
+        stem, ext = os.path.splitext(f)
+        if _k(stem) not in keys: continue
+        rank = (f != f"{pid}.webp", ext.lower() != ".webp", f)
         if best is None or rank < best[0]: best = (rank, f)
     return f"images/players/{best[1]}" if best else ""
+
+def unlinked_photos(persons):
+    """Fichiers de images/players/ qu'aucune fiche n'utilise, avec la raison (jamais modifié, simple rapport).
+    Retourne [(fichier, raison)]."""
+    used = {os.path.basename(p.get("photo", "")) for p in persons.values() if p.get("photo")}
+    names = {}
+    for p in persons.values():
+        for k in {_k(p["id"]), _k(p.get("pseudo", ""))} - {""}: names.setdefault(k, p)
+    out = []
+    for f in _files():
+        if f in used: continue
+        k = _k(os.path.splitext(f)[0]); o = names.get(k)
+        if o: out.append((f, f"la fiche « {o['id']} » a déjà la photo {o['photo']}" if o.get("photo") else f"la fiche « {o['id']} » existe mais n'a pas été traitée (limitée par only_ids ?)"))
+        else:
+            near = [names[n]["id"] for n in difflib.get_close_matches(k, list(names), n=2, cutoff=0.6)]
+            out.append((f, "aucune fiche à ce nom" + (f" — proche : {', '.join(dict.fromkeys(near))} (renommer le fichier en <id>.webp, ou créer la fiche)" if near else " — créer la fiche (workflow « Créer une fiche joueur ») ou corriger le nom du fichier")))
+    return out
+
+def print_unlinked(persons):
+    rows = unlinked_photos(persons)
+    if rows:
+        print(f"\nPhotos présentes dans images/players/ mais non reliées à une fiche ({len(rows)}) :")
+        for f, why in rows: print(f"  - {f} : {why}")
 
 def link_local_photos(persons, only=None):
     """Pour chaque fiche SANS photo, relie la photo déjà présente dans images/players/ (sans rien télécharger ni écraser).
