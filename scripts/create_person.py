@@ -75,7 +75,8 @@ def add_one(url, a, persons, games, flags, get):
     kind = a.type if a.type != "auto" else guess_type(info["role"])
     label = a.role or default_label(kind, info["role"])
     pseudo = info["pseudo"]; pid = make_id(pseudo); warn = []
-    dup = next((p for p in persons.values() if p["id"] == pid or lib.norm(p["pseudo"]) == lib.norm(pseudo)), None)
+    dup = next((p for p in persons.values() if p["id"] == pid or lib.norm(p["pseudo"]) == lib.norm(pseudo)
+                or lib.norm(pseudo) in {lib.norm(x) for x in p.get("aliases", [])}), None)
     if dup:
         same = not info["real"] or not dup.get("real") or lib.norm(dup["real"]) == lib.norm(info["real"])
         if same:
