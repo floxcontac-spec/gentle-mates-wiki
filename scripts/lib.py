@@ -28,6 +28,29 @@ def save(name, obj):
 
 def norm(t): return re.sub(r"[^a-z0-9]", "", str(t or "").lower())
 
+def local_photo(pid, pseudo=""):
+    """Photo déjà présente dans images/players/ : <id>.webp en priorité, sinon même nom sans tenir compte des majuscules,
+    du pseudo ou de l'extension (webp, png, jpg). Rien n'est renommé : le chemin réel du fichier est retourné ('' si aucun)."""
+    d = os.path.join(ROOT, "images/players")
+    if not os.path.isdir(d): return ""
+    keys = {norm(pid), norm(pseudo)} - {""}; best = None
+    for f in sorted(os.listdir(d)):
+        stem, ext = os.path.splitext(f); ext = ext.lower()
+        if ext not in (".webp", ".png", ".jpg", ".jpeg") or norm(stem) not in keys: continue
+        rank = (f != f"{pid}.webp", ext != ".webp", f)
+        if best is None or rank < best[0]: best = (rank, f)
+    return f"images/players/{best[1]}" if best else ""
+
+def link_local_photos(persons, only=None):
+    """Pour chaque fiche SANS photo, relie la photo déjà présente dans images/players/ (sans rien télécharger ni écraser).
+    Modifie `persons` en mémoire ; retourne la liste des ids reliés."""
+    linked = []
+    for pid, p in persons.items():
+        if p.get("photo") or (only and pid not in only): continue
+        ph = local_photo(pid, p.get("pseudo", ""))
+        if ph: p["photo"] = ph; linked.append(pid)
+    return linked
+
 _last = {}
 def _throttle(host, gap):
     d = time.time() - _last.get(host, 0)
