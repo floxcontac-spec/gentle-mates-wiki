@@ -2633,5 +2633,39 @@
     "stats": [],
     "photo": "images/players/niasen.webp",
     "num": ""
+  },
+  "kaplan": {
+    "id": "kaplan",
+    "pseudo": "kaplan",
+    "real": "Adam Kaplan",
+    "nat": "United States",
+    "type": "staff",
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["VALORANT"],
+    "role": "Staff",
+    "hist": [["VALORANT", "", "Staff", "", "2026-11-25", "", "current", ""]],
+    "lq": [["VALORANT", "https://liquipedia.net/valorant/Kaplan"]],
+    "bio": "",
+    "stats": [],
+    "photo": "",
+    "num": ""
+  },
+  "desmo": {
+    "id": "desmo",
+    "pseudo": "Desmo",
+    "real": "Casper Rasmussen",
+    "nat": "Denmark",
+    "type": "staff",
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["VALORANT"],
+    "role": "Staff",
+    "hist": [["VALORANT", "", "Staff", "", "2026-11-25", "", "current", ""]],
+    "lq": [["VALORANT", "https://liquipedia.net/valorant/Desmo"]],
+    "bio": "",
+    "stats": [],
+    "photo": "",
+    "num": ""
   }
 }
