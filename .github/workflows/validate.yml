@@ -20,6 +20,8 @@ jobs:
         run: python3 scripts/validate.py
       - name: Poids des photos
         run: python3 scripts/optimize_images.py --check
+      - name: Syntaxe Python (scripts)
+        run: python3 -m py_compile scripts/*.py
       - name: Syntaxe JavaScript
         run: for f in js/*.js; do node --check "$f"; done
       - name: Tests des scripts d'automatisation
