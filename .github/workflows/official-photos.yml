@@ -1,4 +1,4 @@
-name: Photos des joueurs
+name: Photos du site officiel Gentle Mates
 on:
   schedule:
     - cron: "17 5 * * 1"
