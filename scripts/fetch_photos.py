@@ -10,7 +10,7 @@ Règles de sécurité (voir CLAUDE.md) :
 Variables d'environnement : LIQUIPEDIA_USER_AGENT (obligatoire). Aucune clé API n'est nécessaire."""
 import argparse, io, os, re, sys, urllib.parse, datetime
 sys.path.insert(0, os.path.dirname(__file__))
-from lib import ROOT, load, save, user_agent, http_json, http_get, link_local_photos
+from lib import ROOT, load, save, user_agent, http_json, http_get, link_local_photos, print_unlinked as lib_print_unlinked
 
 def parse_lq(url):
     m = re.match(r"https://liquipedia\.net/([^/]+)/(.+)$", url)
@@ -47,6 +47,7 @@ def run(args, ua, find=find_image, get=http_get):
     only = set(filter(None, (args.only or "").split(",")))
     linked = link_local_photos(persons, only or None)
     for pid in linked: print(f"  {pid} : photo déjà présente dans le dépôt -> {persons[pid]['photo']} (liée, rien téléchargé)")
+    lib_print_unlinked(persons)
     targets = [p for p in persons.values() if (not p.get("photo") or args.force) and p.get("lq") and (not args.only or p["id"] in args.only.split(","))]
     n = 0; today = datetime.date.today().isoformat()
     for p in targets:
