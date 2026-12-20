@@ -2661,7 +2661,7 @@
     "join": "2026-11-25",
     "games": ["VALORANT"],
     "role": "Staff",
-    "hist": [["VALORANT", "", "Staff", "", "2026-11-25", "", "current", ""]],
+    "hist": [["VALORANT", "", "Staff", "", "2026-11-25", "", "current", ""], ["VALORANT", "", "Assistant coach", "", "2026-11-25", "", "current", ""]],
     "lq": [["VALORANT", "https://liquipedia.net/valorant/Desmo"]],
     "bio": "",
     "stats": [],
