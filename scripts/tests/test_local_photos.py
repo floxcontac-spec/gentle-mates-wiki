@@ -21,6 +21,17 @@ class TestLocal(T):
         self.assertEqual(lib.local_photo("zzloc", "ZzLoc"), "")
         self.put("ZZLOC.png"); self.assertEqual(lib.local_photo("zzloc", "ZzLoc"), "images/players/ZZLOC.png")
         self.put("zzloc.webp"); self.assertEqual(lib.local_photo("zzloc", "ZzLoc"), "images/players/zzloc.webp")
+    def test_nom_different_non_relie(self):
+        P = lib.load("persons"); P["zzdouble61"] = {**P["zzloc"], "id": "zzdouble61", "pseudo": "Zzdouble61", "lq": []}; self.put("Zzdouble.png")
+        self.assertEqual(lib.local_photo("zzdouble61", "Zzdouble61"), "")
+    def test_rapport_photos_non_reliees(self):
+        P = lib.load("persons"); P["zzdouble61"] = {**P["zzloc"], "id": "zzdouble61", "pseudo": "Zzdouble61", "lq": []}; lib.save("persons", P)
+        self.put("Zzdouble.png"); self.put("Qqqinconnu.png"); self.put("Zzloc.png"); P = lib.load("persons"); P["zzloc"]["photo"] = "images/players/autre.webp"
+        r = dict(lib.unlinked_photos(P))
+        self.assertIn("proche : zzdouble61", r["Zzdouble.png"]); self.assertIn("a déjà la photo", r["Zzloc.png"]); self.assertIn("aucune fiche", r["Qqqinconnu.png"])
+    def test_accents_ignores(self):
+        P = lib.load("persons"); P["zzremi"] = {**P["zzloc"], "id": "zzremi", "pseudo": "Zzrémi", "lq": []}; self.put("Zzremi.png")
+        self.assertEqual(lib.local_photo("zzremi", "Zzrémi"), "images/players/Zzremi.png")
     def test_link_ne_touche_pas_aux_fiches_avec_photo(self):
         self.put("zzloc.webp"); P = lib.load("persons"); P["zzloc"]["photo"] = "images/players/autre.webp"
         self.assertEqual(lib.link_local_photos(P), []); self.assertEqual(P["zzloc"]["photo"], "images/players/autre.webp")
