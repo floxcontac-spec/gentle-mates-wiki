@@ -108,8 +108,9 @@
       "pseudo": "Gobosteur",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/teamfight-tactics/950f7ff2-9517-4ee7-9de4-ee6c263a965e.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "gromalok",

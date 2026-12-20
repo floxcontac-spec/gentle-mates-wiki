@@ -2545,5 +2545,22 @@
     "stats": [],
     "photo": "images/players/gobosteur.webp",
     "num": ""
+  },
+  "double61": {
+    "id": "double61",
+    "pseudo": "Double61",
+    "real": "Emre Demirtas",
+    "nat": "France",
+    "type": "player",
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["Teamfight Tactics"],
+    "role": "Joueur",
+    "hist": [["Teamfight Tactics", "", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Teamfight Tactics", "https://liquipedia.net/tft/Double61"]],
+    "bio": "",
+    "stats": [],
+    "photo": "",
+    "num": ""
   }
 }
