@@ -21,48 +21,71 @@ SKIP_SECTION = re.compile(r"former|alumni|inactive|history|transfer|results|achi
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}")
 
 class RosterHTML(HTMLParser):
-    """Extrait les lignes des tableaux « roster-card » avec le dernier titre rencontré."""
+    """Extrait les lignes des tableaux de roster : anciens « roster-card » et nouveaux « table2__table » (ActiveSquadAuto…).
+    Retient pour chaque ligne le dernier titre (h2-h4 ou bloc table2__title) et les en-têtes de colonnes de son tableau."""
     def __init__(self):
-        super().__init__(); self.section = ""; self.rows = []; self.in_head = False; self.head = ""; self.table = 0
-        self.row = None; self.cell = None; self.cells = []; self.href = None
+        super().__init__(); self.section = ""; self.rows = []; self.in_head = False; self.in_title = False; self.head = ""
+        self.stack = []; self.row = None; self.cell = None; self.cur_a = None
     def handle_starttag(self, tag, attrs):
         a = dict(attrs); cls = a.get("class", "") or ""
         if tag in ("h2", "h3", "h4"): self.in_head = True; self.head = ""
-        elif tag == "table" and "roster-card" in cls: self.table += 1
-        elif tag == "tr" and self.table: self.row = {"cells": [], "href": "", "section": self.section, "cls": cls}
-        elif tag in ("td", "th") and self.row is not None: self.cell = {"cls": cls, "text": "", "href": ""}
+        elif tag == "div" and "table2__title" in cls: self.in_title = True; self.head = ""
+        elif tag == "table":
+            legacy = "roster-card" in cls
+            self.stack.append({"ok": legacy or "table2__table" in cls, "legacy": legacy, "headers": [], "section": self.section})
+        elif tag == "tr" and self.stack and self.stack[-1]["ok"]: self.row = {"cells": [], "table": self.stack[-1]}
+        elif tag in ("td", "th") and self.row is not None: self.cell = {"cls": cls, "text": "", "href": "", "a_text": "", "th": tag == "th"}
         elif tag == "a" and self.cell is not None and not self.cell["href"]:
             h = a.get("href", "") or ""
-            if h.startswith("/") and ":" not in h.split("/")[-1] and "redlink" not in h: self.cell["href"] = h
+            if h.startswith("/") and ":" not in h.split("/")[-1] and "redlink" not in h: self.cell["href"] = h; self.cur_a = self.cell
     def handle_endtag(self, tag):
-        if tag in ("h2", "h3", "h4") and self.in_head: self.in_head = False; self.section = self.head.replace("[edit]", "").strip()
+        if tag in ("h2", "h3", "h4") and self.in_head: self.in_head = False; self.section = re.sub(r"\s+", " ", self.head.replace("[edit]", "")).strip()
+        elif tag == "div" and self.in_title: self.in_title = False; self.section = re.sub(r"\s+", " ", self.head).strip()
+        elif tag == "a": self.cur_a = None
         elif tag in ("td", "th") and self.cell is not None and self.row is not None: self.row["cells"].append(self.cell); self.cell = None
         elif tag == "tr" and self.row is not None:
-            if self.row["cells"]: self.rows.append(self.row)
+            cells, tb = self.row["cells"], self.row["table"]
+            if cells and all(c["th"] for c in cells): tb["headers"] = [re.sub(r"\s+", " ", c["text"]).strip().lower() for c in cells]
+            elif cells: self.rows.append({"cells": cells, "table": tb, "section": tb["section"]})
             self.row = None
-        elif tag == "table" and self.table: self.table -= 1
+        elif tag == "table" and self.stack: self.stack.pop()
     def handle_data(self, d):
-        if self.in_head: self.head += d
+        if self.in_head or self.in_title: self.head += d
         if self.cell is not None: self.cell["text"] += d
+        if self.cur_a is not None: self.cur_a["a_text"] += d
+
+def _col(headers, pattern):
+    return next((i for i, h in enumerate(headers) if re.search(pattern, h)), None)
 
 def parse_members(html):
-    """Retourne la liste des membres actuels lus sur la page : {pseudo, path, position, join, section}."""
+    """Retourne la liste des membres actuels lus sur la page : {pseudo, path, position, join, section}.
+    Ignorés : sections « anciens / inactifs », tableaux avec une colonne « Leave Date », tableaux qui ne sont pas des rosters."""
     p = RosterHTML(); p.feed(html); out = []
     for r in p.rows:
+        tb = r["table"]; h = tb["headers"]; cells = r["cells"]
         if r["section"] and SKIP_SECTION.search(r["section"]): continue
-        idc = next((c for c in r["cells"] if re.search(r"\bID\b", c["cls"]) and c["href"]), None) or next((c for c in r["cells"] if c["href"]), None)
+        if any("leave" in x or "left" == x for x in h): continue
+        if not tb["legacy"]:
+            if not any(re.search(r"join|position|role", x) or x in ("id", "player", "name") for x in h): continue
+            if any(re.search(r"tournament|place|prize|opponent|score|result", x) for x in h): continue
+        idc = next((c for c in cells if re.search(r"\bID\b", c["cls"]) and c["href"]), None) or next((c for c in cells if c["href"]), None)
         if not idc: continue
-        pseudo = re.sub(r"\s+", " ", idc["text"]).strip()
+        pseudo = re.sub(r"\s+", " ", idc["a_text"] or idc["text"]).strip()
         if not pseudo: continue
-        pos = next((re.sub(r"(?i)^position:\s*", "", re.sub(r"\s+", " ", c["text"]).strip()) for c in r["cells"] if "Position" in c["cls"]), "")
-        d = next((DATE.search(c["text"]).group(0) for c in r["cells"] if DATE.search(c["text"]) and "leave" not in c["cls"].lower()), "")
+        ip, ij = _col(h, r"position|role"), _col(h, r"join")
+        pos = ""
+        if ip is not None and ip < len(cells): pos = re.sub(r"\s+", " ", cells[ip]["text"]).strip()
+        else: pos = next((re.sub(r"\s+", " ", c["text"]).strip() for c in cells if "Position" in c["cls"]), "")
+        pos = re.sub(r"(?i)^position:\s*", "", pos)
+        if ij is not None and ij < len(cells): d = (DATE.search(cells[ij]["text"]) or [""])[0] if DATE.search(cells[ij]["text"]) else ""
+        else: d = next((DATE.search(c["text"]).group(0) for c in cells if DATE.search(c["text"]) and "leave" not in c["cls"].lower()), "")
         out.append({"pseudo": pseudo, "path": idc["href"], "position": pos, "join": d, "section": r["section"]})
     return out
 
 def kind_of(m):
     k = cp.guess_type(m["position"])
     if k == "player" and re.search(r"coach", m["section"] or "", re.I): return "coach"
-    if k == "player" and re.search(r"staff|management|organi[sz]ation", m["section"] or "", re.I) and m["position"]: return "staff"
+    if k == "player" and re.search(r"staff|management|organi[sz]ation", m["section"] or "", re.I): return "staff"
     return k
 
 def fetch_team_html(wiki, title, ua, get):
