@@ -98,7 +98,7 @@ for i, x in enumerate(D["media"]): chk_path(x.get("src"), f"media[{i}].src", "im
 for f in os.listdir(os.path.join(ROOT, "images/players")):
     p = os.path.join(ROOT, "images/players", f)
     if os.path.getsize(p) > 300_000: W(f"images/players/{f} : {os.path.getsize(p)//1024} Ko (> 300 Ko, lancer scripts/optimize_images.py)")
-    if f.endswith(".webp") and f[:-5] not in P and f != ".gitkeep": W(f"images/players/{f} : aucune fiche correspondante")
+    if f.endswith(".webp") and f[:-5] not in P and f != ".gitkeep" and not any(q.get("photo") == f"images/players/{f}" for q in P.values()): W(f"images/players/{f} : aucune fiche correspondante")
 
 print(f"{len(P)} personnes · {len([k for k in G['data']])} jeux · {len(M['manual'])+len(M['auto'])} matchs · {len(D['news'])} actus · {len(D['videos'])} vidéos")
 for w in warns: print("AVERTISSEMENT", w)
