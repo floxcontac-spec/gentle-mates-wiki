@@ -10,6 +10,7 @@ Principe : pour chaque page du site officiel, le script liste toutes les images 
 Les photos du site officiel appartiennent à l'organisation : voir la note de droits dans CLAUDE.md."""
 import argparse, datetime, io, json, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser
 sys.path.insert(0, os.path.dirname(__file__))
+import lib
 from lib import ROOT, load, save, norm, link_local_photos
 from fetch_photos import to_webp
 
@@ -97,6 +98,7 @@ def main(argv=None):
     only = set(filter(None, (a.only or "").split(","))) or None
     for pid in link_local_photos(persons, only):
         print(f"photo déjà présente dans le dépôt : {pid} -> {persons[pid]['photo']} (liée" + ("" if a.download else ", rapport seul : non enregistrée") + ")")
+    lib.print_unlinked(persons)
     state = {}
     def hook(pages, allc, fetch):
         sure, doubt = match(allc, persons)
@@ -127,4 +129,4 @@ def main(argv=None):
     print(f"{rep['images_found']} image(s) vue(s), {len(rep['matched'])} joueur(s) reconnu(s) sûrement, {len(rep['doubtful'])} cas douteux, {ok} photo(s) enregistrée(s)")
     return rep
 
-if __name__ == "__main__": main()
+if __name__ == "__main__": main()_main__": main()
