@@ -1,0 +1,139 @@
+{
+  "page": "Gentle Mates",
+  "game": "valorant",
+  "liquipedia": [
+    {
+      "pseudo": "Alfajer",
+      "path": "/valorant/Alfajer",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Boaster",
+      "path": "/valorant/Boaster",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "kozzy",
+      "path": "/valorant/Kozzy",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Magnum",
+      "path": "/valorant/Magnum",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Ruxic",
+      "path": "/valorant/Ruxic",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "kaplan",
+      "path": "/valorant/Kaplan",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Organization"
+    },
+    {
+      "pseudo": "Desmo",
+      "path": "/valorant/Desmo",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Organization"
+    },
+    {
+      "pseudo": "beyAz",
+      "path": "/valorant/BeyAz",
+      "position": "",
+      "join": "2024-12-04",
+      "section": "Organization"
+    }
+  ],
+  "officiel": [
+    {
+      "pseudo": "Boaster",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "Équipes Esports Gentle Mates",
+      "kind": "player"
+    },
+    {
+      "pseudo": "MAGNUM",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "BOASTER",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Ruxic",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "MAGNUM",
+      "kind": "player"
+    },
+    {
+      "pseudo": "alfaJER",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "RUXIC",
+      "kind": "player"
+    },
+    {
+      "pseudo": "kozzy",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "ALFAJER",
+      "kind": "player"
+    }
+  ],
+  "arrivals": [
+    {
+      "pseudo": "kaplan",
+      "path": "/valorant/Kaplan",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Desmo",
+      "path": "/valorant/Desmo",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "pending": [],
+  "departures": [],
+  "conflicts": [],
+  "staff_non_verifie": [
+    "AzoX",
+    "ManyFender",
+    "Placido",
+    "Luinwes"
+  ]
+}

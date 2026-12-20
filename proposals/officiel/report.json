@@ -198,8 +198,9 @@
       "pseudo": "Niasen",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/warzone/4cfcf505-87d4-44b1-bd86-17b82011fc52.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=warzone",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "pollo",
