@@ -129,4 +129,5 @@ def main(argv=None):
     print(f"{rep['images_found']} image(s) vue(s), {len(rep['matched'])} joueur(s) reconnu(s) sûrement, {len(rep['doubtful'])} cas douteux, {ok} photo(s) enregistrée(s)")
     return rep
 
+if __name__ == "__main__": main()
 if __name__ == "__main__": main()_main__": main()
