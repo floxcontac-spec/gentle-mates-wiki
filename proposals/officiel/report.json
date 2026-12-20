@@ -65,7 +65,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "photo déjà présente (conservée)"
+      "skipped": "hors --only"
     },
     {
       "id": "alfajer",
@@ -200,7 +200,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "photo déjà présente (conservée)"
+      "skipped": "hors --only"
     },
     {
       "id": "rax",
@@ -234,16 +234,18 @@
       "pseudo": "Scroll",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/fb84cc64-6731-4031-8748-ff3effc70161.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "sky",
       "pseudo": "Sky",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/3b5545bc-2471-4526-866d-600cea70ad2b.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "wawa",

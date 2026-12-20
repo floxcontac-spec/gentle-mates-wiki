@@ -2616,5 +2616,22 @@
     "stats": [],
     "photo": "images/players/sky.webp",
     "num": ""
+  },
+  "ferra": {
+    "id": "ferra",
+    "pseudo": "Ferra",
+    "real": "Victor Francal",
+    "nat": "France",
+    "type": "coach",
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["Rocket League"],
+    "role": "Coach",
+    "hist": [["Rocket League", "", "Coach", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Ferra"]],
+    "bio": "",
+    "stats": [],
+    "photo": "",
+    "num": ""
   }
 }
