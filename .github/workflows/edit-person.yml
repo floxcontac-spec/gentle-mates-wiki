@@ -1,0 +1,111 @@
+name: Modifier un profil
+# Modifier une fiche (joueur / coach / staff), changer sa catégorie, fusionner deux profils, renommer un id, ajuster les rosters.
+# Tout passe par une Pull Request à relire : rien n'est publié tant que tu ne l'as pas fusionnée.
+# « Essai à blanc » coché : le journal montre ce qui changerait, sans rien écrire ni ouvrir de Pull Request.
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: "Que faire ?"
+        type: choice
+        default: modifier
+        options: [modifier, ajouter-a-une-liste, retirer-d-une-liste, changer-de-categorie, fusionner, renommer-l-id, roster-ajouter, roster-retirer]
+      person_id:
+        description: "Id du profil (visible dans l'adresse #joueur/<id>). Fusion : le profil À GARDER"
+        required: true
+      other_id:
+        description: "Fusion : id du profil à ABSORBER (il sera supprimé) · Renommer : le nouvel id"
+        default: ""
+      field:
+        description: "Champ à modifier (ex. real, nat, bio, join, status, role, num, born, earn, games, hist.0.4, lq.0.1, stats.0.1) · listes : hist, lq, stats, games"
+        default: ""
+      value:
+        description: "Nouvelle valeur (JSON pour une ligne d'historique / lien / stat à ajouter) · retirer : numéro de l'élément, à partir de 0"
+        default: ""
+      new_type:
+        description: "Nouvelle catégorie (changer-de-categorie)"
+        type: choice
+        default: player
+        options: [player, coach, staff]
+      role_label:
+        description: "Rôle affiché pour la nouvelle catégorie (ex. Head Coach, Team Manager) — vide = automatique"
+        default: ""
+      game_slug:
+        description: "Rosters : jeu (ex. valorant, rocket-league, call-of-duty-warzone)"
+        default: ""
+      roster_list:
+        description: "Rosters : liste du jeu"
+        type: choice
+        default: players
+        options: [players, coaches, staff, former, inactive]
+      dry_run:
+        description: "Essai à blanc : voir ce qui changerait sans rien écrire"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: edit-person
+  cancel-in-progress: false
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Appliquer la modification
+        env:
+          OP: ${{ inputs.operation }}
+          PID: ${{ inputs.person_id }}
+          OTHER: ${{ inputs.other_id }}
+          FIELD: ${{ inputs.field }}
+          VALUE: ${{ inputs.value }}
+          NEWTYPE: ${{ inputs.new_type }}
+          ROLE: ${{ inputs.role_label }}
+          SLUG: ${{ inputs.game_slug }}
+          RLIST: ${{ inputs.roster_list }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          FLAGS=()
+          [ "$DRY" = "true" ] && FLAGS+=(--dry-run)
+          [ -n "$ROLE" ] && FLAGS+=(--role "$ROLE")
+          case "$OP" in
+            modifier)              ARGS=(set "$PID" "$FIELD" "$VALUE") ;;
+            ajouter-a-une-liste)   ARGS=(append "$PID" "$FIELD" "$VALUE") ;;
+            retirer-d-une-liste)   ARGS=(remove "$PID" "$FIELD" "$VALUE") ;;
+            changer-de-categorie)  ARGS=(category "$PID" "$NEWTYPE") ;;
+            fusionner)             ARGS=(merge "$PID" "$OTHER") ;;
+            renommer-l-id)         ARGS=(rename "$PID" "$OTHER") ;;
+            roster-ajouter)        ARGS=(roster "$PID" "$SLUG" "$RLIST" add) ;;
+            roster-retirer)        ARGS=(roster "$PID" "$SLUG" "$RLIST" remove) ;;
+          esac
+          python3 scripts/edit_person.py "${FLAGS[@]}" "${ARGS[0]}" -- "${ARGS[@]:1}" | tee /tmp/resume.md
+      - name: Valider avant toute publication
+        if: ${{ !inputs.dry_run }}
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request
+        if: ${{ !inputs.dry_run }}
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+            data/site.json
+            data/club.json
+            data/photo-credits.json
+          branch: auto/profil-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "data: ${{ inputs.operation }} ${{ inputs.person_id }}"
+          title: "Profil : ${{ inputs.operation }} — ${{ inputs.person_id }}"
+          body-path: /tmp/resume.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
