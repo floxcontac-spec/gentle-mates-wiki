@@ -1631,11 +1631,11 @@
     "real": "Corentin Quellier",
     "nat": "France",
     "type": "player",
-    "status": "Actuel",
+    "status": "Ancien",
     "join": "2026-04-30",
     "games": ["Teamfight Tactics"],
     "role": "Joueur",
-    "hist": [["Teamfight Tactics", "", "Joueur", "", "2026-04-30", "", "current", ""]],
+    "hist": [["Teamfight Tactics", "", "Joueur", "", "2026-04-30", "", "former", ""]],
     "lq": [["Teamfight Tactics", "https://liquipedia.net/tft/Opale"]],
     "bio": "",
     "stats": [],
@@ -2527,6 +2527,23 @@
     "bio": "",
     "stats": [],
     "photo": "images/players/magnum.webp",
+    "num": ""
+  },
+  "gobosteur": {
+    "id": "gobosteur",
+    "pseudo": "Gobosteur",
+    "real": "Gabriel Brault",
+    "nat": "France",
+    "type": "player",
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["Teamfight Tactics"],
+    "role": "Joueur",
+    "hist": [["Teamfight Tactics", "", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Teamfight Tactics", "https://liquipedia.net/tft/Gobosteur"]],
+    "bio": "",
+    "stats": [],
+    "photo": "images/players/gobosteur.webp",
     "num": ""
   }
 }

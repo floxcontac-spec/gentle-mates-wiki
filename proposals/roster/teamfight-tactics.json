@@ -1,0 +1,137 @@
+{
+  "page": "Gentle Mates",
+  "game": "teamfight-tactics",
+  "liquipedia": [
+    {
+      "pseudo": "L3SCoco",
+      "path": "/tft/L3SCoco",
+      "position": "",
+      "join": "2023-09-03",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Jedusor",
+      "path": "/tft/Jedusor",
+      "position": "",
+      "join": "2025-02-11",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Double61",
+      "path": "/tft/Double61",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Gobosteur",
+      "path": "/tft/Gobosteur",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/tft/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization"
+    }
+  ],
+  "officiel": [
+    {
+      "pseudo": "Double",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "Équipes Esports Gentle Mates",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Gobosteur",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "DOUBLE",
+      "kind": "player"
+    },
+    {
+      "pseudo": "Jedusor",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "GOBOSTEUR",
+      "kind": "player"
+    },
+    {
+      "pseudo": "L3SCOCO",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "JEDUSOR",
+      "kind": "player"
+    }
+  ],
+  "arrivals": [
+    {
+      "pseudo": "Gobosteur",
+      "path": "/tft/Gobosteur",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia",
+        "officiel"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "pending": [
+    {
+      "pseudo": "Double61",
+      "path": "/tft/Double61",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/tft/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Organization",
+      "kind": "staff",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Double",
+      "path": "",
+      "position": "",
+      "join": "",
+      "section": "Équipes Esports Gentle Mates",
+      "kind": "player",
+      "sources": [
+        "officiel"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "departures": [
+    {
+      "id": "opale",
+      "pseudo": "Opale",
+      "kind": "player"
+    }
+  ],
+  "conflicts": [],
+  "staff_non_verifie": []
+}

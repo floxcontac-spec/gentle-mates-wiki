@@ -1373,11 +1373,11 @@
           "disb": ""
         }
       ],
-      "players": ["l3scoco", "jedusor", "opale"],
+      "players": ["l3scoco", "jedusor", "gobosteur"],
       "inactive": [],
       "coaches": [],
       "staff": [],
-      "former": []
+      "former": ["opale"]
     },
     "valorant": {
       "info": [],

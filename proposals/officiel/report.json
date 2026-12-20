@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "download": true,
   "pages": {
     "valorant": {
@@ -104,6 +104,14 @@
       "skipped": "hors --only"
     },
     {
+      "id": "gobosteur",
+      "pseudo": "Gobosteur",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/teamfight-tactics/950f7ff2-9517-4ee7-9de4-ee6c263a965e.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
+      "had_photo": false,
+      "downloaded": true
+    },
+    {
       "id": "gromalok",
       "pseudo": "Gromalok",
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-GROMALOK-2-2026-BY-MAXIME-2.png?width=500&height=667&quality=75",
@@ -153,8 +161,9 @@
       "pseudo": "Magnum",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant",
-      "had_photo": false,
-      "downloaded": true
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
     },
     {
       "id": "marti",
