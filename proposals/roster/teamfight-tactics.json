@@ -72,21 +72,7 @@
       "kind": "player"
     }
   ],
-  "arrivals": [
-    {
-      "pseudo": "Gobosteur",
-      "path": "/tft/Gobosteur",
-      "position": "",
-      "join": "2026-11-25",
-      "section": "Active",
-      "kind": "player",
-      "sources": [
-        "liquipedia",
-        "officiel"
-      ],
-      "existing_id": ""
-    }
-  ],
+  "arrivals": [],
   "pending": [
     {
       "pseudo": "Double61",
@@ -125,13 +111,7 @@
       "existing_id": ""
     }
   ],
-  "departures": [
-    {
-      "id": "opale",
-      "pseudo": "Opale",
-      "kind": "player"
-    }
-  ],
+  "departures": [],
   "conflicts": [],
   "staff_non_verifie": []
 }
