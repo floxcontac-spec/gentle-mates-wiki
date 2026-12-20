@@ -130,4 +130,3 @@ def main(argv=None):
     return rep
 
 if __name__ == "__main__": main()
-if __name__ == "__main__": main()_main__": main()
