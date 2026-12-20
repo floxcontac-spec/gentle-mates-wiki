@@ -9,6 +9,8 @@ Opérations :
   merge    GARDER ABSORBER     fusionner deux profils de la même personne : champs vides complétés, jeux / historique / liens réunis,
                                toutes les références (rosters, awards, hero du site, crédits photo) pointent vers GARDER, ABSORBER est supprimé
   rename   ID NOUVEL_ID        changer l'id (références réécrites)
+  leave    ID [JEU] [DATE]    départ du club : statut Ancien, lignes « current » -> « former » (date de fin optionnelle), retiré des rosters actuels et placé dans « former »
+  cleanup  ID|all              nettoyer : même personne listée dans plusieurs listes d'un roster (joueur + coach + staff), lignes « current » en double
   roster   ID JEU LISTE add|remove   ajouter / retirer l'id d'une liste d'un jeu (players, coaches, staff, former, inactive)
 --dry-run : affiche ce qui changerait sans rien écrire. Rien n'est jamais supprimé en dehors de l'opération demandée."""
 import argparse, copy, json, os, re, sys
@@ -110,10 +112,69 @@ def op_category(P, G, pid, new_type, role):
     for h in p["hist"]:
         if h[6] == "current": h[2] = label
     for slug, d in G["data"].items():
-        where = next((l for l in CURRENT_LISTS if pid in d.get(l, [])), None)
-        if where and where != TYPES[new_type]:
-            d[where].remove(pid); d.setdefault(TYPES[new_type], []).append(pid); notes.append(f"roster {slug} : {where} -> {TYPES[new_type]}")
+        where = [l for l in CURRENT_LISTS if pid in d.get(l, [])]
+        if not where: continue
+        target = TYPES[new_type]
+        if where == [target]: continue
+        for l in where:
+            while pid in d[l]: d[l].remove(pid)
+        d.setdefault(target, []).append(pid); notes.append(f"roster {slug} : {' + '.join(where)} -> {target}")
+    notes += tidy_hist(p)
     return notes
+
+def tidy_hist(p):
+    """Supprime les lignes « current » en double : même jeu, équipe, rôle ; la ligne datée l'emporte sur celle sans date."""
+    out, notes = [], []
+    for h in p["hist"]:
+        dup = next((o for o in out if o[6] == "current" == h[6] and o[0] == h[0] and o[1] == h[1] and o[2] == h[2] and o[3] == h[3] and (not o[4] or not h[4] or o[4] == h[4])), None)
+        if dup is None: out.append(h); continue
+        if not dup[4] and h[4]: dup[4] = h[4]
+        notes.append(f"{p['id']} : ligne d'historique en double retirée ({short(h, 70)})")
+    p["hist"][:] = out; return notes
+
+def game_name(G, slug):
+    for g in G["games"] + G["fighting_games_subgames"] + [G["fighting_games_category"]]:
+        if g[0] == slug: return g[1]
+    die(f"jeu « {slug} » inconnu : {', '.join(g[0] for g in G['games'])}")
+
+def op_leave(P, G, pid, slug, date):
+    p = person(P, pid); notes = []
+    if date and not DATE.match(date): die(f"date de départ « {date} » : format AAAA-MM-JJ attendu")
+    slugs = [slug] if slug else [s for s, d in G["data"].items() if any(pid in d.get(l, []) for l in CURRENT_LISTS + ("inactive",))]
+    if slug and slug not in G["data"]: die(f"jeu « {slug} » inconnu : {', '.join(G['data'])}")
+    for s in slugs:
+        d = G["data"][s]; name = game_name(G, s) if s in {g[0] for g in G["games"] + G["fighting_games_subgames"] + [G["fighting_games_category"]]} else s
+        for l in CURRENT_LISTS + ("inactive",):
+            while pid in d.get(l, []): d[l].remove(pid); notes.append(f"roster {s}.{l} : - {pid}")
+        if pid not in d.setdefault("former", []): d["former"].append(pid); notes.append(f"roster {s}.former : + {pid}")
+        for h in p["hist"]:
+            if h[0] == name and h[6] in ("current", "inactive"):
+                h[6] = "former"
+                if date and not h[5]: h[5] = date
+                notes.append(f"{pid} : « {h[0]} / {h[2]} » -> former" + (f" (fin {h[5]})" if h[5] else " (date de fin vide : à renseigner avec « modifier » hist.N.5)"))
+    if not any(h[6] == "current" for h in p["hist"]) and p["status"] != "Ancien": p["status"] = "Ancien"; notes.append(f"{pid} : statut -> Ancien")
+    if not notes: notes.append(f"{pid} n'est dans aucun roster actuel" + (f" de {slug}" if slug else "") + " : rien à faire")
+    return notes
+
+def op_cleanup(P, G, target):
+    ids = list(P) if target == "all" else [target]
+    if target != "all": person(P, target)
+    notes = []
+    for pid in ids:
+        p = P[pid]; want = TYPES.get(p.get("type"))
+        for slug, d in G["data"].items():
+            for l in LISTS:
+                lst = d.get(l, [])
+                if lst.count(pid) > 1:
+                    seen = []; d[l] = [x for x in lst if not (x == pid and (pid in seen or seen.append(pid)))]; notes.append(f"roster {slug}.{l} : {pid} en double -> 1 seule fois")
+            where = [l for l in CURRENT_LISTS if pid in d.get(l, [])]
+            if len(where) > 1:
+                keep = want if want in where else where[0]
+                for l in where:
+                    if l != keep: d[l].remove(pid)
+                notes.append(f"roster {slug} : {pid} listé dans {' + '.join(where)} -> {keep} seulement (catégorie « {p['type']} »)")
+        notes += tidy_hist(p)
+    return notes or ["Rien à nettoyer."]
 
 def repoint(old, new, G, site, credits, club):
     """Réécrit toutes les références à l'id `old` vers `new`. Retourne les notes et les références non réécrites (à vérifier)."""
@@ -220,7 +281,7 @@ def run(a):
     P, G, site = lib.load("persons"), lib.load("games"), lib.load("site")
     cpath = os.path.join(lib.DATA, "photo-credits.json"); credits = lib.load("photo-credits") if os.path.exists(cpath) else None
     club = lib.load("club"); before = copy.deepcopy((P, G, site, credits, club)); manual = []; op = a.op; x = a.args
-    need = {"set": 3, "append": 3, "remove": 3, "category": 2, "merge": 2, "rename": 2, "roster": 4}
+    need = {"set": 3, "append": 3, "remove": 3, "category": 2, "merge": 2, "rename": 2, "roster": 4, "leave": 1, "cleanup": 1}
     if op not in need: die(f"opération « {op} » inconnue : {', '.join(need)}")
     if len(x) < need[op]: die(f"« {op} » attend {need[op]} argument(s), reçu {len(x)}")
     if op == "set": notes = op_set(P, x[0], x[1], " ".join(x[2:]) if len(x) > 3 else x[2])
@@ -229,6 +290,8 @@ def run(a):
     elif op == "category": notes = op_category(P, G, x[0], x[1], a.role)
     elif op == "merge": notes, manual = op_merge(P, G, site, credits, club, x[0], x[1])
     elif op == "rename": notes, manual = op_rename(P, G, site, credits, club, x[0], x[1])
+    elif op == "leave": notes = op_leave(P, G, x[0], (x[1] if len(x) > 1 else "").strip(), (x[2] if len(x) > 2 else "").strip())
+    elif op == "cleanup": notes = op_cleanup(P, G, x[0])
     else: notes = op_roster(P, G, *x[:4])
     for pid2, p in P.items():
         if before[0].get(pid2) != p: check_person(p)
