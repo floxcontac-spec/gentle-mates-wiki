@@ -59,6 +59,15 @@
       "skipped": "hors --only"
     },
     {
+      "id": "akiira",
+      "pseudo": "Akiira",
+      "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-AKIIRA-BY-MAXIME-3-2.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=fortnite",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
       "id": "alfajer",
       "pseudo": "Alfajer",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/d45109f0-6cd0-41ec-8ed6-8947fc25814c.png?width=500&height=667&quality=75",
@@ -191,7 +200,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "rax",
@@ -219,6 +228,22 @@
       "had_photo": true,
       "downloaded": false,
       "skipped": "hors --only"
+    },
+    {
+      "id": "scroll",
+      "pseudo": "Scroll",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/fb84cc64-6731-4031-8748-ff3effc70161.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=fortnite",
+      "had_photo": false,
+      "downloaded": true
+    },
+    {
+      "id": "sky",
+      "pseudo": "Sky",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/3b5545bc-2471-4526-866d-600cea70ad2b.png?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=fortnite",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "wawa",
