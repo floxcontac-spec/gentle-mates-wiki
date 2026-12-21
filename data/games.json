@@ -1525,9 +1525,9 @@
           "disb": ""
         }
       ],
-      "players": ["boaster", "alfajer", "kozzy", "ruxic", "magnum", "kaplan"],
+      "players": ["boaster", "alfajer", "kozzy", "ruxic", "magnum"],
       "inactive": [],
-      "coaches": ["desmo", "kaplan"],
+      "coaches": ["desmo"],
       "staff": ["azox", "beyaz", "manyfender", "placido", "luinwes", "kaplan", "desmo"],
       "former": [
         "apo",
