@@ -1,0 +1,72 @@
+name: Ajouter une actualité
+# Ajoute une news sur la page d'accueil, avec sa page article (image à gauche, titre à droite, texte en dessous).
+# 1) Dépose d'abord ton image (et, si tu veux, ton article en .txt) dans images/news/ : Add file → Upload files, Commit sur main.
+# 2) Lance ce workflow. Tout passe par une Pull Request à relire : rien n'est publié tant que tu ne l'as pas fusionnée.
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Titre de l'actualité"
+        required: true
+      image:
+        description: "Nom du fichier image déjà présent dans images/news/ (ex. annonce.png)"
+        required: true
+      article:
+        description: "Texte de l'article (paragraphes séparés par ||) OU nom d'un fichier .txt déposé dans images/news/"
+        required: true
+      date:
+        description: "Date AAAA-MM-JJ (vide = aujourd'hui)"
+        required: false
+      dry_run:
+        description: "Essai à blanc : voir le résultat sans rien écrire"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: add-news
+  cancel-in-progress: false
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pillow
+      - name: Créer l'actualité
+        env:
+          IN_TITLE: ${{ inputs.title }}
+          IN_IMAGE: ${{ inputs.image }}
+          IN_ARTICLE: ${{ inputs.article }}
+          IN_DATE: ${{ inputs.date }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--title "$IN_TITLE" --image "$IN_IMAGE" --article "$IN_ARTICLE")
+          [ -n "$IN_DATE" ] && ARGS+=(--date "$IN_DATE")
+          [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
+          python3 scripts/add_news.py "${ARGS[@]}" | tee /tmp/resume.md
+      - name: Valider avant toute publication
+        if: ${{ !inputs.dry_run }}
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request
+        if: ${{ !inputs.dry_run }}
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/news.json
+            images/news
+          branch: auto/news-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "news: ${{ inputs.title }}"
+          title: "Actualité : ${{ inputs.title }}"
+          body-path: /tmp/resume.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
