@@ -9,7 +9,7 @@ on:
         description: "Que faire ?"
         type: choice
         default: modifier
-        options: [modifier, ajouter-a-une-liste, retirer-d-une-liste, changer-de-categorie, fusionner, renommer-l-id, roster-ajouter, roster-retirer]
+        options: [modifier, ajouter-a-une-liste, retirer-d-une-liste, changer-de-categorie, depart-du-club, nettoyer-les-doublons, fusionner, renommer-l-id, roster-ajouter, roster-retirer]
       person_id:
         description: "Id du profil (visible dans l'adresse #joueur/<id>). Fusion : le profil À GARDER"
         required: true
@@ -20,7 +20,7 @@ on:
         description: "Champ à modifier (ex. real, nat, bio, join, status, role, num, born, earn, games, hist.0.4, lq.0.1, stats.0.1) · listes : hist, lq, stats, games"
         default: ""
       value:
-        description: "Nouvelle valeur (JSON pour une ligne d'historique / lien / stat à ajouter) · retirer : numéro de l'élément, à partir de 0"
+        description: "Nouvelle valeur (JSON pour une ligne d'historique / lien / stat à ajouter) · retirer : numéro de l'élément, à partir de 0 · départ : date de fin AAAA-MM-JJ (facultatif)"
         default: ""
       new_type:
         description: "Nouvelle catégorie (changer-de-categorie)"
@@ -31,7 +31,7 @@ on:
         description: "Rôle affiché pour la nouvelle catégorie (ex. Head Coach, Team Manager) — vide = automatique"
         default: ""
       game_slug:
-        description: "Rosters : jeu (ex. valorant, rocket-league, call-of-duty-warzone)"
+        description: "Rosters / départ : jeu (ex. valorant, call-of-duty) · départ : vide = tous les jeux du profil"
         default: ""
       roster_list:
         description: "Rosters : liste du jeu"
@@ -78,6 +78,8 @@ jobs:
             ajouter-a-une-liste)   ARGS=(append "$PID" "$FIELD" "$VALUE") ;;
             retirer-d-une-liste)   ARGS=(remove "$PID" "$FIELD" "$VALUE") ;;
             changer-de-categorie)  ARGS=(category "$PID" "$NEWTYPE") ;;
+            depart-du-club)        ARGS=(leave "$PID" "$SLUG" "$VALUE") ;;
+            nettoyer-les-doublons) ARGS=(cleanup "$PID") ;;
             fusionner)             ARGS=(merge "$PID" "$OTHER") ;;
             renommer-l-id)         ARGS=(rename "$PID" "$OTHER") ;;
             roster-ajouter)        ARGS=(roster "$PID" "$SLUG" "$RLIST" add) ;;
