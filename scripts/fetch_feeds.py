@@ -49,6 +49,7 @@ def run(get=http_get):
             for v in parse_videos(xml, 15): found[v["id"]] = v
         new = sorted((v for i, v in found.items() if i not in have), key=lambda v: v["date"], reverse=True)[:10]
         vids = new + vids; print(f"  {s['name']} : {len(new)} nouvelle(s) vidéo(s) (Shorts exclus)")
+    vids.sort(key=lambda v: v.get("date") or "", reverse=True)  # plus récente d'abord (tri stable)
     return save("news", news) | save("videos", vids)
 
 if __name__ == "__main__": print("modifié" if run() else "aucun changement")
