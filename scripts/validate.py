@@ -86,12 +86,16 @@ for lst in ("manual","auto"):
         except Exception: E(f"matches.{lst}[{i}] : « start » invalide (ISO 8601 avec fuseau, ex. 2026-11-05T18:00:00+01:00)")
         if lst == "auto" and not (m.get("id") and m.get("source")): E(f"matches.auto[{i}] : « id » et « source » obligatoires")
         if not m.get("teams") or len(m["teams"]) < 2: W(f"matches.{lst}[{i}] : adversaire à confirmer")
-for name, key in (("news","url"),("videos","id")):
+for name, key in (("news","url"),("news","id"),("videos","id")):
     vals = [x.get(key) for x in D[name] if x.get(key)]
     if len(vals) != len(set(vals)): E(f"data/{name}.json : doublons sur « {key} »")
     for i, x in enumerate(D[name]):
         if not x.get("title"): E(f"{name}[{i}] : « title » manquant")
         if x.get("img"): chk_path(x["img"], f"{name}[{i}].img", "images/")
+        if name == "news" and x.get("text"):
+            if not x.get("id") or not re.fullmatch(r"[a-z0-9-]+", x["id"]): E(f"news[{i}] : « id » obligatoire (lettres minuscules, chiffres, tirets) pour une actualité avec article")
+            if not x.get("img"): W(f"news[{i}] : pas d'image")
+            if not (isinstance(x["text"], list) and all(isinstance(t, str) and t.strip() for t in x["text"])): E(f"news[{i}].text : liste de paragraphes (texte non vide) attendue")
 for i, x in enumerate(D["media"]): chk_path(x.get("src"), f"media[{i}].src", "images/")
 
 # 5. images : poids
