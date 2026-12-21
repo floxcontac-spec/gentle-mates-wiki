@@ -76,14 +76,14 @@
     "real": "Travis McCloud",
     "nat": "United States",
     "type": "player",
-    "status": "Actuel",
+    "status": "Ancien",
     "join": "2025-11-26",
     "games": ["Call of Duty"],
     "role": "Joueur",
     "hist": [
       ["Call of Duty", "Paris Gentle Mates", "Joueur", "", "2025-11-26", "2026-06-03", "former", "Paris Gentle Mates (Substitute)"],
       ["Call of Duty", "Paris Gentle Mates", "Joueur", "Substitute", "2026-06-03", "2026-08-11", "former", "Paris Gentle Mates (RFA)"],
-      ["Call of Duty", "Paris Gentle Mates", "Joueur", "RFA", "2026-08-11", "", "current", ""]
+      ["Call of Duty", "Paris Gentle Mates", "Joueur", "RFA", "2026-08-11", "", "former", ""]
     ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Neptune"]],
     "bio": "",
