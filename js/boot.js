@@ -33,7 +33,7 @@
     var left=SCRIPTS.length;
     SCRIPTS.forEach(function(n){
       var s=document.createElement("script");
-      s.src="js/"+n+".js";s.async=false;
+      s.src="js/"+n+".js?v=__V__";s.async=false;
       s.onerror=function(){fail("js/"+n+".js introuvable")};
       document.body.appendChild(s);
     });
