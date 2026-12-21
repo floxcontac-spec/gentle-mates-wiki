@@ -21,6 +21,8 @@ jobs:
       - name: Préparer le site (uniquement les fichiers publics)
         run: |
           mkdir _site && cp -r index.html css js data images _site/ && touch _site/.nojekyll
+          # Version = commit : le navigateur recharge CSS et JS à chaque déploiement (plus de cache périmé)
+          sed -i "s/__V__/${GITHUB_SHA::8}/g" _site/index.html _site/js/boot.js
           rm -rf _site/data/proposals _site/data/photo-candidates.json _site/data/photo-credits.json _site/data/sources.json
       - uses: actions/upload-pages-artifact@v3
         with: { path: _site }
