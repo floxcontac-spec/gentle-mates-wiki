@@ -56,13 +56,13 @@
     "real": "Justice McMillan",
     "nat": "United States",
     "type": "player",
-    "status": "Actuel",
+    "status": "Ancien",
     "join": "2026-05-28",
     "games": ["Call of Duty"],
     "role": "Joueur",
     "hist": [
       ["Call of Duty", "Paris Gentle Mates", "Joueur", "", "2026-05-28", "2026-08-11", "former", "Paris Gentle Mates (RFA)"],
-      ["Call of Duty", "Paris Gentle Mates", "Joueur", "RFA", "2026-08-11", "", "current", ""]
+      ["Call of Duty", "Paris Gentle Mates", "Joueur", "RFA", "2026-08-11", "", "former", ""]
     ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Estreal"]],
     "bio": "",

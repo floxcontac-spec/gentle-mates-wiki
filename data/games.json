@@ -503,7 +503,7 @@
           "disb": "2024-08-16"
         }
       ],
-      "players": ["joedeceives", "estreal", "neptune", "04", "abuzah", "drazah"],
+      "players": ["joedeceives", "neptune", "04", "abuzah", "drazah"],
       "inactive": [],
       "coaches": ["rambo", "sender"],
       "staff": ["cheek", "lounet", "veohz"],
@@ -527,7 +527,8 @@
         "denza",
         "harry",
         "joshh",
-        "synical"
+        "synical",
+        "estreal"
       ]
     },
     "counter-strike": {
