@@ -91,6 +91,7 @@ def run(a):
     else: img, w, h, orig = old["img"], old.get("w"), old.get("h"), None
     item = {"id": old.get("id", nid), "title": title, "date": date, "added": old.get("added", date), "img": img}
     if w and h: item["w"], item["h"] = w, h
+    if old.get("tsize"): item["tsize"] = old["tsize"]
     item["text"] = paras
     if idx is None: N.insert(0, item)
     else: N[idx] = item
