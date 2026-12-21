@@ -850,10 +850,10 @@
           "disb": ""
         }
       ],
-      "players": ["snayzy", "vanyak3kk", "rax", "akiira", "pollo", "scroll", "sky"],
+      "players": ["vanyak3kk", "rax", "akiira", "pollo", "scroll", "sky"],
       "inactive": [],
       "coaches": [],
-      "staff": [],
+      "staff": ["snayzy"],
       "former": ["malibuca", "p1ng", "podasai", "swizzy", "mariuscow", "vergo", "ketzon", "kurama"]
     },
     "league-of-legends": {
