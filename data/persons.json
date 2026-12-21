@@ -2644,11 +2644,7 @@
     "join": "2026-11-25",
     "games": ["VALORANT"],
     "role": "Staff",
-    "hist": [
-      ["VALORANT", "", "Staff", "", "2026-11-25", "", "current", ""],
-      ["VALORANT", "", "Head Coach", "", "2026-11-25", "", "current", ""],
-      ["VALORANT", "", "Head Coach", "", "", "", "current", ""]
-    ],
+    "hist": [["VALORANT", "", "Staff", "", "2026-11-25", "", "current", ""], ["VALORANT", "", "Head Coach", "", "2026-11-25", "", "current", ""]],
     "lq": [["VALORANT", "https://liquipedia.net/valorant/Kaplan"]],
     "bio": "",
     "stats": [],
