@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ajoute une actualité sur la page d'accueil (data/news.json) avec sa page article (#actu/<id>).
 
-Usage : add_news.py --title "Titre" --image fichier.png --article "Texte…" [--date AAAA-MM-JJ] [--dry-run]
+Usage : add_news.py --title "Titre" --image fichier.png --article "Texte…" [--date AAAA-MM-JJ] [--replace] [--dry-run]
 
   --image    nom d'un fichier déjà déposé dans images/news/ (png, jpg ou webp). Il est converti en webp léger
              (largeur max 1600 px) et l'original est supprimé ; le ratio de l'image n'est jamais modifié.
@@ -9,7 +9,10 @@ Usage : add_news.py --title "Titre" --image fichier.png --article "Texte…" [--
              déposé dans images/news/ (paragraphes séparés par une ligne vide). Le fichier est supprimé après lecture.
   --date     facultative ; par défaut la date du jour (Europe/Paris).
 
-Ne modifie ni ne supprime jamais une actualité existante. Refuse un titre déjà utilisé."""
+  --replace  remplace l'actualité du même titre (même id, même place) ; l'image et la date sont gardées si tu ne les donnes pas.
+
+Sans --replace, ne modifie ni ne supprime jamais une actualité existante et refuse un titre déjà utilisé.
+Un texte saisi dans un champ GitHub est tronqué à ~1024 caractères : au-delà, utilise un fichier .txt."""
 import argparse, datetime, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(__file__))
 import lib
@@ -42,6 +45,7 @@ def paragraphs(article):
         raw = open(os.path.join(folder(), f), encoding="utf-8-sig").read().replace("\r\n", "\n")
         paras = [re.sub(r"\s*\n\s*", " ", p).strip() for p in re.split(r"\n\s*\n", raw)]; src = f
     else:
+        if len(a) >= 1000: die(f"texte saisi de {len(a)} caractères : GitHub tronque les champs du formulaire vers 1024 caractères, l'article serait coupé. Dépose ton article dans un fichier .txt (images/news/) et indique son nom dans le champ « article ».")
         paras = [p.strip() for p in re.split(r"\s*(?:\|\||\\n|\n)\s*", a)]; src = None
     paras = [p for p in paras if p]
     if not paras: die("l'article est vide")
@@ -67,21 +71,31 @@ def prepare_image(name, dry):
 def run(a):
     title = " ".join((a.title or "").split())
     if not title: die("le titre est obligatoire")
-    if not a.image: die("l'image est obligatoire")
     if not a.article: die("l'article est obligatoire")
-    try: date = a.date.strip() if a.date else datetime.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/Paris")).date().isoformat()
-    except Exception: date = datetime.date.today().isoformat()
-    try: datetime.date.fromisoformat(date)
-    except ValueError: die(f"date « {date} » invalide : format AAAA-MM-JJ attendu")
     nid = slug(title)
     if not nid: die("le titre doit contenir des lettres ou des chiffres")
     N = lib.load("news")
-    if any(n.get("id") == nid or n.get("title", "").casefold() == title.casefold() for n in N): die(f"une actualité « {title} » existe déjà (id {nid}). Rien n'est modifié.")
+    idx = next((i for i, n in enumerate(N) if n.get("id") == nid or n.get("title", "").casefold() == title.casefold()), None)
+    if a.replace and idx is None: die(f"aucune actualité « {title} » à remplacer : vérifie le titre (il doit être identique à celui de la news existante)")
+    if idx is not None and not a.replace: die(f"une actualité « {title} » existe déjà (id {N[idx].get('id')}). Rien n'est modifié. Pour la corriger, coche « remplacer ».")
+    old = N[idx] if idx is not None else {}
+    if not a.image and not old.get("img"): die("l'image est obligatoire")
+    date = (a.date or "").strip() or old.get("date")
+    if not date:
+        try: date = datetime.datetime.now(__import__("zoneinfo").ZoneInfo("Europe/Paris")).date().isoformat()
+        except Exception: date = datetime.date.today().isoformat()
+    try: datetime.date.fromisoformat(date)
+    except ValueError: die(f"date « {date} » invalide : format AAAA-MM-JJ attendu")
     paras, txt = paragraphs(a.article)
-    img, w, h, orig = prepare_image(a.image, a.dry_run)
-    N.insert(0, {"id": nid, "title": title, "date": date, "added": date, "img": img, "w": w, "h": h, "text": paras})
-    mode = "paysage" if w > h * 1.15 else "portrait" if h > w * 1.15 else "carré"
-    print(f"{'(essai à blanc) ' if a.dry_run else ''}✔ « {title} » -> #actu/{nid}\n  date {date} · image {img} ({w}×{h}, {mode}) · {len(paras)} paragraphe(s), {sum(map(len, paras))} caractères")
+    if a.image: img, w, h, orig = prepare_image(a.image, a.dry_run)
+    else: img, w, h, orig = old["img"], old.get("w"), old.get("h"), None
+    item = {"id": old.get("id", nid), "title": title, "date": date, "added": old.get("added", date), "img": img}
+    if w and h: item["w"], item["h"] = w, h
+    item["text"] = paras
+    if idx is None: N.insert(0, item)
+    else: N[idx] = item
+    mode = "" if not (w and h) else " " + ("paysage" if w > h * 1.15 else "portrait" if h > w * 1.15 else "carré")
+    print(f"{'(essai à blanc) ' if a.dry_run else ''}✔ « {title} » {'remplacée' if idx is not None else 'ajoutée'} -> #actu/{item['id']}\n  date {date} · image {img}" + (f" ({w}×{h},{mode})" if w and h else "") + f" · {len(paras)} paragraphe(s), {sum(map(len, paras))} caractères")
     if a.dry_run: return
     lib.save("news", N)
     for f in (orig, os.path.join(folder(), txt) if txt else None):
@@ -89,5 +103,5 @@ def run(a):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--title"); ap.add_argument("--image"); ap.add_argument("--article"); ap.add_argument("--date"); ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--title"); ap.add_argument("--image"); ap.add_argument("--article"); ap.add_argument("--date"); ap.add_argument("--replace", action="store_true"); ap.add_argument("--dry-run", action="store_true")
     run(ap.parse_args())
