@@ -52,6 +52,6 @@ footer .in{position:relative;z-index:1}footer .flogo{height:46px;width:auto;marg
 .ar-f{float:left;margin:0 32px 18px 0;width:clamp(34%,calc(var(--r,1.5)*44%),62%)}
 .ar-f img{display:block;width:100%;height:auto;background:var(--k2);border-bottom:4px solid var(--p)}
 .ar-t{display:flow-root;background:none;clip-path:none;color:var(--tx);padding:0 0 0 16px;border-left:6px solid var(--p);font-size:clamp(28px,4.2vw,54px);line-height:1.05;margin:0 0 10px;text-transform:uppercase;overflow-wrap:anywhere}
-.ar-d{display:flow-root;color:var(--mu);font-size:14px;margin:0 0 18px;padding-left:22px}
-.ar-p{font-size:17px;line-height:1.7;margin:0 0 1.1em;overflow-wrap:anywhere}
+.ar-d{max-width:none;display:flow-root;color:var(--mu);font-size:14px;margin:0 0 18px;padding-left:22px}
+.ar-p{max-width:none;font-size:17px;line-height:1.7;margin:0 0 1.1em;overflow-wrap:anywhere}
 @media(max-width:700px){.ar-f{float:none;width:100%;margin:0 0 16px}.ar-t{padding-left:12px}.ar-d{padding-left:18px}}
