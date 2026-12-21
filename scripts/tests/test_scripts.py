@@ -71,8 +71,9 @@ class TestFeeds(Sandbox):
     def test_ajoute_sans_doublon(self):
         S = lib.load("sources"); S["feeds"]["news"] = [{"name": "A", "url": "u1"}]; S["feeds"]["videos"] = [{"name": "Y", "youtube_channel_id": "UC1"}]; lib.save("sources", S)
         get = lambda url, h=None, gap=0: self.YT if "youtube" in url else self.RSS
+        n0 = len(lib.load("news"))  # le dépôt réel peut déjà contenir des actualités
         fetch_feeds.run(get); fetch_feeds.run(get)
-        self.assertEqual(len(lib.load("news")), 1)
+        self.assertEqual(len(lib.load("news")), n0 + 1)
         V = lib.load("videos"); self.assertEqual([v["id"] for v in V].count("abc"), 1)
         self.assertEqual([v["date"] for v in V], sorted((v["date"] for v in V), reverse=True))  # plus récente d'abord
 
