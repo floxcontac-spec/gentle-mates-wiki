@@ -96,4 +96,32 @@ class TestValid(T):
         r = subprocess.run([sys.executable, os.path.join(dst, "scripts/validate.py")], capture_output=True, text=True); shutil.rmtree(os.path.dirname(dst))
         self.assertNotIn("ERREUR", r.stdout, r.stdout)
 
+
+class TestDepartEtDoublons(T):
+    def test_category_retire_de_toutes_les_listes(self):
+        G = lib.load("games"); V = G["data"]["valorant"]
+        for l in ("players", "coaches", "staff"): V.setdefault(l, []).append("zza") if "zza" not in V.get(l, []) else None
+        lib.save("games", G)
+        self.run_("category", "zza", "coach", role="Head Coach")
+        V = self.G()["valorant"]
+        self.assertEqual([l for l in ("players", "coaches", "staff") if "zza" in V.get(l, [])], ["coaches"])
+        self.assertEqual(V["coaches"].count("zza"), 1)
+    def test_cleanup_garde_la_liste_de_la_categorie(self):
+        G = lib.load("games"); V = G["data"]["valorant"]; V.setdefault("staff", []).append("zza"); V.setdefault("coaches", []).append("zza"); lib.save("games", G)
+        P = self.P(); P["zza"]["hist"].append(list(P["zza"]["hist"][0])); lib.save("persons", P)
+        self.run_("cleanup", "zza")
+        V = self.G()["valorant"]
+        self.assertEqual([l for l in ("players", "coaches", "staff") if "zza" in V[l]], ["players"])
+        self.assertEqual(len(self.P()["zza"]["hist"]), 1)
+    def test_leave(self):
+        self.run_("leave", "zza", "valorant", "2026-12-01")
+        p = self.P()["zza"]; V = self.G()["valorant"]
+        self.assertEqual((p["status"], p["hist"][0][6], p["hist"][0][5]), ("Ancien", "former", "2026-12-01"))
+        self.assertNotIn("zza", V["players"]); self.assertIn("zza", V["former"])
+    def test_leave_sans_date_ni_jeu(self):
+        self.run_("leave", "zza"); p = self.P()["zza"]
+        self.assertEqual((p["status"], p["hist"][0][6], p["hist"][0][5]), ("Ancien", "former", ""))
+    def test_leave_date_invalide(self):
+        with self.assertRaises(SystemExit): self.run_("leave", "zza", "valorant", "demain")
+
 if __name__ == "__main__": unittest.main()
