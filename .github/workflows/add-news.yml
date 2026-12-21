@@ -9,14 +9,18 @@ on:
         description: "Titre de l'actualité"
         required: true
       image:
-        description: "Nom du fichier image déjà présent dans images/news/ (ex. annonce.png)"
-        required: true
+        description: "Nom du fichier image déjà présent dans images/news/ (ex. annonce.png) · vide si tu remplaces une news en gardant son image"
+        required: false
       article:
-        description: "Texte de l'article (paragraphes séparés par ||) OU nom d'un fichier .txt déposé dans images/news/"
+        description: "Nom d'un fichier .txt déposé dans images/news/ (recommandé) OU texte court de moins de 1000 caractères (paragraphes séparés par ||)"
         required: true
       date:
         description: "Date AAAA-MM-JJ (vide = aujourd'hui)"
         required: false
+      replace:
+        description: "Remplacer la news qui a exactement ce titre (corriger le texte, l'image ou la date)"
+        type: boolean
+        default: false
       dry_run:
         description: "Essai à blanc : voir le résultat sans rien écrire"
         type: boolean
@@ -42,9 +46,12 @@ jobs:
           IN_IMAGE: ${{ inputs.image }}
           IN_ARTICLE: ${{ inputs.article }}
           IN_DATE: ${{ inputs.date }}
+          IN_REPLACE: ${{ inputs.replace }}
           IN_DRY: ${{ inputs.dry_run }}
         run: |
-          ARGS=(--title "$IN_TITLE" --image "$IN_IMAGE" --article "$IN_ARTICLE")
+          ARGS=(--title "$IN_TITLE" --article "$IN_ARTICLE")
+          [ -n "$IN_IMAGE" ] && ARGS+=(--image "$IN_IMAGE")
+          [ "$IN_REPLACE" = "true" ] && ARGS+=(--replace)
           [ -n "$IN_DATE" ] && ARGS+=(--date "$IN_DATE")
           [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
           python3 scripts/add_news.py "${ARGS[@]}" | tee /tmp/resume.md
