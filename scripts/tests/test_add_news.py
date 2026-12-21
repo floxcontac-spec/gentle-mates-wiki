@@ -13,9 +13,9 @@ class T(unittest.TestCase):
     def tearDown(self): lib.ROOT, lib.DATA = self.old; shutil.rmtree(self.tmp)
     def img(self, name, size=(800, 400), fmt=None):
         Image.new("RGB", size, (200, 30, 90)).save(os.path.join(self.tmp, "images/news", name), fmt)
-    def run_(self, title="Grande annonce", image="Annonce.png", article="Premier.||Second.", date="2026-12-20", dry=False):
+    def run_(self, title="Grande annonce", image="Annonce.png", article="Premier.||Second.", date="2026-12-20", dry=False, replace=False):
         buf = io.StringIO()
-        with contextlib.redirect_stdout(buf): add_news.run(argparse.Namespace(title=title, image=image, article=article, date=date, dry_run=dry))
+        with contextlib.redirect_stdout(buf): add_news.run(argparse.Namespace(title=title, image=image, article=article, date=date, dry_run=dry, replace=replace))
         return buf.getvalue()
     def N(self): return lib.load("news")
 
@@ -57,6 +57,27 @@ class T(unittest.TestCase):
         self.img("a.png")
         for k in ({"title": " "}, {"article": " "}):
             with self.assertRaises(SystemExit): self.run_(image="a.png", **k)
+    def test_texte_saisi_trop_long_refuse(self):
+        self.img("a.png")
+        with self.assertRaises(SystemExit) as c: self.run_(image="a.png", article="mot " * 300)
+        self.assertIn("1024", str(c.exception)); self.assertEqual(len(self.N()), self.before)
+    def test_long_article_par_fichier(self):
+        self.img("a.png"); txt = "\n\n".join(["Paragraphe numéro %d. " % i + "mot " * 80 for i in range(8)])
+        with open(os.path.join(self.tmp, "images/news/long.txt"), "w", encoding="utf-8") as f: f.write(txt)
+        self.run_(image="a.png", article="long.txt"); self.assertEqual(len(self.N()[0]["text"]), 8)
+    def test_remplacer_garde_image_date_et_place(self):
+        self.img("a.png"); self.run_(image="a.png", date="2026-12-13"); self.img("b.png"); self.run_(title="Autre", image="b.png", date="2026-12-14")
+        out = self.run_(image=None, article="Nouveau texte complet.", date=None, replace=True)
+        N = self.N(); n = next(x for x in N if x["id"] == "grande-annonce")
+        self.assertEqual((n["text"], n["img"], n["date"]), (["Nouveau texte complet."], "images/news/a.webp", "2026-12-13"))
+        self.assertEqual([x["id"] for x in N][:2], ["autre", "grande-annonce"]); self.assertIn("remplacée", out)
+        self.assertEqual(len(N), self.before + 2)
+    def test_remplacer_titre_inconnu(self):
+        with self.assertRaises(SystemExit): self.run_(title="Fantôme", image=None, replace=True)
+    def test_doublon_indique_remplacer(self):
+        self.img("a.png"); self.run_(image="a.png")
+        with self.assertRaises(SystemExit) as c: self.run_(image=None)
+        self.assertIn("remplacer", str(c.exception))
     def test_validate_accepte_le_resultat(self):
         import subprocess
         self.img("a.png"); self.run_(image="a.png")
