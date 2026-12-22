@@ -6,10 +6,15 @@ o.push({ty:"Jeu",l:"2XKO",s:"Fighting Games",k:"2XKO fighting games jeux de comb
 Object.entries(DATA).forEach(([slug,d])=>{if(slug=="2xko")return;["titles","results","awards"].forEach(k=>(d[k]||[]).forEach((t,i)=>{const aw=k=="awards";o.push({ty:"Tournoi",l:t.c+" ("+yr(t.d)+")",s:GN(slug)+" · "+(aw?"Distinction":t.p),k:t.c+" "+GN(slug)+" "+(aw?t.a:""),a:"openR('"+slug+"','"+k+"',"+i+")",b:""})}))});
 SP_NOW.concat(SP_OLD).forEach(x=>o.push({ty:"Sponsor",l:x[1],s:x[2],k:x[1]+" "+x[2],h:"#sponsors/"+x[0],b:SP_OLD.includes(x)?"Ancien":""}));
 Object.entries(DIR).forEach(([k,x])=>o.push({ty:"Dirigeant",l:x.pseudo,s:x.real,k:x.pseudo+" "+x.real,a:"openD('"+k+"')",b:""}));
-NAV.concat([["sources","Sources"],["mentions","Mentions légales"],["media","Média"],["don","Faire un don"],["confidentialite","Confidentialité"]]).forEach(n=>o.push({ty:"Page",l:n[1],s:"",k:n[1],h:"#"+n[0],b:""}));
+const PK={accueil:"accueil news actualités vidéos matchs résultats",jeux:"jeux rosters valorant rocket league call of duty counter-strike fortnite",joueurs:"joueurs coachs staff anciens joueurs effectif",palmares:"palmarès titres podiums résultats trophées",calendrier:"calendrier matchs à venir planning",sponsors:"sponsors partenaires anciens sponsors",apropos:"à propos histoire club fondation équipe dirigeants chronologie",sources:"sources liquipedia références",mentions:"mentions légales éditeur hébergeur droits",media:"média médias photos images galerie artworks",don:"faire un don soutenir financer",confidentialite:"confidentialité données personnelles cookies rgpd vie privée"};
+NAV.concat([["sources","Sources"],["mentions","Mentions légales"],["media","Média"],["don","Faire un don"],["confidentialite","Confidentialité"]]).forEach(n=>o.push({ty:"Page",l:n[1],s:"Page du site",k:n[1]+" "+(PK[n[0]]||""),h:"#"+n[0],b:""}));
+o.push({ty:"Page",l:"Titres",s:"Palmarès",k:"titres victoires premières places palmarès",h:"#palmares/titres",b:""},{ty:"Page",l:"Podiums",s:"Palmarès",k:"podiums top 3 palmarès",h:"#palmares/podiums",b:""});
+GAMES.forEach(g=>{const d=DATA[g[0]];if(d&&((d.titles||[]).length||(d.results||[]).length))o.push({ty:"Page",l:"Palmarès "+g[1],s:"Palmarès",k:"palmarès titres résultats "+g[1],h:"#palmares/"+g[0],b:""})});
+NEWS.forEach(n=>{if(n.id&&n.text)o.push({ty:"Actualité",l:n.title,s:n.date||"",k:n.title+" "+n.text.join(" "),h:"#actu/"+n.id,b:""})});
+(TLE||[]).forEach(e=>o.push({ty:"Histoire",l:e[1],s:String(e[0]).slice(0,4)+" · Chronologie",k:e[1]+" "+(e[2]||"")+" "+e[0],h:"#apropos",b:""}));
 o.forEach(x=>x.n=nz(x.k+" "+x.l));return o};
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const TYO=["Joueur","Jeu","Tournoi","Sponsor","Dirigeant","Page"];var SIDX=null;
+const TYO=["Joueur","Jeu","Tournoi","Sponsor","Dirigeant","Page","Actualité","Histoire"];var SIDX=null;
 function gsearch(raw){const v=nz(raw).trim();if(!v)return null;SIDX=SIDX||SEARCH();
 const sc=x=>{const l=nz(x.l);return l==v?0:l.startsWith(v)?1:x.n.split(/\s+/).some(w=>w.startsWith(v))?2:x.n.includes(v)?3:9};
 const m=SIDX.map(x=>[sc(x),x]).filter(a=>a[0]<9);return TYO.map(t=>{const l=m.filter(a=>a[1].ty==t).sort((a,b)=>a[0]-b[0]||a[1].l.localeCompare(b[1].l)).filter((x,i,r)=>r.findIndex(y=>y[1].l==x[1].l&&y[1].s==x[1].s)==i);return[t,l.slice(0,t=="Joueur"?12:t=="Tournoi"?8:6).map(a=>a[1]),l.length?l[0][0]:9]}).filter(g=>g[1].length).sort((a,b)=>a[2]-b[2]||TYO.indexOf(a[0])-TYO.indexOf(b[0]))}
