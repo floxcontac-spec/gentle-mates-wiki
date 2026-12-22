@@ -30,11 +30,20 @@
       FLAG:d.flags.svg,FLAGFR:d.flags.names_fr,
       GLOGO:logos.games,GINV:logos.invert,GINV2:logos.invert2,SLOGO:logos.sponsors
     });
+    var ERR=[],esc=function(x){return String(x).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+    var CHECK={state:"PLAYERS",core:"rf",games:"gamePage",players:"fiche",palmares:"pdet",calendar:"upc",gallery:"initGal",timeline:"tlh",media:"allMedia",pages:"pages",router:"route",search:"gsearch"};
+    var diag=function(){
+      var a=document.getElementById("app");if(!a||a.children.length)return;
+      var miss=Object.keys(CHECK).filter(function(f){try{return new Function("return typeof "+CHECK[f])()==="undefined"}catch(e){return true}}).map(function(f){return"js/"+f+".js"});
+      a.innerHTML='<div class="warn"><b>Le site n’a pas pu s’afficher.</b>'+(miss.length?'<p>Fichier(s) incomplet(s), absent(s) ou ancienne version en cache : '+esc(miss.join(", "))+'.</p>':"")+(ERR.length?'<p>Erreur : '+esc(ERR.slice(0,3).join(" · "))+'</p>':"")+'<p>Recharge la page. Si le problème persiste, vérifie ces fichiers sur GitHub (nombre de lignes) ou envoie ce message.</p></div>';
+    };
+    window.addEventListener("error",function(e){ERR.push((e.message||"erreur")+" ("+String(e.filename||"").split("/").pop().split("?")[0]+":"+(e.lineno||"?")+")");diag()});
     var left=SCRIPTS.length;
     SCRIPTS.forEach(function(n){
       var s=document.createElement("script");
       s.src="js/"+n+".js?v=__V__";s.async=false;
       s.onerror=function(){fail("js/"+n+".js introuvable")};
+      if(n==="init")s.onload=function(){setTimeout(diag,0)};
       document.body.appendChild(s);
     });
   }).catch(function(e){fail(e.message)});
