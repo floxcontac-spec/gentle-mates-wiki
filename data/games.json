@@ -2000,6 +2000,28 @@
       "src": [["Liquipedia — VALORANT", "https://liquipedia.net/valorant/Gentle_Mates"]],
       "titles": [
         {
+          "d": "2026-12-20",
+          "p": "1er",
+          "t": "A-Tier",
+          "c": "Project Blender 2026: Phase 3",
+          "u": "https://liquipedia.net/valorant/Project_Blender/2026/Phase_3",
+          "pl": "",
+          "pr": "$43,675.09",
+          "s": "3 : 1",
+          "o": "Eintracht Frankfurt",
+          "tm": "",
+          "raw": "1st",
+          "to": {
+            "org": "Riot Games, GOZULTING",
+            "start": "2026-12-18",
+            "end": "2026-12-20",
+            "pool": "90000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
           "d": "2025-06-29",
           "p": "1er",
           "t": "B-Tier",
@@ -2010,7 +2032,16 @@
           "s": "3 : 1",
           "o": "NAVI",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "BtcTurk, ESA Esports",
+            "start": "2025-06-02",
+            "end": "2025-06-29",
+            "pool": "2,490,000",
+            "devise": "TRY"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2023-07-16",
@@ -2023,7 +2054,16 @@
           "s": "3 : 0",
           "o": "APK",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Riot Games",
+            "start": "2023-06-30",
+            "end": "2023-07-16",
+            "pool": "100,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2023-06-10",
@@ -2036,7 +2076,16 @@
           "s": "3 : 2",
           "o": "MDR",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Riot Games, Freaks 4U Gaming",
+            "start": "2023-04-08",
+            "end": "2023-06-10",
+            "pool": "22,500",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2023-03-12",
@@ -2049,10 +2098,34 @@
           "s": "3 : 1",
           "o": "MDR",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Riot Games, Freaks 4U Gaming",
+            "start": "2023-01-14",
+            "end": "2023-03-12",
+            "pool": "22,500",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         }
       ],
       "results": [
+        {
+          "d": "2026-08-12",
+          "p": "13e - 16e",
+          "t": "S-Tier",
+          "c": "VCT 2026: EMEA Stage 2",
+          "u": "https://liquipedia.net/valorant/VCT/2026/EMEA_League/Stage_2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Eintracht Frankfurt",
+          "tm": "",
+          "raw": "13th - 16th",
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
         {
           "d": "2026-07-09",
           "p": "5e - 8e",
@@ -2064,7 +2137,16 @@
           "s": "1 : 2",
           "o": "NRG",
           "tm": "",
-          "raw": "5th - 8th"
+          "raw": "5th - 8th",
+          "to": {
+            "org": "ESL",
+            "start": "2026-07-02",
+            "end": "2026-07-12",
+            "pool": "2,000,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-05-23",
@@ -2116,7 +2198,130 @@
           "s": "3 : 2",
           "o": "FNC",
           "tm": "",
-          "raw": "2nd"
+          "raw": "2nd",
+          "to": {
+            "org": "Riot Games",
+            "start": "2026-01-20",
+            "end": "2026-02-15"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-12-08",
+          "p": "9e - 16e",
+          "t": "A-Tier",
+          "c": "Project Blender 2025: Phase 4",
+          "u": "https://liquipedia.net/valorant/Project_Blender/2025/Phase_4",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "Natus Vincere",
+          "tm": "",
+          "raw": "9th - 16th",
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-12-05",
+          "p": "5e - 10e",
+          "t": "B-Tier",
+          "c": "Project Blender 2025: Phase 3",
+          "u": "https://liquipedia.net/valorant/Project_Blender/2025/Phase_3",
+          "pl": "",
+          "pr": "",
+          "s": "2 : 0",
+          "o": "Trashcan",
+          "tm": "",
+          "raw": "5th - 10th",
+          "to": {
+            "org": "Riot Games, GOZULTING",
+            "start": "2025-12-03",
+            "end": "2025-12-07",
+            "pool": "6,800",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-11-22",
+          "p": "3e - 4e",
+          "t": "B-Tier",
+          "c": "Monsters Reloaded 2025",
+          "u": "https://liquipedia.net/valorant/Monsters_Reloaded/2025",
+          "pl": "",
+          "pr": "$2,500",
+          "s": "1 : 2",
+          "o": "CGN Esports",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "Monster Notebook, ESA Esports",
+            "start": "2025-11-22",
+            "end": "2025-11-23",
+            "pool": "35000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-08-31",
+          "p": "11e - 12e",
+          "t": "S-Tier",
+          "c": "VCT 2025: EMEA Stage 2",
+          "u": "https://liquipedia.net/valorant/VCT/2025/EMEA_League/Stage_2",
+          "pl": "",
+          "pr": "",
+          "s": "0/5",
+          "o": "Grp S.",
+          "tm": "",
+          "raw": "11th - 12th",
+          "to": {
+            "org": "Riot Games",
+            "start": "2025-07-16",
+            "end": "2025-08-31",
+            "pool": "250000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-05-19",
+          "p": "6e",
+          "t": "Qualifier",
+          "c": "Esports World Cup 2025: EMEA Qualifier",
+          "u": "https://liquipedia.net/valorant/Esports_World_Cup/2025/EMEA",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "Natus Vincere",
+          "tm": "",
+          "raw": "6th",
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-05-18",
+          "p": "11e - 12e",
+          "t": "S-Tier",
+          "c": "VCT 2025: EMEA Stage 1",
+          "u": "https://liquipedia.net/valorant/VCT/2025/EMEA_League/Stage_1",
+          "pl": "",
+          "pr": "",
+          "s": "1/4",
+          "o": "Grp S.",
+          "tm": "",
+          "raw": "11th - 12th",
+          "to": {
+            "org": "Riot Games",
+            "start": "2025-03-26",
+            "end": "2025-05-18"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-01-30",
@@ -2130,6 +2335,68 @@
           "o": "FNC",
           "tm": "",
           "raw": "7th - 8th"
+        },
+        {
+          "d": "2024-07-20",
+          "p": "10e",
+          "t": "S-Tier",
+          "c": "VCT 2024: EMEA Stage 2",
+          "u": "https://liquipedia.net/valorant/VCT/2024/EMEA_League/Stage_2",
+          "pl": "",
+          "pr": "",
+          "s": "3/7",
+          "o": "Grp S.",
+          "tm": "",
+          "raw": "10th",
+          "to": {
+            "org": "Riot Games",
+            "start": "2024-06-18",
+            "end": "2024-07-20",
+            "pool": "250,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-05-12",
+          "p": "7e - 8e",
+          "t": "S-Tier",
+          "c": "VCT 2024: EMEA Stage 1",
+          "u": "https://liquipedia.net/valorant/VCT/2024/EMEA_League/Stage_1",
+          "pl": "",
+          "pr": "",
+          "s": "2/3",
+          "o": "Grp S.",
+          "tm": "",
+          "raw": "7th - 8th",
+          "to": {
+            "org": "Riot Games",
+            "start": "2024-04-03",
+            "end": "2024-05-12"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-03-01",
+          "p": "7e - 9e",
+          "t": "S-Tier",
+          "c": "VCT 2024: EMEA Kickoff",
+          "u": "https://liquipedia.net/valorant/VCT/2024/EMEA_League/Kickoff",
+          "pl": "",
+          "pr": "",
+          "s": "0/2",
+          "o": "Grp S.",
+          "tm": "",
+          "raw": "7th - 9th",
+          "to": {
+            "org": "Riot Games",
+            "start": "2024-02-20",
+            "end": "2024-03-01"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         }
       ],
       "awards": [],
