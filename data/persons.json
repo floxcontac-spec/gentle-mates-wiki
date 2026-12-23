@@ -4622,15 +4622,240 @@
     "nat": "Romania",
     "type": "player",
     "status": "Actuel",
-    "join": "",
+    "join": "2026-11-25",
     "games": ["VALORANT"],
     "role": "Joueur",
-    "hist": [["VALORANT", "", "Joueur", "", "", "", "current", ""]],
+    "hist": [["VALORANT", "", "Joueur", "", "2026-11-25", "", "current", ""]],
     "lq": [["VALORANT", "https://liquipedia.net/valorant/Kozzy"]],
     "bio": "",
     "stats": [],
     "photo": "images/players/kozzy.webp",
-    "num": ""
+    "num": "",
+    "born": "2010-02-22",
+    "sources": {
+      "born": {
+        "u": "https://liquipedia.net/valorant/Kozzy",
+        "ret": "2026-12-23"
+      },
+      "hist:VALORANT:2026-11-25": {
+        "u": "https://liquipedia.net/valorant/Kozzy",
+        "ret": "2026-12-23"
+      }
+    },
+    "ext": [
+      {
+        "g": "VALORANT",
+        "team": "Enterprise Esports",
+        "role": "",
+        "start": "2026-01-14",
+        "end": "2026-11-24",
+        "src": "https://liquipedia.net/valorant/Kozzy",
+        "ret": "2026-12-23"
+      }
+    ],
+    "career": [
+      {
+        "d": "2026-09-24",
+        "p": "2e",
+        "t": "C-Tier",
+        "c": "Spike Series: Pulse #5",
+        "u": "https://liquipedia.net/valorant/Spike_Series/Pulse/5",
+        "pl": "",
+        "pr": "$910.17",
+        "s": "2 : 3",
+        "o": "CGN Esports",
+        "tm": "BRATAN MIX",
+        "raw": "2nd",
+        "to": {
+          "org": "Spike Series",
+          "start": "2026-09-15",
+          "end": "2026-09-24",
+          "pool": "3100",
+          "devise": "EUR"
+        },
+        "k": "results",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-09-17",
+        "p": "5e - 8e",
+        "t": "Qualifier",
+        "c": "Monsters Reloaded 2026: EMEA Open Qualifier #2",
+        "u": "https://liquipedia.net/valorant/Monsters_Reloaded/2026/EMEA_Qualifier/Open/2",
+        "pl": "",
+        "pr": "",
+        "s": "1 : 2",
+        "o": "Mix My Miks",
+        "tm": "BRATAN MIX",
+        "raw": "5th - 8th",
+        "to": {
+          "org": "Monster Notebook, ESA Esports",
+          "start": "2026-09-16",
+          "end": "2026-09-17"
+        },
+        "k": "results",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-08-23",
+        "p": "5e - 6e",
+        "t": "S-Tier",
+        "c": "VCT 2026: EMEA Stage 2",
+        "u": "https://liquipedia.net/valorant/VCT/2026/EMEA_League/Stage_2",
+        "pl": "",
+        "pr": "$10,000",
+        "s": "0 : 2",
+        "o": "Team Liquid",
+        "tm": "Enterprise Esports",
+        "raw": "5th - 6th",
+        "k": "results",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-07-05",
+        "p": "1er",
+        "t": "B-Tier",
+        "c": "VALORANT Challengers 2026 EMEA: Stage 3",
+        "u": "https://liquipedia.net/valorant/VCL/2026/EMEA/Stage_3",
+        "pl": "",
+        "pr": "",
+        "s": "3 : 0",
+        "o": "REBORN",
+        "tm": "Enterprise Esports",
+        "raw": "1st",
+        "to": {
+          "org": "Riot Games",
+          "start": "2026-06-22",
+          "end": "2026-07-05"
+        },
+        "k": "titles",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-05-28",
+        "p": "9e - 12e",
+        "t": "B-Tier",
+        "c": "VALORANT Challengers 2026 EMEA: Stage 2",
+        "u": "https://liquipedia.net/valorant/VCL/2026/EMEA/Stage_2",
+        "pl": "",
+        "pr": "",
+        "s": "0/2",
+        "o": "Grp S.",
+        "tm": "Enterprise Esports",
+        "raw": "9th - 12th",
+        "to": {
+          "org": "Riot Games",
+          "start": "2026-05-18",
+          "end": "2026-05-28"
+        },
+        "k": "results",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-05-14",
+        "p": "1er",
+        "t": "B-Tier",
+        "c": "VALORANT Challengers 2026 NORTH//EAST: Stage 2",
+        "u": "https://liquipedia.net/valorant/VCL/2026/NORTH_EAST/Stage_2",
+        "pl": "",
+        "pr": "$8,201.53",
+        "s": "3 : 2",
+        "o": "Team Liquid Academy",
+        "tm": "Enterprise Esports",
+        "raw": "1st",
+        "to": {
+          "org": "Riot Games, Mist Games",
+          "start": "2026-04-04",
+          "end": "2026-05-14",
+          "pool": "20,000",
+          "devise": "EUR"
+        },
+        "k": "titles",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-03-29",
+        "p": "1er",
+        "t": "B-Tier",
+        "c": "VALORANT Challengers 2026 EMEA: Stage 1",
+        "u": "https://liquipedia.net/valorant/VCL/2026/EMEA/Stage_1",
+        "pl": "",
+        "pr": "",
+        "s": "3 : 0",
+        "o": "Mandatory",
+        "tm": "Enterprise Esports",
+        "raw": "1st",
+        "to": {
+          "org": "Riot Games",
+          "start": "2026-03-19",
+          "end": "2026-03-29"
+        },
+        "k": "titles",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-03-08",
+        "p": "1er",
+        "t": "B-Tier",
+        "c": "VALORANT Challengers 2026 NORTH//EAST: Stage 1",
+        "u": "https://liquipedia.net/valorant/VCL/2026/NORTH_EAST/Stage_1",
+        "pl": "",
+        "pr": "$8,134.33",
+        "s": "3 : 0",
+        "o": "Team Liquid Academy",
+        "tm": "Enterprise Esports",
+        "raw": "1st",
+        "to": {
+          "org": "Riot Games, Mist Games",
+          "start": "2026-02-07",
+          "end": "2026-03-08",
+          "pool": "20,000",
+          "devise": "EUR"
+        },
+        "k": "titles",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      },
+      {
+        "d": "2026-02-25",
+        "p": "1er - 2e",
+        "t": "A-Tier",
+        "c": "VALORANT EMEA Clash 2026",
+        "u": "https://liquipedia.net/valorant/VCT/2026/EMEA_League/Clash",
+        "pl": "",
+        "pr": "$8,833.19",
+        "s": "2 : 0",
+        "o": "FUT Esports",
+        "tm": "Enterprise Esports",
+        "raw": "1st - 2nd",
+        "to": {
+          "org": "Riot Games, Vanguard",
+          "start": "2026-02-19",
+          "end": "2026-02-25",
+          "pool": "25,000",
+          "devise": "EUR"
+        },
+        "k": "results",
+        "g": "VALORANT",
+        "src": "https://liquipedia.net/valorant/Kozzy/Results",
+        "ret": "2026-12-23"
+      }
+    ]
   },
   "ruxic": {
     "id": "ruxic",
