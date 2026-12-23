@@ -23,3 +23,24 @@ r.innerHTML=G.length?G.map(g=>`<div class="rg">${g[0]}${g[1].length?"":""}</div>
 $("#q").oninput=e=>srender(e.target.value);
 $("#q").addEventListener("keydown",e=>{if(e.key=="Escape"){$("#q").value="";$("#res").style.display="none";$("#q").blur()}else if(e.key=="Enter"){const a=document.querySelector("#res a.ri");if(a)a.click()}});
 document.addEventListener("click",e=>{if(e.target.closest(".res a")){$("#res").style.display="none";$("#q").value=""}else if(!e.target.closest(".search"))$("#res").style.display="none"});
+
+// Champs et filtres des pages, au même style que la recherche globale.
+// Les <select> d'origine restent dans la page (cachés) : le code des filtres continue de les lire.
+const UIMAG=`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>`;
+function uiField(i){if(i.parentNode.classList.contains("fld"))return;const w=document.createElement("div");w.className="fld";i.before(w);w.innerHTML=UIMAG;w.append(i)}
+function uiClose(keep){document.querySelectorAll(".dd.open").forEach(w=>{if(w===keep)return;w.classList.remove("open");w.querySelector(".ddl").hidden=true;w.querySelector(".ddb").setAttribute("aria-expanded",false)})}
+function uiSelect(s){if(s.closest(".dd"))return;const label=s.getAttribute("aria-label")||"Filtre",native=Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,"value");
+const w=document.createElement("div");w.className="dd";s.before(w);
+w.innerHTML=`<button type="button" class="ddb" aria-haspopup="listbox" aria-expanded="false"></button><div class="ddl" hidden><div class="rg">${esc(label)}</div><div role="listbox" aria-label="${esc(label)}">${[...s.options].map((o,i)=>`<button type="button" role="option" class="ri" data-i="${i}">${esc(o.text)}</button>`).join("")}</div></div>`;
+w.append(s);s.hidden=true;const b=w.querySelector(".ddb"),l=w.querySelector(".ddl"),opts=[...l.querySelectorAll(".ri")];
+const sync=()=>{const t=(s.options[s.selectedIndex]||{}).text||label;b.textContent=t;b.setAttribute("aria-label",label+" : "+t);opts.forEach((o,i)=>o.setAttribute("aria-selected",i==s.selectedIndex))};
+// Quand le code change la valeur (Réinitialiser, adresse de la page), le bouton suit.
+Object.defineProperty(s,"value",{configurable:true,get(){return native.get.call(this)},set(v){native.set.call(this,v);sync()}});
+const open=()=>{uiClose(w);w.classList.add("open");l.hidden=false;b.setAttribute("aria-expanded",true);l.classList.remove("end");if(l.getBoundingClientRect().right>innerWidth-8)l.classList.add("end");(opts[s.selectedIndex]||opts[0]).focus()};
+const close=()=>{uiClose();b.focus()};
+b.onclick=()=>l.hidden?open():close();
+opts.forEach(o=>o.onclick=()=>{s.value=s.options[+o.dataset.i].value;close();s.dispatchEvent(new Event("input"));s.dispatchEvent(new Event("change"))});
+w.addEventListener("keydown",e=>{if(e.key=="Escape")close();else if(e.key=="Tab")uiClose();else if(e.key=="ArrowDown"||e.key=="ArrowUp"){e.preventDefault();if(l.hidden)return open();const i=opts.indexOf(document.activeElement);opts[(i+(e.key=="ArrowDown"?1:-1)+opts.length)%opts.length].focus()}});
+sync()}
+function uiEnhance(){document.querySelectorAll("#app .bar select").forEach(uiSelect);document.querySelectorAll('#app .bar input:not([type=date]):not([type=hidden]),#app .sbar input').forEach(uiField)}
+document.addEventListener("click",e=>uiClose(e.target.closest(".dd")));
