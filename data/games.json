@@ -24409,8 +24409,9 @@
             "pool": "90000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Alfajer/Results",
+          "ret": "2026-12-23",
+          "ids": ["alfajer"]
         },
         {
           "d": "2025-06-29",
