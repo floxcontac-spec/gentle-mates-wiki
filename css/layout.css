@@ -22,7 +22,7 @@ a.row:hover::before{transform:none}a.row:hover,a.row:hover .mu,a.row:hover p{col
 .tl div::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;background:#000;border:3px solid var(--p);transform:rotate(45deg)}
 .tl .d{font:600 13px var(--b);color:var(--p)}
 .bar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
-.bar input,.bar select{background:#000;border:2px solid var(--ln);color:var(--tx);padding:8px 10px;font:inherit;font-size:14px;border-radius:0}.bar input:focus,.bar select:focus{border-color:var(--p);outline:none}
+.bar input,.bar select{background:#000;border:2px solid var(--ln);color:var(--tx);padding:8px 10px;font:inherit;font-size:14px;border-radius:0}.bar input:focus,.bar select:focus{border-color:var(--p);outline:none}.bar input[type=date]{color-scheme:dark}.bar select{max-width:100%}.fdl{display:flex;align-items:center;gap:6px;font-size:14px}button.lqb{background:none;font-family:inherit;cursor:pointer}button.lqb:hover{background:var(--p)}
 .fiche{border-top:3px solid var(--tx)}.fiche div{display:grid;grid-template-columns:minmax(120px,220px) 1fr;border-bottom:1px solid var(--ln);padding:10px}.fiche dt,.fiche span:first-child{color:var(--mu);font-size:14px}
 .warn{border:3px solid var(--p);padding:16px 20px;margin-top:16px}.warn p{font-size:15px}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--ln)}th{color:var(--mu);font-weight:500}.wrap{overflow-x:auto}
