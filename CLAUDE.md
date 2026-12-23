@@ -106,6 +106,24 @@ Tout passe par **Pull Request** : rien d'automatique n'est publié sans fusion h
 - `validate.yml` : à chaque push / PR (JSON, références, doublons, Base64, poids des images, syntaxe JS, tests). `deploy.yml` : GitHub Pages (manuel, optionnel). L'hébergement est assuré par Cloudflare Workers Static Assets (`wrangler.jsonc` + `.assetsignore`, ne pas modifier pour une mise à jour de contenu ; tout nouveau fichier ou dossier non public à la racine doit être ajouté à `.assetsignore`).
 Respecter les limites d'API : ne pas augmenter les fréquences ni `--limit` sans raison.
 
+## Formulaires de gestion (onglet Actions)
+| Formulaire | Sert à |
+|---|---|
+| Profil · Informations générales | pseudo, nom, nationalité, naissance, numéro, bio, autres pseudos, lien Liquipedia |
+| Profil · Situation actuelle | rejoindre un jeu, rôle / équipe, inactif, réactivation, départ, catégorie |
+| Profil · Historique des équipes | dates, rôles, anciennes équipes ; saisie manuelle ou Liquipedia |
+| Palmarès · Saisie manuelle | titres, résultats, distinctions (jeu ou profil) |
+| Importer le palmarès et les résultats | Liquipedia : aperçu, sélection, puis Pull Request |
+| Profil · Maintenance | fusion, id, doublons, rosters, champ avancé |
+
+Champs ajoutés pour l'import (tous facultatifs) :
+- `persons[id].career` : palmarès HORS Gentle Mates, forme d'une ligne de `titles`/`results`/`awards` + `k` (liste) et `g` (jeu). Les résultats Gentle Mates vont uniquement dans `games.json`.
+- `persons[id].ext` : équipes autres que Gentle Mates `{g, team, role, start, end}` (`hist` reste réservé à Gentle Mates).
+- `persons[id].sources` : provenance `{champ: {u, ret}}`.
+- lignes de palmarès : `src` (page lue), `ret` (date de lecture), `to` (organisateur, dates, dotation), `ids` (personnes dont la participation est indiquée par Liquipedia).
+
+Liquipedia : passer uniquement par `scripts/liquipedia.py` (API, limites, cache). Jamais de lecture des pages HTML du site.
+
 ## Ne pas casser le site
 - Ne pas changer l'ordre de `SCRIPTS` dans `js/boot.js` ni l'ordre des `<link>` CSS.
 - Les statuts, états et formats de date ci-dessus sont lus par le code : une valeur inattendue casse l'affichage.
