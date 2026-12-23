@@ -1007,6 +1007,50 @@
       "src": [["Liquipedia — Rocket League", "https://liquipedia.net/rocketleague/Gentle_Mates"]],
       "titles": [
         {
+          "d": "2026-12-13",
+          "p": "1er",
+          "t": "S-Tier",
+          "c": "RLCS Club Championship 2027 - Kick-Off",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/Club_Championship/2027/Kick-Off",
+          "pl": "",
+          "pr": "$39,000",
+          "s": "4 : 1",
+          "o": "Twisted Minds",
+          "tm": "",
+          "raw": "1st",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-12-09",
+            "end": "2026-12-13",
+            "pool": "300000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-11-12",
+          "p": "1er",
+          "t": "B-Tier",
+          "c": "Coupe de France Slash 2026",
+          "u": "https://liquipedia.net/rocketleague/NEO/Coupe_de_France_Slash/2026",
+          "pl": "",
+          "pr": "$11,094.72",
+          "s": "4 : 1",
+          "o": "Team Vitality",
+          "tm": "",
+          "raw": "1st",
+          "to": {
+            "org": "NEO",
+            "start": "2026-11-02",
+            "end": "2026-11-12",
+            "pool": "15,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
           "d": "2026-04-12",
           "p": "1er",
           "t": "A-Tier",
@@ -1017,7 +1061,16 @@
           "s": "4 : 2",
           "o": "KC",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-04-03",
+            "end": "2026-04-12",
+            "pool": "136,800",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-02-22",
@@ -1030,7 +1083,16 @@
           "s": "4 : 2",
           "o": "VIT",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-02-19",
+            "end": "2026-02-22",
+            "pool": "354,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-02-01",
@@ -1043,7 +1105,16 @@
           "s": "4 : 1",
           "o": "KC",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-01-23",
+            "end": "2026-02-01",
+            "pool": "136,800",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-11-01",
@@ -1056,7 +1127,35 @@
           "s": "4 : 2",
           "o": "KC",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Webedia",
+            "end": "2025-11-01",
+            "pool": "10,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-10-19",
+          "p": "1er",
+          "t": "Qualifier",
+          "c": "Coupe de France Slash 2025 - Online Main Event",
+          "u": "https://liquipedia.net/rocketleague/Webedia/Coupe_de_France_Slash/2025/Main_Event",
+          "pl": "",
+          "pr": "",
+          "s": "9/1",
+          "o": "Grp S.",
+          "tm": "",
+          "raw": "1st",
+          "to": {
+            "org": "Webedia",
+            "start": "2025-10-15",
+            "end": "2025-10-19"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2024-03-31",
@@ -1069,7 +1168,16 @@
           "s": "4 : 2",
           "o": "G2",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-03-28",
+            "end": "2024-03-31",
+            "pool": "255,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         }
       ],
       "results": [
@@ -1084,7 +1192,16 @@
           "s": "2 : 4",
           "o": "SSG",
           "tm": "",
-          "raw": "7th - 8th"
+          "raw": "7th - 8th",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-09-15",
+            "end": "2026-09-20",
+            "pool": "1,200,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-08-15",
@@ -1097,7 +1214,38 @@
           "s": "2 : 4",
           "o": "NIP",
           "tm": "",
-          "raw": "5th - 8th"
+          "raw": "5th - 8th",
+          "to": {
+            "org": "ESL",
+            "start": "2026-08-12",
+            "end": "2026-08-16",
+            "pool": "1,025,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-06-07",
+          "p": "2e",
+          "t": "Qualifier",
+          "c": "RLCS 2026: Europe 2v2 Open",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/2v2/Europe",
+          "pl": "",
+          "pr": "$8,000",
+          "s": "0 : 4",
+          "o": "No Miss Just Fake",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "BLAST (Organizer)",
+            "start": "2026-05-29",
+            "end": "2026-06-07",
+            "pool": "88,800",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-05-24",
@@ -1110,7 +1258,280 @@
           "s": "2 : 4",
           "o": "TWIS",
           "tm": "",
-          "raw": "5th - 6th"
+          "raw": "5th - 6th",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-05-20",
+            "end": "2026-05-24",
+            "pool": "904,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-04-26",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "RLCS 2026 - Paris Major: EU Open 6",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Europe/Open_6",
+          "pl": "",
+          "pr": "$12,000",
+          "s": "2 : 4",
+          "o": "Team Vitality",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-04-17",
+            "end": "2026-04-26",
+            "pool": "136,800",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-03-27",
+          "p": "9e - 12e",
+          "t": "A-Tier",
+          "c": "RLCS 2026 - Paris Major: EU Open 4",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Paris_Major/Europe/Open_4",
+          "pl": "",
+          "pr": "$2,400",
+          "s": "2 : 3",
+          "o": "Karmine Corp",
+          "tm": "",
+          "raw": "9th - 12th",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-03-20",
+            "end": "2026-03-29",
+            "pool": "133,200",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-01-18",
+          "p": "3e - 4e",
+          "t": "A-Tier",
+          "c": "RLCS 2026 - Boston Major: EU Open 2",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Boston_Major/Europe/Open_2",
+          "pl": "",
+          "pr": "$8,100",
+          "s": "2 : 4",
+          "o": "Karmine Corp",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2026-01-09",
+            "end": "2026-01-18",
+            "pool": "136,800",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-12-05",
+          "p": "5e - 6e",
+          "t": "A-Tier",
+          "c": "RLCS 2026 - Boston Major: EU Open 1",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Boston_Major/Europe/Open_1",
+          "pl": "",
+          "pr": "$4,800",
+          "s": "3 : 4",
+          "o": "Team Vitality",
+          "tm": "",
+          "raw": "5th - 6th",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2025-11-14",
+            "end": "2025-12-05",
+            "pool": "133,200",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-08-10",
+          "p": "3e - 4e",
+          "t": "Qualifier",
+          "c": "RLCS 2025 - Last Chance Qualifier: Europe",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Last_Chance_Qualifier/Europe",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 4",
+          "o": "Ninjas in Pyjamas",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "BLAST (Organizer)",
+            "start": "2025-08-01",
+            "end": "2025-08-10",
+            "pool": "0",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-06-28",
+          "p": "7e - 8e",
+          "t": "S-Tier",
+          "c": "RLCS 2025 - Raleigh Major",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Raleigh_Major",
+          "pl": "",
+          "pr": "$15,000",
+          "s": "2 : 4",
+          "o": "Team Secret",
+          "tm": "",
+          "raw": "7th - 8th",
+          "to": {
+            "org": "Epic Games, BLAST (Organizer)",
+            "start": "2025-06-26",
+            "end": "2025-06-29",
+            "pool": "351,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-06-01",
+          "p": "3e - 4e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Raleigh Major: EU Open 6",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Raleigh_Major/Europe/Open_6",
+          "pl": "",
+          "pr": "$6,000",
+          "s": "2 : 4",
+          "o": "Karmine Corp",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "nowikiBLAST/nowiki",
+            "start": "2025-05-23",
+            "end": "2025-06-01",
+            "pool": "108,600",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-05-18",
+          "p": "5e - 6e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Raleigh Major: EU Open 5",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Raleigh_Major/Europe/Open_5",
+          "pl": "",
+          "pr": "$3,600",
+          "s": "3 : 4",
+          "o": "Dignitas",
+          "tm": "",
+          "raw": "5th - 6th",
+          "to": {
+            "org": "nowikiBLAST/nowiki",
+            "start": "2025-05-09",
+            "end": "2025-05-18",
+            "pool": "108,600",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-05-04",
+          "p": "3e - 4e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Raleigh Major: EU Open 4",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Raleigh_Major/Europe/Open_4",
+          "pl": "",
+          "pr": "$6,000",
+          "s": "3 : 4",
+          "o": "Karmine Corp",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "nowikiBLAST/nowiki",
+            "start": "2025-04-25",
+            "end": "2025-05-04",
+            "pool": "106,200",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-02-21",
+          "p": "13e - 16e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Birmingham Major: EU Open 3",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Birmingham_Major/Europe/Open_3",
+          "pl": "",
+          "pr": "$1,350",
+          "s": "2 : 3",
+          "o": "Synergy (European Team)",
+          "tm": "",
+          "raw": "13th - 16th",
+          "to": {
+            "org": "nowikiBLAST/nowiki",
+            "start": "2025-02-14",
+            "end": "2025-02-23",
+            "pool": "108,600",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-01-31",
+          "p": "9e - 12e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Birmingham Major: EU Open 2",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Birmingham_Major/Europe/Open_2",
+          "pl": "",
+          "pr": "$1,800",
+          "s": "1 : 3",
+          "o": "Ascend",
+          "tm": "",
+          "raw": "9th - 12th",
+          "to": {
+            "org": "nowikiBLAST/nowiki",
+            "start": "2025-01-24",
+            "end": "2025-02-02",
+            "pool": "108,600",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-01-12",
+          "p": "5e - 6e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Birmingham Major: EU Open 1",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/Birmingham_Major/Europe/Open_1",
+          "pl": "",
+          "pr": "$3,600",
+          "s": "3 : 4",
+          "o": "Ninjas in Pyjamas",
+          "tm": "",
+          "raw": "5th - 6th",
+          "to": {
+            "org": "nowikiBLAST/nowiki",
+            "start": "2025-01-03",
+            "end": "2025-01-12",
+            "pool": "106,200",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2024-09-14",
@@ -1123,7 +1544,38 @@
           "s": "2 : 4",
           "o": "OXG",
           "tm": "",
-          "raw": "7th - 8th"
+          "raw": "7th - 8th",
+          "to": {
+            "org": "BLAST (Organizer)",
+            "start": "2024-09-10",
+            "end": "2024-09-15",
+            "pool": "1,165,500",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-08-24",
+          "p": "9e - 12e",
+          "t": "S-Tier",
+          "c": "Esports World Cup 2024",
+          "u": "https://liquipedia.net/rocketleague/Esports_World_Cup/2024",
+          "pl": "",
+          "pr": "$10,000",
+          "s": "0 : 3",
+          "o": "Chiefs Esports Club",
+          "tm": "",
+          "raw": "9th - 12th",
+          "to": {
+            "org": "ESL",
+            "start": "2024-08-22",
+            "end": "2024-08-25",
+            "pool": "600,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2024-06-23",
@@ -1136,7 +1588,169 @@
           "s": "3 : 4",
           "o": "FLCN",
           "tm": "",
-          "raw": "3rd - 4th"
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-06-20",
+            "end": "2024-06-23",
+            "pool": "255,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-06-14",
+          "p": "2e",
+          "t": "C-Tier",
+          "c": "The Unofficial 2v2 Major",
+          "u": "https://liquipedia.net/rocketleague/JohnnyBoi_i/Unofficial_2v2_Major",
+          "pl": "",
+          "pr": "",
+          "s": "2 : 3",
+          "o": "Team BDS",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "JohnnyBoi_i",
+            "end": "2024-06-14",
+            "pool": "850",
+            "devise": "GBP"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-06-01",
+          "p": "5e - 8e",
+          "t": "A-Tier",
+          "c": "RLCS 2024 - Major 2: EU Open Qualifier 6",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_2/Europe/Open_Qualifier_6",
+          "pl": "",
+          "pr": "$3,000",
+          "s": "1 : 4",
+          "o": "Luna Galaxy",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-05-24",
+            "end": "2024-06-02",
+            "pool": "119,100",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-05-19",
+          "p": "3e - 4e",
+          "t": "A-Tier",
+          "c": "RLCS 2024 - Major 2: EU Open Qualifier 5",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_2/Europe/Open_Qualifier_5",
+          "pl": "",
+          "pr": "$6,000",
+          "s": "1 : 4",
+          "o": "Oxygen Esports",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-05-10",
+            "end": "2024-05-19",
+            "pool": "119,100",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-05-05",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "RLCS 2024 - Major 2: EU Open Qualifier 4",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_2/Europe/Open_Qualifier_4",
+          "pl": "",
+          "pr": "$12,000",
+          "s": "1 : 4",
+          "o": "Team Vitality",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-04-26",
+            "end": "2024-05-05",
+            "pool": "119,100",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-03-09",
+          "p": "5e - 8e",
+          "t": "A-Tier",
+          "c": "RLCS 2024 - Major 1: EU Open Qualifier 3",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_1/Europe/Open_Qualifier_3",
+          "pl": "",
+          "pr": "$3,000",
+          "s": "0 : 4",
+          "o": "Team BDS",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-03-01",
+            "end": "2024-03-10",
+            "pool": "119,100",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-02-24",
+          "p": "5e - 8e",
+          "t": "A-Tier",
+          "c": "RLCS 2024 - Major 1: EU Open Qualifier 2",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_1/Europe/Open_Qualifier_2",
+          "pl": "",
+          "pr": "$3,000",
+          "s": "1 : 4",
+          "o": "Team BDS",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-02-16",
+            "end": "2024-02-25",
+            "pool": "119,100",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2024-02-11",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "RLCS 2024 - Major 1: EU Open Qualifier 1",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_1/Europe/Open_Qualifier_1",
+          "pl": "",
+          "pr": "$12,000",
+          "s": "2 : 4",
+          "o": "Karmine Corp",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "Psyonix",
+            "start": "2024-02-02",
+            "end": "2024-02-11",
+            "pool": "119,100",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         }
       ],
       "awards": [
