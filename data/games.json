@@ -21515,9 +21515,9 @@
           "disb": ""
         }
       ],
-      "players": ["atow", "vatira", "zen", "ferra", "gauthier"],
+      "players": ["atow", "vatira", "zen", "gauthier"],
       "inactive": [],
-      "coaches": [],
+      "coaches": ["ferra"],
       "staff": ["itachi", "azox"],
       "former": ["eversax", "juicy", "seikoo", "yujin", "radosin", "archie", "nass", "oski", "snaski", "itachi"]
     },
