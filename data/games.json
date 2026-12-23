@@ -21850,9 +21850,18 @@
           "pl": "",
           "pr": "$55,000",
           "s": "",
-          "o": "",
+          "o": "-",
           "tm": "",
-          "raw": "5th"
+          "raw": "5th",
+          "to": {
+            "org": "ESL FACEIT Group, Activision",
+            "start": "2026-07-30",
+            "end": "2026-08-02",
+            "pool": "1000000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-06-09",
@@ -21876,9 +21885,17 @@
           "pl": "",
           "pr": "$2,250",
           "s": "",
-          "o": "",
+          "o": "-",
           "tm": "",
-          "raw": "13th"
+          "raw": "13th",
+          "to": {
+            "start": "2026-05-16",
+            "end": "2026-05-17",
+            "pool": "100,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-03-29",
@@ -21889,9 +21906,16 @@
           "pl": "",
           "pr": "$3,750",
           "s": "",
-          "o": "",
+          "o": "-",
           "tm": "",
-          "raw": "10th"
+          "raw": "10th",
+          "to": {
+            "end": "2026-03-29",
+            "pool": "100,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-03-18",
@@ -21928,9 +21952,18 @@
           "pl": "",
           "pr": "$150,000",
           "s": "",
-          "o": "",
+          "o": "-",
           "tm": "",
-          "raw": "2nd"
+          "raw": "2nd",
+          "to": {
+            "org": "ESL",
+            "start": "2025-08-06",
+            "end": "2025-08-09",
+            "pool": "1000000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-06-08",
@@ -21941,9 +21974,16 @@
           "pl": "",
           "pr": "",
           "s": "",
-          "o": "",
+          "o": "-",
           "tm": "",
-          "raw": "7th"
+          "raw": "7th",
+          "to": {
+            "org": "ESL",
+            "start": "2025-05-31",
+            "end": "2025-06-08"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
+          "ret": "2026-12-23"
         }
       ],
       "awards": [],
