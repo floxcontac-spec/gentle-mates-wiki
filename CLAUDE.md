@@ -103,7 +103,9 @@ Tout passe par **Pull Request** : rien d'automatique n'est publié sans fusion h
 - `fetch-matches.yml` (toutes les 3 h) : PandaScore → `matches.json > auto`. Secret `PANDASCORE_TOKEN` ; `data/sources.json > matches.pandascore` (`enabled`, `team_id` par section).
 - `fetch-photos.yml` (lundi) : Liquipedia (liens `lq`). Variable `LIQUIPEDIA_USER_AGENT` obligatoire. Ne télécharge que les fichiers sous licence libre (`allowed_licenses`) ; les autres vont dans `photo-candidates.json` pour décision humaine (`accept_ids`). Ne remplace jamais une photo existante.
 - `fetch-feeds.yml` (toutes les 6 h) : flux RSS / YouTube déclarés dans `data/sources.json > feeds` (ajout seulement).
-- `validate.yml` : à chaque push / PR (JSON, références, doublons, Base64, poids des images, syntaxe JS, tests). `deploy.yml` : GitHub Pages (manuel, optionnel). L'hébergement est assuré par Cloudflare Workers Static Assets (`wrangler.jsonc` + `.assetsignore`, ne pas modifier pour une mise à jour de contenu ; tout nouveau fichier ou dossier non public à la racine doit être ajouté à `.assetsignore`).
+- `validate.yml` : à chaque push / PR (JSON, références, doublons, Base64, poids des images, syntaxe JS, tests). `deploy.yml` : publication du site.
+- **Hébergement : GitHub Pages uniquement** (`deploy.yml`, à chaque fusion sur `main` ou lancé à la main). Settings → Pages → Source : *GitHub Actions*. Aucun autre hébergeur n'est utilisé ; `wrangler.jsonc` et `.assetsignore` ne servent pas.
+- `deploy.yml` ne publie que `index.html`, `css/`, `js/`, `data/` et `images/` (hors fichiers internes) : tout nouveau fichier ou dossier public doit être ajouté à son étape « Préparer le site ».
 Respecter les limites d'API : ne pas augmenter les fréquences ni `--limit` sans raison.
 
 ## Formulaires de gestion (onglet Actions)
