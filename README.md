@@ -2,12 +2,13 @@
 
 Site statique, sans build. Contenu dans `data/`, images dans `images/`, code dans `js/` et `css/`. Consignes pour les IA : voir **CLAUDE.md**.
 
-## Mise en ligne (Cloudflare Workers + Static Assets, gratuit)
-Le dépôt est prêt : `wrangler.jsonc` publie la racine du projet et `.assetsignore` en exclut tout ce qui n'est pas public (scripts, workflows, documentation, données internes).
-Dans Cloudflare : Workers & Pages → Create → connecter le dépôt GitHub, *Build command* vide, *Deploy command* `npx wrangler deploy`. Le nom du Worker doit être `gentle-mates-wiki` (ou modifier `name` dans `wrangler.jsonc`).
-Chaque fusion sur `main` redéploie le site. Les branches et Pull Requests reçoivent une URL de prévisualisation.
-Accès restreint : Cloudflare Access (voir les instructions fournies avec la migration).
-Alternative GitHub Pages : lancer à la main le workflow `deploy.yml`.
+## Mise en ligne (GitHub Pages)
+Le site est hébergé uniquement sur GitHub Pages, via le workflow `.github/workflows/deploy.yml`.
+
+- Activation (une seule fois) : Settings → Pages → Source : **GitHub Actions**.
+- Chaque fusion sur `main` redéploie le site. On peut aussi le lancer à la main : Actions → *Déploiement GitHub Pages* → **Run workflow**.
+- Seuls `index.html`, `css/`, `js/`, `data/` et `images/` sont publiés (hors fichiers internes de `data/`).
+- En cas d'échec passager, relancer avec **Re-run all jobs** et consulter [githubstatus.com](https://www.githubstatus.com).
 
 ## À configurer une seule fois
 1. Settings → Actions → General → *Allow GitHub Actions to create and approve pull requests* (cocher).
