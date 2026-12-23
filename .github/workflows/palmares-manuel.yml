@@ -1,0 +1,120 @@
+name: "Palmarès · Saisie manuelle (ajouter, corriger, supprimer un titre ou résultat)"
+# Permet de modifier les TITRES, RÉSULTATS et DISTINCTIONS d'un jeu, ou le palmarès personnel d'un profil.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Action"
+        type: choice
+        options: ["voir", "ajouter", "modifier", "supprimer"]
+        default: "voir"
+      list:
+        description: "Type"
+        type: choice
+        options: ["titles", "results", "awards"]
+        default: "titles"
+      game:
+        description: "Jeu"
+        type: choice
+        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        default: "auto"
+      person:
+        description: "Profil (vide = palmarès du jeu)"
+        required: false
+        default: ""
+      ref:
+        description: "Modifier / supprimer : code donné par « voir »"
+        required: false
+        default: ""
+      date:
+        description: "Date AAAA-MM-JJ"
+        required: false
+        default: ""
+      competition:
+        description: "Tournoi"
+        required: false
+        default: ""
+      place:
+        description: "Place (1, 2, 5-8) ou nom de la distinction"
+        required: false
+        default: ""
+      tier:
+        description: "Tier (S-Tier, Qualifier…)"
+        required: false
+        default: ""
+      prize:
+        description: "Gain avec devise, ex. $5,000"
+        required: false
+        default: ""
+      players:
+        description: "Joueurs, séparés par « , »"
+        required: false
+        default: ""
+      link:
+        description: "Page Liquipedia du tournoi"
+        required: false
+        default: ""
+      match:
+        description: "Dernier match : s=3 : 1 ; o=Adversaire ; tm=Équipe ; loc=Lieu"
+        required: false
+        default: ""
+      dry_run:
+        description: "Essai à blanc : montrer sans rien écrire"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: edit-person
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Exécuter
+        env:
+          REPORT_FILE: /tmp/resume.md
+          IN_ACTION: ${{ inputs.action }}
+          IN_LIST: ${{ inputs.list }}
+          IN_GAME: ${{ inputs.game }}
+          IN_PERSON: ${{ inputs.person }}
+          IN_REF: ${{ inputs.ref }}
+          IN_DATE: ${{ inputs.date }}
+          IN_COMPETITION: ${{ inputs.competition }}
+          IN_PLACE: ${{ inputs.place }}
+          IN_TIER: ${{ inputs.tier }}
+          IN_PRIZE: ${{ inputs.prize }}
+          IN_PLAYERS: ${{ inputs.players }}
+          IN_LINK: ${{ inputs.link }}
+          IN_MATCH: ${{ inputs.match }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          python3 scripts/manage_profile.py palmares
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request (à relire, puis fusionner pour confirmer)
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+            data/site.json
+            data/club.json
+            data/photo-credits.json
+          branch: auto/palmares-manuel-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "data: Palmarès · Saisie manuelle (ajouter, corriger, supprimer un titre ou résultat)"
+          title: "Palmarès · Saisie manuelle (ajouter, corriger, supprimer un titre ou résultat) — à vérifier"
+          body-path: /tmp/resume.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"

@@ -1,0 +1,94 @@
+name: "Importer le palmarès et les résultats (Liquipedia)"
+# 1) mode « apercu » : lit Liquipedia et liste les nouveautés, doublons et conflits (résumé de l'exécution), sans rien écrire.
+# 2) mode « importer » : avec la sélection, ouvre une Pull Request. La fusionner confirme l'import.
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Importer pour"
+        type: choice
+        options: ["profil", "jeu"]
+        default: "profil"
+      person:
+        description: "Profil : id du joueur ou coach"
+        required: false
+        default: ""
+      game:
+        description: "Jeu (obligatoire pour « jeu » ; facultatif pour un profil)"
+        type: choice
+        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        default: "auto"
+      mode:
+        description: "Étape"
+        type: choice
+        options: ["apercu", "importer"]
+        default: "apercu"
+      selection:
+        description: "Importer : « nouveau », catégories (identite, equipes, titres, resultats, distinctions) ou codes"
+        required: false
+        default: ""
+      replace:
+        description: "Codes des conflits à écraser"
+        required: false
+        default: ""
+      page:
+        description: "Autre adresse Liquipedia (facultatif)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: liquipedia-import
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      # même réponse Liquipedia pour l'aperçu puis l'import (24 h), sans redemander les pages
+      - uses: actions/cache@v4
+        with:
+          path: .cache/liquipedia
+          key: liquipedia-${{ github.run_id }}
+          restore-keys: liquipedia-
+      - name: Exécuter
+        env:
+          REPORT_FILE: /tmp/resume.md
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+          IN_TARGET: ${{ inputs.target }}
+          IN_PERSON: ${{ inputs.person }}
+          IN_GAME: ${{ inputs.game }}
+          IN_MODE: ${{ inputs.mode }}
+          IN_SELECTION: ${{ inputs.selection }}
+          IN_REPLACE: ${{ inputs.replace }}
+          IN_PAGE: ${{ inputs.page }}
+        run: |
+          ID="$IN_PERSON"; [ "$IN_TARGET" = "jeu" ] && ID="$IN_GAME"
+          python3 scripts/import_liquipedia.py "$IN_TARGET" "$ID" --mode "$IN_MODE" --selection "$IN_SELECTION" --remplacer "$IN_REPLACE" --page "$IN_PAGE" $([ "$IN_TARGET" = "profil" ] && [ "$IN_GAME" != "auto" ] && echo "--jeu $IN_GAME")
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request (à relire, puis fusionner pour confirmer)
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+            data/site.json
+            data/club.json
+            data/photo-credits.json
+          branch: auto/import-palmares-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "data: Importer le palmarès et les résultats (Liquipedia)"
+          title: "Importer le palmarès et les résultats (Liquipedia) — à vérifier"
+          body-path: /tmp/resume.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"

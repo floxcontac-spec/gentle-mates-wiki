@@ -1,0 +1,98 @@
+name: "Profil · Informations générales (pseudo, nom, nationalité, naissance, bio, liens)"
+# Permet de modifier l'IDENTITÉ et les informations personnelles. Remplir seulement ce qui change ; « - » efface.
+on:
+  workflow_dispatch:
+    inputs:
+      person:
+        description: "Id du profil (dans l'adresse #joueur/<id>)"
+        required: true
+        default: ""
+      pseudo:
+        description: "Pseudo"
+        required: false
+        default: ""
+      real:
+        description: "Prénom et nom"
+        required: false
+        default: ""
+      nat:
+        description: "Nationalité (en anglais : France, Germany…)"
+        required: false
+        default: ""
+      born:
+        description: "Date de naissance AAAA-MM-JJ"
+        required: false
+        default: ""
+      num:
+        description: "Numéro de maillot"
+        required: false
+        default: ""
+      bio:
+        description: "Biographie"
+        required: false
+        default: ""
+      aliases:
+        description: "Autres pseudos, séparés par des virgules"
+        required: false
+        default: ""
+      liquipedia:
+        description: "Adresse de sa page Liquipedia"
+        required: false
+        default: ""
+      game:
+        description: "Jeu du lien Liquipedia (vide = déduit)"
+        type: choice
+        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        default: "auto"
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: edit-person
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Exécuter
+        env:
+          REPORT_FILE: /tmp/resume.md
+          IN_PERSON: ${{ inputs.person }}
+          IN_PSEUDO: ${{ inputs.pseudo }}
+          IN_REAL: ${{ inputs.real }}
+          IN_NAT: ${{ inputs.nat }}
+          IN_BORN: ${{ inputs.born }}
+          IN_NUM: ${{ inputs.num }}
+          IN_BIO: ${{ inputs.bio }}
+          IN_ALIASES: ${{ inputs.aliases }}
+          IN_LIQUIPEDIA: ${{ inputs.liquipedia }}
+          IN_GAME: ${{ inputs.game }}
+        run: |
+          python3 scripts/manage_profile.py infos
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request (à relire, puis fusionner pour confirmer)
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+            data/site.json
+            data/club.json
+            data/photo-credits.json
+          branch: auto/profil-infos-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "data: Profil · Informations générales (pseudo, nom, nationalité, naissance, bio, liens)"
+          title: "Profil · Informations générales (pseudo, nom, nationalité, naissance, bio, liens) — à vérifier"
+          body-path: /tmp/resume.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"

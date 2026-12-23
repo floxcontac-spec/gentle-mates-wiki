@@ -1,0 +1,96 @@
+name: "Profil · Situation actuelle (rôle, jeu, équipe, statut, catégorie)"
+# Permet de modifier la SITUATION : rejoindre un jeu, changer de rôle ou d'équipe, inactif, départ, joueur / coach / staff.
+# Le statut et les rosters de games.json suivent automatiquement. Essai à blanc conseillé.
+on:
+  workflow_dispatch:
+    inputs:
+      person:
+        description: "Id du profil (dans l'adresse #joueur/<id>)"
+        required: true
+        default: ""
+      action:
+        description: "Que s'est-il passé ?"
+        type: choice
+        options: ["changer-role-ou-equipe", "rejoindre-un-jeu", "mettre-inactif", "reactiver", "quitter-le-club", "changer-de-categorie"]
+        default: "changer-role-ou-equipe"
+      game:
+        description: "Jeu concerné (vide si un seul ; départ : vide = tous)"
+        type: choice
+        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        default: "auto"
+      role:
+        description: "Rôle (rôle / arrivée / catégorie) : Joueur, Head Coach…"
+        required: false
+        default: ""
+      team:
+        description: "Sous-équipe (rôle / arrivée), ex. Paris Gentle Mates"
+        required: false
+        default: ""
+      category:
+        description: "Catégorie (arrivée / changement de catégorie)"
+        type: choice
+        options: ["inchangée", "player", "coach", "staff"]
+        default: "inchangée"
+      date:
+        description: "Date AAAA-MM-JJ (vide si inconnue)"
+        required: false
+        default: ""
+      next_team:
+        description: "Départ : équipe suivante"
+        required: false
+        default: ""
+      dry_run:
+        description: "Essai à blanc : montrer sans rien écrire"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: edit-person
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Exécuter
+        env:
+          REPORT_FILE: /tmp/resume.md
+          IN_PERSON: ${{ inputs.person }}
+          IN_ACTION: ${{ inputs.action }}
+          IN_GAME: ${{ inputs.game }}
+          IN_ROLE: ${{ inputs.role }}
+          IN_TEAM: ${{ inputs.team }}
+          IN_CATEGORY: ${{ inputs.category }}
+          IN_DATE: ${{ inputs.date }}
+          IN_NEXT_TEAM: ${{ inputs.next_team }}
+          IN_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          python3 scripts/manage_profile.py situation
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Ouvrir la Pull Request (à relire, puis fusionner pour confirmer)
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+            data/site.json
+            data/club.json
+            data/photo-credits.json
+          branch: auto/profil-situation-${{ github.run_id }}
+          delete-branch: true
+          commit-message: "data: Profil · Situation actuelle (rôle, jeu, équipe, statut, catégorie)"
+          title: "Profil · Situation actuelle (rôle, jeu, équipe, statut, catégorie) — à vérifier"
+          body-path: /tmp/resume.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
