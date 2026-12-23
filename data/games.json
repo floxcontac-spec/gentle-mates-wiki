@@ -2210,7 +2210,16 @@
           "s": "2 : 0",
           "o": "WW",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "CCT",
+            "start": "2026-05-18",
+            "end": "2026-05-30",
+            "pool": "25,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-02-14",
@@ -2223,10 +2232,80 @@
           "s": "2 : 1",
           "o": "HOTU",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Istanbul Esports Initiative",
+            "start": "2026-02-12",
+            "end": "2026-02-14",
+            "pool": "25,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-02-04",
+          "p": "1er",
+          "t": "Qualifier",
+          "c": "RES Showdown 3: West European Open Qualifier",
+          "u": "https://liquipedia.net/counterstrike/RLG/RES/Showdown/3/Qualifier/Western_Europe",
+          "pl": "",
+          "pr": "",
+          "s": "13 : 11",
+          "o": "Monte",
+          "tm": "",
+          "raw": "1st",
+          "to": {
+            "org": "RLG",
+            "end": "2026-02-04"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         }
       ],
       "results": [
+        {
+          "d": "2026-07-25",
+          "p": "5e - 8e",
+          "t": "Qualifier",
+          "c": "StarLadder StarSeries Fall 2026: European Qualifier",
+          "u": "https://liquipedia.net/counterstrike/StarLadder/StarSeries/2026/Fall/Europe",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Magic",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "StarLadder",
+            "start": "2026-07-21",
+            "end": "2026-07-26"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-07-23",
+          "p": "17e - 32e",
+          "t": "A-Tier",
+          "c": "BLAST Bounty Season 2 2026: Online Stage",
+          "u": "https://liquipedia.net/counterstrike/BLAST/Bounty/2026/Season_2/Online",
+          "pl": "",
+          "pr": "$7,500",
+          "s": "0 : 2",
+          "o": "PaiN Gaming",
+          "tm": "",
+          "raw": "17th - 32nd",
+          "to": {
+            "org": "BLAST",
+            "start": "2026-07-21",
+            "end": "2026-07-26",
+            "pool": "410000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
         {
           "d": "2026-07-17",
           "p": "5e - 6e",
@@ -2238,7 +2317,82 @@
           "s": "0 : 2",
           "o": "3DMAX",
           "tm": "",
-          "raw": "5th - 6th"
+          "raw": "5th - 6th",
+          "to": {
+            "org": "StarLadder",
+            "start": "2026-07-15",
+            "end": "2026-07-18",
+            "pool": "100,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-06-20",
+          "p": "5e - 8e",
+          "t": "B-Tier",
+          "c": "CCT Europe 2026 Series #4",
+          "u": "https://liquipedia.net/counterstrike/CCT/2026/Europe/Series_4",
+          "pl": "",
+          "pr": "$1,250",
+          "s": "1 : 2",
+          "o": "Ex-RUBY",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "CCT",
+            "start": "2026-06-09",
+            "end": "2026-06-21",
+            "pool": "25,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-06-16",
+          "p": "5e - 8e",
+          "t": "B-Tier",
+          "c": "NODWIN Clutch Series #9",
+          "u": "https://liquipedia.net/counterstrike/NODWIN_Gaming/Clutch_Series/9",
+          "pl": "",
+          "pr": "$2,000",
+          "s": "0 : 2",
+          "o": "Nuclear TigeRES",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "NODWIN Gaming",
+            "start": "2026-06-03",
+            "end": "2026-06-17",
+            "pool": "50,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-05-31",
+          "p": "3e - 4e",
+          "t": "B-Tier",
+          "c": "BC.Game Masters Season 2 Europe Series #2",
+          "u": "https://liquipedia.net/counterstrike/BC.Game_Masters/Season_2/Europe/Series_2",
+          "pl": "",
+          "pr": "$5,000",
+          "s": "0 : 2",
+          "o": "Team Nemesis",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "VANTA",
+            "start": "2026-05-18",
+            "end": "2026-05-31",
+            "pool": "50,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-05-13",
@@ -2254,6 +2408,26 @@
           "raw": "9th - 11th"
         },
         {
+          "d": "2026-05-03",
+          "p": "3e - 4e",
+          "t": "Qualifier",
+          "c": "Stake Ranked Episode 2: Closed Qualifier",
+          "u": "https://liquipedia.net/counterstrike/Stake_Ranked/Episode_2/Qualifier",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Magic",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "StarLadder",
+            "start": "2026-04-29",
+            "end": "2026-05-03"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
           "d": "2026-04-26",
           "p": "2e",
           "t": "B-Tier",
@@ -2264,7 +2438,137 @@
           "s": "1 : 2",
           "o": "SINNERS",
           "tm": "",
-          "raw": "2nd"
+          "raw": "2nd",
+          "to": {
+            "org": "StarLadder",
+            "start": "2026-04-25",
+            "end": "2026-04-26",
+            "pool": "50,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-04-14",
+          "p": "13e - 16e",
+          "t": "S-Tier",
+          "c": "Intel Extreme Masters Rio 2026",
+          "u": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Rio",
+          "pl": "",
+          "pr": "$4,000",
+          "s": "1 : 2",
+          "o": "RED Canids",
+          "tm": "",
+          "raw": "13th - 16th",
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-04-02",
+          "p": "7e - 8e",
+          "t": "A-Tier",
+          "c": "Stake Ranked Episode 1",
+          "u": "https://liquipedia.net/counterstrike/Stake_Ranked/Episode_1",
+          "pl": "",
+          "pr": "$7,500",
+          "s": "1 : 2",
+          "o": "9INE",
+          "tm": "",
+          "raw": "7th - 8th",
+          "to": {
+            "org": "StarLadder",
+            "start": "2026-04-01",
+            "end": "2026-04-04",
+            "pool": "100,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-03-25",
+          "p": "5e - 8e",
+          "t": "B-Tier",
+          "c": "BC.Game Masters Championship #1",
+          "u": "https://liquipedia.net/counterstrike/BC.Game_Masters_Championship/1",
+          "pl": "",
+          "pr": "$750",
+          "s": "0 : 2",
+          "o": "BIG",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "VANTA",
+            "start": "2026-03-24",
+            "end": "2026-03-26",
+            "pool": "50,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-02-22",
+          "p": "2e",
+          "t": "B-Tier",
+          "c": "Roman Imperium Cup V",
+          "u": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/5",
+          "pl": "",
+          "pr": "$2,947.24",
+          "s": "1 : 2",
+          "o": "HOTU",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "KKM",
+            "start": "2026-02-19",
+            "end": "2026-02-22",
+            "pool": "10,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-02-06",
+          "p": "5e - 8e",
+          "t": "B-Tier",
+          "c": "RES Showdown 3",
+          "u": "https://liquipedia.net/counterstrike/RLG/RES/Showdown/3",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "Ninjas in Pyjamas",
+          "tm": "",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "RLG",
+            "start": "2026-02-06",
+            "end": "2026-02-08"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2026-01-23",
+          "p": "2e",
+          "t": "Qualifier",
+          "c": "Intel Extreme Masters Rio 2026: Global Qualifier",
+          "u": "https://liquipedia.net/counterstrike/Intel_Extreme_Masters/2026/Rio/Qualifier/Global",
+          "pl": "",
+          "pr": "",
+          "s": "2 : 1",
+          "o": "BetBoom Team",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "ESL",
+            "start": "2026-01-21",
+            "end": "2026-01-23"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-01-17",
@@ -2280,6 +2584,50 @@
           "raw": "9th - 16th"
         },
         {
+          "d": "2026-01-17",
+          "p": "9e - 16e",
+          "t": "A-Tier",
+          "c": "BLAST Bounty Season 1 2026: Online Stage",
+          "u": "https://liquipedia.net/counterstrike/BLAST/Bounty/2026/Season_1/Online",
+          "pl": "",
+          "pr": "$28,750",
+          "s": "1 : 2",
+          "o": "Team Liquid",
+          "tm": "",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "BLAST",
+            "start": "2026-01-13",
+            "end": "2026-01-18",
+            "pool": "377500",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-12-21",
+          "p": "3e - 4e",
+          "t": "C-Tier",
+          "c": "Roman Imperium Cup III",
+          "u": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/3",
+          "pl": "",
+          "pr": "$585.61",
+          "s": "0 : 2",
+          "o": "Ninjas in Pyjamas",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "KKM",
+            "start": "2025-12-19",
+            "end": "2025-12-21",
+            "pool": "5,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
           "d": "2025-11-16",
           "p": "3e",
           "t": "B-Tier",
@@ -2290,7 +2638,16 @@
           "s": "2 : 0",
           "o": "9INE",
           "tm": "",
-          "raw": "3rd"
+          "raw": "3rd",
+          "to": {
+            "org": "Perfect World",
+            "start": "2025-11-13",
+            "end": "2025-11-16",
+            "pool": "330,000",
+            "devise": "CNY"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-10-30",
@@ -2303,7 +2660,38 @@
           "s": "0 : 2",
           "o": "GL",
           "tm": "",
-          "raw": "9th - 11th"
+          "raw": "9th - 11th",
+          "to": {
+            "org": "PGL",
+            "start": "2025-10-26",
+            "end": "2025-11-01",
+            "pool": "1,250,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-10-11",
+          "p": "3e - 4e",
+          "t": "B-Tier",
+          "c": "Galaxy Battle 2025 // Phase 4",
+          "u": "https://liquipedia.net/counterstrike/Galaxy_Battle/2025/Phase_4",
+          "pl": "",
+          "pr": "$4,000",
+          "s": "0 : 2",
+          "o": "PARIVISION",
+          "tm": "",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "Galaxy Studio",
+            "start": "2025-09-09",
+            "end": "2025-10-12",
+            "pool": "50,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-10-07",
@@ -2319,6 +2707,28 @@
           "raw": "12th - 14th"
         },
         {
+          "d": "2025-09-27",
+          "p": "13e - 16e",
+          "t": "B-Tier",
+          "c": "Birch Cup 2025",
+          "u": "https://liquipedia.net/counterstrike/Birch_Cup/2025",
+          "pl": "",
+          "pr": "",
+          "s": "FF : W",
+          "o": "Team Venom",
+          "tm": "",
+          "raw": "13th - 16th",
+          "to": {
+            "org": "BrzózkaTV",
+            "start": "2025-09-26",
+            "end": "2025-09-28",
+            "pool": "15,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
           "d": "2025-09-20",
           "p": "4e",
           "t": "A-Tier",
@@ -2329,7 +2739,75 @@
           "s": "1 : 2",
           "o": "B8",
           "tm": "",
-          "raw": "4th"
+          "raw": "4th",
+          "to": {
+            "org": "StarLadder",
+            "start": "2025-09-18",
+            "end": "2025-09-21",
+            "pool": "500,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-09-14",
+          "p": "2e",
+          "t": "C-Tier",
+          "c": "Roman Imperium Cup II",
+          "u": "https://liquipedia.net/counterstrike/Roman_Imperium_Cup/2",
+          "pl": "",
+          "pr": "$1,760.35",
+          "s": "1 : 2",
+          "o": "SAW",
+          "tm": "",
+          "raw": "2nd",
+          "to": {
+            "org": "KKM",
+            "start": "2025-09-12",
+            "end": "2025-09-14",
+            "pool": "5,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-08-30",
+          "p": "5e - 6e",
+          "t": "B-Tier",
+          "c": "DraculaN Season 1",
+          "u": "https://liquipedia.net/counterstrike/DraculaN/Season_1",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "ENCE",
+          "tm": "",
+          "raw": "5th - 6th",
+          "to": {
+            "org": "Digital Crusade",
+            "start": "2025-08-29",
+            "end": "2025-08-31",
+            "pool": "8,400",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
+        },
+        {
+          "d": "2025-08-27",
+          "p": "7e - 8e",
+          "t": "B-Tier",
+          "c": "ESL Challenger League Season 50: Europe - Cup #1",
+          "u": "https://liquipedia.net/counterstrike/ESL/Challenger_League/Season_50/Europe/Cup_1",
+          "pl": "",
+          "pr": "$750",
+          "s": "0 : 2",
+          "o": "OG",
+          "tm": "",
+          "raw": "7th - 8th",
+          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
+          "ret": "2026-12-23"
         }
       ],
       "awards": [],
