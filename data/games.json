@@ -36,7 +36,16 @@
           "s": "5 : 2",
           "o": "VortiX",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2026-08-29",
+            "end": "2026-09-20",
+            "pool": "20000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-06-28",
@@ -49,7 +58,16 @@
           "s": "5 : 3",
           "o": "1puppypaw",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2026-06-06",
+            "end": "2026-06-28",
+            "pool": "25000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-04-06",
@@ -62,7 +80,16 @@
           "s": "3 : 2",
           "o": "Wam01",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Red Bull",
+            "start": "2026-04-04",
+            "end": "2026-04-06",
+            "pool": "40000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-10-26",
@@ -75,7 +102,16 @@
           "s": "5 : 2",
           "o": "Wam01",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Rising Empires",
+            "start": "2025-10-24",
+            "end": "2025-10-26",
+            "pool": "20020",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-10-12",
@@ -88,7 +124,16 @@
           "s": "3 : 2",
           "o": "LucifroN",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2025-09-20",
+            "end": "2025-10-12",
+            "pool": "20000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-07-27",
@@ -101,7 +146,16 @@
           "s": "4 : 1",
           "o": "Beasty",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "AgeofRTS, SteelSeries",
+            "start": "2025-07-24",
+            "end": "2025-07-27",
+            "pool": "25000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2025-05-18",
@@ -114,7 +168,16 @@
           "s": "5 : 3",
           "o": "loueMT",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2025-04-26",
+            "end": "2025-05-18",
+            "pool": "25000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2024-10-05",
@@ -127,7 +190,15 @@
           "s": "3 : 0",
           "o": "1puppypaw",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Red Bull",
+            "end": "2024-10-05",
+            "pool": "30000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2024-06-23",
@@ -140,7 +211,16 @@
           "s": "5 : 1",
           "o": "Beasty",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2024-06-01",
+            "end": "2024-06-23",
+            "pool": "25000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         },
         {
           "d": "2024-03-24",
@@ -153,7 +233,16 @@
           "s": "5 : 3",
           "o": "1puppypaw",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2024-03-02",
+            "end": "2024-03-24",
+            "pool": "25000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
+          "ret": "2026-12-23"
         }
       ],
       "results": [],
