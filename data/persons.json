@@ -817,7 +817,7 @@
     "join": "2026-03-30",
     "games": ["Fortnite"],
     "role": "Joueur",
-    "hist": [["Fortnite", "", "Joueur", "", "2026-03-30", "", "former", ""]],
+    "hist": [["Fortnite", "", "Joueur", "", "2026-03-30", "", "former", ""], ["Fortnite", "", "Joueur", "", "", "2026-11-23", "former", ""]],
     "lq": [["Fortnite", "https://liquipedia.net/fortnite/Kurama"]],
     "bio": "",
     "stats": [],
