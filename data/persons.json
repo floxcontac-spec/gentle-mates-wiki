@@ -2619,11 +2619,7 @@
     "join": "2024-01-04",
     "games": ["Rocket League", "VALORANT"],
     "role": "Manager",
-    "hist": [
-      ["VALORANT", "", "Manager", "", "2024-01-04", "", "current", ""],
-      ["Rocket League", "", "Manager", "", "2024-12-04", "", "current", ""],
-      ["Rocket League", "", "Joueur", "", "2024-12-04", "", "current", ""]
-    ],
+    "hist": [["VALORANT", "", "Manager", "", "2024-01-04", "", "current", ""], ["Rocket League", "", "Manager", "", "2024-12-04", "", "current", ""]],
     "lq": [["Rocket League", "https://liquipedia.net/rocketleague/AzoX"]],
     "bio": "",
     "stats": [],
