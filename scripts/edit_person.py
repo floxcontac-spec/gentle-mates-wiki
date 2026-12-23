@@ -20,7 +20,7 @@ import lib
 TYPES = {"player": "players", "coach": "coaches", "staff": "staff"}
 LISTS = ("players", "coaches", "staff", "former", "inactive")
 CURRENT_LISTS = ("players", "coaches", "staff")
-FIELDS = {"id", "pseudo", "real", "nat", "type", "status", "join", "games", "role", "hist", "lq", "bio", "stats", "photo", "num", "born", "earn", "aliases"}
+FIELDS = {"id", "pseudo", "real", "nat", "type", "status", "join", "games", "role", "hist", "lq", "bio", "stats", "photo", "num", "born", "earn", "aliases", "career", "ext", "sources"}
 STATUS = ("Actuel", "Ancien")
 DATE = re.compile(r"^\d{4}(-\d\d(-\d\d)?)?$")
 
@@ -53,6 +53,10 @@ def check_person(p):
         if h[6] not in ("current", "former", "inactive"): die(f"hist : état « {h[6]} » invalide (current | former | inactive)")
         for d in (h[4], h[5]):
             if d and not DATE.match(d): die(f"hist : date « {d} » : format AAAA-MM-JJ attendu")
+    for c in p.get("career", []):
+        if not (isinstance(c, dict) and c.get("k") in ("titles", "results", "awards") and c.get("g") and c.get("c")): die(f"career : ligne invalide {short(c)}")
+    for x in p.get("ext", []):
+        if not (isinstance(x, dict) and x.get("g") and x.get("team")): die(f"ext : ligne invalide {short(x)}")
     for l in p.get("lq", []):
         if not (isinstance(l, list) and len(l) == 2): die(f"lq : [jeu, url] attendu, reçu {short(l)}")
     for s in p.get("stats", []):
@@ -188,6 +192,9 @@ def repoint(old, new, G, site, credits, club):
                 notes.append(f"roster {slug}.{l}")
         for a in d.get("awards", []):
             if a.get("pl") == old: a["pl"] = new; notes.append(f"{slug}.awards")
+        for l in ("titles", "results", "awards"):
+            for e in d.get(l, []):
+                if old in e.get("ids", []): e["ids"] = list(dict.fromkeys(new if x == old else x for x in e["ids"])); notes.append(f"{slug}.{l}.ids")
         cur = {x for l in CURRENT_LISTS for x in d.get(l, [])}
         for l in ("former", "inactive"):
             if new in d.get(l, []) and new in cur: d[l].remove(new); notes.append(f"{slug} : {new} retiré de {l} (il est dans un roster actuel)")
@@ -240,6 +247,9 @@ def op_merge(P, G, site, credits, club, keep, drop):
     n0 = len(k["hist"]); k["hist"] = union_rows(k["hist"], d["hist"]); notes.append(f"historique : +{len(k['hist']) - n0} ligne(s)") if len(k["hist"]) > n0 else None
     n0 = len(k["lq"]); k["lq"] = union_rows(k["lq"], d["lq"]); notes.append(f"liens Liquipedia : +{len(k['lq']) - n0}") if len(k["lq"]) > n0 else None
     n0 = len(k["stats"]); k["stats"] = union_rows(k["stats"], d["stats"], key=lambda s: s[0]); notes.append(f"stats : +{len(k['stats']) - n0}") if len(k["stats"]) > n0 else None
+    for f in ("career", "ext"):
+        if d.get(f): k[f] = union_rows(k.get(f, []), d[f], key=lambda x: (x.get("g"), x.get("k"), x.get("d") or x.get("start"), lib.norm(x.get("c") or x.get("team")), x.get("p"), x.get("a"))); notes.append(f"{f} réunis")
+    if d.get("sources"): k["sources"] = {**d["sources"], **k.get("sources", {})}
     n, m = repoint(drop, keep, G, site, credits, club); notes += n; manual += m
     al = k.setdefault("aliases", [])
     for x in [d["pseudo"], drop] + list(d.get("aliases", [])):
