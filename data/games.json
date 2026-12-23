@@ -376,8 +376,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/callofduty/04/Results",
+          "ret": "2026-12-23",
+          "ids": ["04"]
         },
         {
           "d": "2026-11-09",
@@ -398,8 +399,9 @@
             "pool": "100000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/callofduty/04/Results",
+          "ret": "2026-12-23",
+          "ids": ["04"]
         },
         {
           "d": "2026-08-08",
