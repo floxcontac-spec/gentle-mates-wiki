@@ -11,7 +11,7 @@ NAV.concat([["sources","Sources"],["mentions","Mentions légales"],["media","Mé
 o.push({ty:"Page",l:"Titres",s:"Palmarès",k:"titres victoires premières places palmarès",h:"#palmares/titres",b:""},{ty:"Page",l:"Podiums",s:"Palmarès",k:"podiums top 3 palmarès",h:"#palmares/podiums",b:""});
 GAMES.forEach(g=>{const d=DATA[g[0]];if(d&&((d.titles||[]).length||(d.results||[]).length))o.push({ty:"Page",l:"Palmarès "+g[1],s:"Palmarès",k:"palmarès titres résultats "+g[1],h:"#palmares/"+g[0],b:""})});
 NEWS.forEach(n=>{if(n.id&&n.text)o.push({ty:"Actualité",l:n.title,s:n.date||"",k:n.title+" "+n.text.join(" "),h:"#actu/"+n.id,b:""})});
-(TLE||[]).forEach(e=>o.push({ty:"Histoire",l:e[1],s:String(e[0]).slice(0,4)+" · Chronologie",k:e[1]+" "+(e[2]||"")+" "+e[0],h:"#apropos",b:""}));
+(TLE||[]).forEach(e=>o.push({ty:"Histoire",l:e[1],s:String(e[0]).slice(0,4)+" · Chronologie",k:e[1]+" "+(e[2]||"")+" "+e[0],h:"#chronologie/"+evId(e),b:""}));
 o.forEach(x=>x.n=nz(x.k+" "+x.l));return o};
 const esc=x=>String(x).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const TYO=["Joueur","Jeu","Tournoi","Sponsor","Dirigeant","Page","Actualité","Histoire"];var SIDX=null;
