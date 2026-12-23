@@ -64,7 +64,16 @@ const ALLR=()=>{const o=[];Object.entries(DATA).forEach(([slug,d])=>{if(slug=="2
 const isPod=t=>/^[123](er|e)$/.test(t.p)&&t.t!="Qualifier";
 const stats=()=>{const a=ALLR();return{jeux:GAMES.length,joueurs:PLAYERS.length,titres:a.filter(x=>x.kind=="titles").length,pod:a.filter(x=>isPod(x.t)).length}};
 const statStrip=()=>{const s=stats();return[["Jeux",s.jeux,"#jeux"],["Joueurs et coachs",s.joueurs,"#joueurs"],["Titres",s.titres,"#palmares/titres"],["Podiums",s.pod,"#palmares/podiums"]].map(x=>`<a href="${x[2]}"><b>${x[1]}</b><span>${x[0]} · d’après Liquipedia</span><span class="go">Voir le détail →</span></a>`).join("")};
-const recent=()=>{const a=merge(ALLR().filter(x=>x.t.d&&x.t.d<="2026-11-01")).sort((a,b)=>b.t.d.localeCompare(a.t.d)).slice(0,6);return a.length?a.map(x=>mRow(x,1)).join(""):empty("Aucun résultat renseigné.")};
+// Accueil : derniers résultats, tiers S et A uniquement, jusqu'à aujourd'hui (heure de Paris).
+// Un même tournoi (ex. TFT, plusieurs joueurs) n'occupe qu'une ligne, avec tous les placements.
+const recent=()=>{const today=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"}),m=new Map();
+merge(ALLR().filter(x=>isSA(x)&&tdate(x)&&x.t.d<=today)).sort(byDate).forEach(x=>{const k=x.slug+"|"+x.t.d+"|"+x.t.c;m.has(k)||m.set(k,[]);m.get(k).push(x)});
+const a=[...m.values()].slice(0,6).map(g=>{if(g.length<2)return mRow(g[0],1);g.sort((a,b)=>parseInt(a.t.p)-parseInt(b.t.p));const b=g[0];return resRow(b.slug,b.kind,b.i,{...b.t,pr:"",p:[...new Set(g.map(y=>y.t.p))].join(" · ")},isWin(b),1)});
+return a.length?a.join(""):empty("Aucun résultat renseigné.")};
+// Page d'un jeu : tiers S et A par défaut ; « Afficher plus de résultats » ouvre la liste complète (tous les tiers).
+function gpreview(rows,href){const S=rows.filter(isSA),w=S.filter(isWin).slice(0,TSHOW),o=S.filter(x=>!isWin(x)).slice(0,TSHOW);
+return (w.length?tsub("Titres remportés"+SAHINT)+w.map(x=>mRow(x)).join(""):"")+(o.length?tsub("Autres résultats"+SAHINT)+o.map(x=>mRow(x)).join(""):"")+
+(S.length?"":empty("Aucun résultat de tier S ou A."))+(rows.length>w.length+o.length?tmore(href,"Afficher plus de résultats, tous tiers confondus").replace(">Afficher plus<",">Afficher plus de résultats<"):"")}
 // Page Palmarès : aperçu filtré ; la liste complète s'ouvre avec « Afficher plus » ou « Afficher tous les tournois ».
 window.rq=()=>{const g=$("#qg").value,y=$("#qy").value,k=$("#qr").value;history.replaceState({...history.state,q:[g,y,k]},"");
 const scope=g?GAMES.find(x=>x[1]==g)[0]:"tous";$("#qall").href="#palmares/"+scope;
