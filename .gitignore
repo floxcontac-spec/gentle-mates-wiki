@@ -6,3 +6,4 @@ data/proposals/
 .wrangler/
 node_modules/
 .dev.vars*
+.cache/
