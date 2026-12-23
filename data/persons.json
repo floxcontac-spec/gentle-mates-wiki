@@ -2440,11 +2440,12 @@
     "status": "Actuel",
     "join": "2024-01-04",
     "games": ["Rocket League"],
-    "role": "Joueur",
+    "role": "CONTENT CREATOR",
     "hist": [
       ["Rocket League", "", "Joueur", "", "2024-01-04", "2024-12-02", "former", "Ninjas in Pyjamas"],
       ["Rocket League", "", "Créateur de contenu", "", "2025-11-26", "", "current", ""],
-      ["Rocket League", "", "Joueur", "", "2025-11-26", "", "current", ""]
+      ["Rocket League", "", "Joueur", "", "2025-11-26", "2025-11-26", "former", ""],
+      ["Rocket League", "", "CONTENT CREATOR", "", "2025-11-26", "", "current", ""]
     ],
     "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Itachi"]],
     "bio": "",
