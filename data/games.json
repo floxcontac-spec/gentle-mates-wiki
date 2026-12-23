@@ -2461,7 +2461,16 @@
           "s": "3 : 0",
           "o": "G2.G",
           "tm": "",
-          "raw": "1st"
+          "raw": "1st",
+          "to": {
+            "org": "Riot Games, DivE",
+            "start": "2026-01-26",
+            "end": "2026-02-22",
+            "pool": "33,000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
+          "ret": "2026-12-23"
         }
       ],
       "results": [
@@ -2516,7 +2525,16 @@
               "w": 0,
               "m": ["Haven 13–5", "Abyss 5–13", "Sunset 12–14", "Split 13–8", "Ascent 8–13"]
             }
-          ]
+          ],
+          "to": {
+            "org": "Riot Games",
+            "start": "2026-10-22",
+            "end": "2026-11-01",
+            "pool": "500,000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-08-30",
@@ -2529,7 +2547,16 @@
           "s": "2 : 3",
           "o": "G2.G",
           "tm": "",
-          "raw": "2nd"
+          "raw": "2nd",
+          "to": {
+            "org": "Riot Games, DivE",
+            "start": "2026-07-20",
+            "end": "2026-08-30",
+            "pool": "35000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
+          "ret": "2026-12-23"
         },
         {
           "d": "2026-05-24",
@@ -2542,7 +2569,16 @@
           "s": "0 : 3",
           "o": "SK.N",
           "tm": "",
-          "raw": "2nd"
+          "raw": "2nd",
+          "to": {
+            "org": "Riot Games, DivE",
+            "start": "2026-04-27",
+            "end": "2026-05-24",
+            "pool": "33000",
+            "devise": "EUR"
+          },
+          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
+          "ret": "2026-12-23"
         }
       ],
       "awards": [],
