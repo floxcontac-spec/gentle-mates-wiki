@@ -20,3 +20,4 @@ data/sources.json
 data/photo-candidates.json
 data/photo-credits.json
 data/proposals
+.cache
