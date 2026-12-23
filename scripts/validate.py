@@ -46,6 +46,12 @@ for k, p in P.items():
             if d and not re.match(r"^\d{4}(-\d\d(-\d\d)?)?$", d): W(f"persons[{k}] : date hist « {d} » non ISO")
     for lq in p.get("lq", []):
         if not str(lq[1]).startswith("https://liquipedia.net/"): W(f"persons[{k}] : lien Liquipedia suspect « {lq[1]} »")
+    for c in p.get("career", []):
+        if not (c.get("k") in ("titles","results","awards") and c.get("g") and c.get("c")): E(f"persons[{k}] : ligne « career » invalide")
+    ks = [(c.get("g"), c.get("k"), c.get("d"), c.get("c"), c.get("p"), c.get("a")) for c in p.get("career", [])]
+    if len(ks) != len(set(ks)): E(f"persons[{k}] : doublon dans « career »")
+    for x in p.get("ext", []):
+        if not (x.get("g") and x.get("team")): E(f"persons[{k}] : ligne « ext » invalide")
     chk_path(p.get("photo", ""), f"persons[{k}].photo", "images/players/")
     key = norm(p.get("pseudo")) + "|" + norm(p.get("real"))
     if key in seen: E(f"doublon probable : {k} et {seen[key]} (même pseudo et même nom)")
@@ -62,6 +68,9 @@ for s, d in G["data"].items():
     for kind in ("titles","results","awards"):
         for i, r in enumerate(d.get(kind, [])):
             if kind != "awards" and r.get("d") and not re.match(r"^\d{4}(-\d\d(-\d\d)?)?$", r["d"]): W(f"games.data[{s}].{kind}[{i}] : date « {r['d']} » non ISO")
+        for r in d.get(kind, []):
+            for pid in r.get("ids", []):
+                if pid not in P: E(f"games.data[{s}].{kind} : personne inconnue « {pid} »")
         ks = [(r.get("d"), r.get("c"), r.get("a"), r.get("p"), r.get("pl")) for r in d.get(kind, [])]
         if len(ks) != len(set(map(str, ks))): W(f"games.data[{s}].{kind} : doublons (date, compétition, placement)")
 for s in [g[0] for g in G["games"]]:
