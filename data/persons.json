@@ -1638,7 +1638,7 @@
     "join": "2026-04-30",
     "games": ["Teamfight Tactics"],
     "role": "Joueur",
-    "hist": [["Teamfight Tactics", "", "Joueur", "", "2026-04-30", "", "former", ""]],
+    "hist": [["Teamfight Tactics", "", "Joueur", "", "2026-04-30", "", "former", ""], ["Teamfight Tactics", "", "Joueur", "", "", "2026-11-25", "former", ""]],
     "lq": [["Teamfight Tactics", "https://liquipedia.net/tft/Opale"]],
     "bio": "",
     "stats": [],
