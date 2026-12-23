@@ -21515,11 +21515,11 @@
           "disb": ""
         }
       ],
-      "players": ["atow", "vatira", "zen"],
+      "players": ["atow", "vatira", "zen", "ferra", "brawks", "gotaga", "squeezie", "azox", "itachi", "gauthier"],
       "inactive": [],
       "coaches": [],
       "staff": ["itachi", "azox"],
-      "former": ["itachi", "eversax", "juicy", "seikoo", "yujin", "radosin", "archie", "nass", "oski", "snaski"]
+      "former": ["eversax", "juicy", "seikoo", "yujin", "radosin", "archie", "nass", "oski", "snaski"]
     },
     "teamfight-tactics": {
       "info": [],

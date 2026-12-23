@@ -1,0 +1,167 @@
+{
+  "page": "Gentle Mates",
+  "game": "rocket-league",
+  "liquipedia": [
+    {
+      "pseudo": "Atow",
+      "path": "/rocketleague/Atow",
+      "position": "",
+      "join": "2026-10-28",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Vatira",
+      "path": "/rocketleague/Vatira",
+      "position": "",
+      "join": "2026-10-28",
+      "section": "Active"
+    },
+    {
+      "pseudo": "zen",
+      "path": "/rocketleague/Zen",
+      "position": "",
+      "join": "2026-10-28",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Ferra",
+      "path": "/rocketleague/Ferra",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Brawks",
+      "path": "/rocketleague/Brawks",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/rocketleague/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Active"
+    },
+    {
+      "pseudo": "Squeezie",
+      "path": "/rocketleague/Squeezie",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Active"
+    },
+    {
+      "pseudo": "AzoX",
+      "path": "/rocketleague/AzoX",
+      "position": "",
+      "join": "2024-12-04",
+      "section": "Active"
+    },
+    {
+      "pseudo": "itachi",
+      "path": "/rocketleague/Itachi",
+      "position": "",
+      "join": "2025-11-26",
+      "section": "Active"
+    },
+    {
+      "pseudo": "GAUTHIER",
+      "path": "/rocketleague/GAUTHIER",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active"
+    }
+  ],
+  "officiel": null,
+  "arrivals": [
+    {
+      "pseudo": "Ferra",
+      "path": "/rocketleague/Ferra",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Brawks",
+      "path": "/rocketleague/Brawks",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Gotaga",
+      "path": "/rocketleague/Gotaga",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "Squeezie",
+      "path": "/rocketleague/Squeezie",
+      "position": "",
+      "join": "2023-04-13",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    },
+    {
+      "pseudo": "AzoX",
+      "path": "/rocketleague/AzoX",
+      "position": "",
+      "join": "2024-12-04",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": "azox"
+    },
+    {
+      "pseudo": "itachi",
+      "path": "/rocketleague/Itachi",
+      "position": "",
+      "join": "2025-11-26",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": "itachi"
+    },
+    {
+      "pseudo": "GAUTHIER",
+      "path": "/rocketleague/GAUTHIER",
+      "position": "",
+      "join": "2026-11-25",
+      "section": "Active",
+      "kind": "player",
+      "sources": [
+        "liquipedia"
+      ],
+      "existing_id": ""
+    }
+  ],
+  "pending": [],
+  "departures": [],
+  "conflicts": [],
+  "staff_non_verifie": []
+}
