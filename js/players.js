@@ -18,14 +18,16 @@ const tnote=t=>`<p class="mu" style="margin:-4px 0 8px 94px;font-size:12px">${t}
 const inSA=t=>!t||/^[SA]-Tier$/.test(t);
 const xt=(sa,h)=>sa?h:`<div class="xt" hidden>${h}</div>`;
 const palBlock=(rows,hasMore)=>`<div class="pal">${rows}${hasMore?`<div style="margin-top:20px"><button type="button" class="dbtn" onclick="togT(this)" aria-expanded="false">Afficher plus de résultats</button></div>`:""}</div>`;
-window.togT=b=>{const box=b.closest(".pal"),all=b.getAttribute("aria-expanded")!="true";box.querySelectorAll(".xt").forEach(e=>e.hidden=!all);box.querySelectorAll(".xs").forEach(e=>e.hidden=all);b.setAttribute("aria-expanded",all);b.textContent=all?"Afficher seulement les tiers S et A":"Afficher plus de résultats"};
+window.togT=b=>{const box=b.closest(".pal"),all=b.getAttribute("aria-expanded")!="true";box.querySelectorAll(".xt").forEach(e=>e.hidden=!all);box.querySelectorAll(".xs").forEach(e=>e.hidden=all);b.setAttribute("aria-expanded",all);b.textContent=all?"Afficher moins":"Afficher plus de résultats"};
+// Les 10 premiers tournois S et A (listes triées du plus récent au plus ancien) ; les distinctions restent visibles.
+const top10=(l,ok,award)=>new Set(l.filter(x=>!award(x)&&ok(x)).slice(0,10).concat(l.filter(award)));
 const noSA=`<div class="xs">${empty("Aucun résultat de tier S ou A.")}</div>`;
 const cRow=(p,x,i)=>{const aw=x.k=="awards",s=gslug(x.g);return `<button class="tt ${x.k=="titles"?"win":""}" onclick="openC('${p.id}',${i})"><span class="y">${yr(x.d)}</span><div><h3>${aw?x.a:x.c}</h3><p>${s?lgs(s):""}${(aw?[x.g,x.c]:[x.g,x.t,x.tm,x.pr]).filter(Boolean).join(" · ")}</p></div><span class="pl">${aw?"Distinction":x.p||"—"}</span></button>`+(x.via?tnote("Résultat de l’équipe ; participation individuelle non vérifiée."):"")};
 function career(p){const c=(p.career||[]).map((x,i)=>({x,i})).sort((a,b)=>String(b.x.d).localeCompare(String(a.x.d)));if(!c.length)return `<div class="empty">Palmarès de carrière non renseigné. Il couvre les résultats obtenus hors Gentle Mates.</div>`;
-const sa=r=>r.x.k=="awards"||inSA(r.x.t);
+const vis=top10(c,r=>inSA(r.x.t),r=>r.x.k=="awards"),sa=r=>vis.has(r);
 const html=[["titles","Titres"],["awards","Distinctions individuelles"],["results","Résultats"]].map(([k,l])=>{const r=c.filter(y=>y.x.k==k);if(!r.length)return "";const n=r.filter(sa).length;return xt(n,`<div class="sub">${l} (<span class="xs">${n}</span><span class="xt" hidden>${r.length}</span>)</div>`)+r.map(y=>xt(sa(y),cRow(p,y.x,y.i))).join("")}).join("");
 return palBlock((c.some(sa)?"":noSA)+html,!c.every(sa))+`<p class="mu" style="font-size:12px">Données Liquipedia (CC BY-SA 3.0) ou saisies à la main.</p>`}
-function gmPalm(gm){if(!gm.length)return empty("Aucun titre ni résultat renseigné avec Gentle Mates.");const sa=x=>x.kind=="awards"||inSA(x.t.t);
+function gmPalm(gm){if(!gm.length)return empty("Aucun titre ni résultat renseigné avec Gentle Mates.");const vis=top10(gm,x=>inSA(x.t.t),x=>x.kind=="awards"),sa=x=>vis.has(x);
 return palBlock((gm.some(sa)?"":noSA)+gm.map(x=>xt(sa(x),resRow(x.slug,x.kind,x.i,x.t,x.kind=="titles",1)+(x.team?tnote("Titre de l’équipe pendant sa présence ; participation individuelle non vérifiée."):""))).join(""),!gm.every(sa))}
 window.openC=(id,i)=>{const x=((P[id]||{}).career||[])[i];if(!x)return;const aw=x.k=="awards",to=x.to||{},d=$("#dlg");d.className="";
 const rows=[["Compétition",x.c],["Date",fx(x.d)],[aw?"Distinction":"Placement",aw?x.a:x.p],["Tier",x.t],["Équipe",x.tm],["Gain de l’inscription",x.pr],["Organisateur",to.org],["Dotation totale",to.pool?to.pool+" "+(to.devise||""):""]];
@@ -47,6 +49,11 @@ const ccol=(p,slug)=>{const co=p.type=="coach";if(slug=="call-of-duty")return co
 function pt(p,slug,old){const past=old&&p.status!="Ancien"?memOf(p,slug).filter(h=>h[5]&&(h[2]=="Joueur"||/coach/i.test(h[2]))).pop():null;const m=past||(slug?cur(p,slug):[]);const rl=slug?(m[2]||"Joueur"):(p.role||"Joueur");const c=past?(/coach/i.test(past[2])?"v":"g"):ccol(p,slug||"");
 const inner=`<span class="ph ${p.photo?"hasp":""}">${slug=="call-of-duty"?`<span class="wm pgm"></span>`:""}${p.photo?`<img src="${p.photo}" alt="${p.pseudo}">`:`<b>${ini(p.pseudo)}</b>`}</span><span class="nm">${p.pseudo}</span><span class="rl">${(past||p.status=="Ancien"?"Ancien":"Actuel").toUpperCase()} · ${rl.toUpperCase()}${slug?"":`<small>${p.games.join(" · ")}</small>`}</span>`;
 return slug?`<button class="pt c-${c}" onclick="openP('${p.id}','${slug}')" aria-label="Fiche de ${p.pseudo}">${inner}</button>`:`<a class="pt c-${c}" href="#joueur/${p.id}">${inner}</a>`}
+// Nom toujours entier sur une ligne : la taille s'ajuste à la largeur disponible.
+function fitName(){const t=document.querySelector(".prf-title");if(!t)return;const fit=(e,free)=>{e.style.fontSize="";const w=e.offsetWidth;if(w>free)e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)*free/w*.97)+"px"};
+const n=t.querySelector(".prf-num"),gap=parseFloat(getComputedStyle(t).columnGap)||0,real=document.querySelector(".prf-real");
+fit(t.querySelector("h1"),t.clientWidth-gap-24-(n?n.offsetWidth+gap:0));if(real)fit(real,real.parentNode.clientWidth)}
+addEventListener("resize",fitName);if(document.fonts){document.fonts.ready.then(fitName);document.fonts.addEventListener("loadingdone",fitName)}
 // En-tête de la page profil (la fenêtre d'aperçu garde nhead).
 function phead(p){const iso=/^\d{4}-\d\d-\d\d$/,j=iso.test(p.join)?p.join:null,pr=p.hist.filter(h=>h[2]=="Joueur"||/coach/i.test(h[2]));
 const lv=pr.map(h=>h[5]).filter(x=>iso.test(x)).sort().pop(),st=pr.filter(h=>h[6]=="current"&&iso.test(h[4])).map(h=>h[4]).sort()[0],du=p.status=="Actuel"&&st?dur(st):null;
