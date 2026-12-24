@@ -3955,8 +3955,269 @@
     "fighting-games": {
       "info": [],
       "src": [["Liquipedia — Fighting Games", "https://liquipedia.net/fighters/Gentle_Mates"]],
-      "titles": [],
-      "results": [],
+      "titles": [
+        {
+          "d": "2026-11-22",
+          "p": "1er",
+          "t": "Tier 1",
+          "c": "Battle Coliseum 2026",
+          "u": "https://liquipedia.net/fighters/Battle_Coliseum/2026/2XKO",
+          "pl": "",
+          "pr": "$37,709.26",
+          "s": "3 : 1",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Fighting Games Club SP",
+            "start": "2026-11-20",
+            "end": "2026-11-22"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-08-23",
+          "p": "1er",
+          "t": "Tier 2",
+          "c": "Ultimate Montreal Airdashers 2026",
+          "u": "https://liquipedia.net/fighters/Ultimate_Montreal_Airdashers/2026/2XKO",
+          "pl": "",
+          "pr": "$3,147.58",
+          "s": "3 : 0",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Montreal Airdashers",
+            "start": "2026-08-21",
+            "end": "2026-08-23"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-11-29",
+          "p": "1er",
+          "t": "Tier 3",
+          "c": "MINDSET 2025",
+          "u": "https://liquipedia.net/fighters/MINDSET/2025/2XKO",
+          "pl": "",
+          "pr": "$2,319.10",
+          "s": "3 : 2",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "NSxC",
+            "end": "2025-11-29",
+            "pool": "5000",
+            "devise": "EUR"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        }
+      ],
+      "results": [
+        {
+          "d": "2026-10-10",
+          "p": "9e - 12e",
+          "t": "Tier 1",
+          "c": "EVO France 2026",
+          "u": "https://liquipedia.net/fighters/Evolution_Championship_Series/2026/France/2XKO",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "9th - 12th",
+          "to": {
+            "org": "RTS",
+            "start": "2026-10-09",
+            "end": "2026-10-10",
+            "pool": "95027.52",
+            "devise": "EUR"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-09-13",
+          "p": "5e - 6e",
+          "t": "Tier 2",
+          "c": "Ultimate Fighting Arena 2026",
+          "u": "https://liquipedia.net/fighters/Ultimate_Fighting_Arena/2026/2XKO",
+          "pl": "",
+          "pr": "$87.03",
+          "s": "1 : 2",
+          "o": "Spain",
+          "tm": "Gentle Mates",
+          "raw": "5th - 6th",
+          "to": {
+            "org": "NCOVR",
+            "start": "2026-09-12",
+            "end": "2026-09-13",
+            "pool": "1,500",
+            "devise": "EUR"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-06-28",
+          "p": "9e - 12e",
+          "t": "Tier 1",
+          "c": "EVO 2026",
+          "u": "https://liquipedia.net/fighters/Evolution_Championship_Series/2026/2XKO",
+          "pl": "",
+          "pr": "$2,000",
+          "s": "0 : 2",
+          "o": "United States",
+          "tm": "Gentle Mates",
+          "raw": "9th - 12th",
+          "to": {
+            "org": "RTS",
+            "start": "2026-06-26",
+            "end": "2026-06-28",
+            "pool": "135,000"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-06-14",
+          "p": "4e",
+          "t": "Tier 2",
+          "c": "The MIXUP 2026",
+          "u": "https://liquipedia.net/fighters/The_MIXUP/2026/2XKO",
+          "pl": "",
+          "pr": "$562.42",
+          "s": "1 : 2",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "4th",
+          "to": {
+            "start": "2026-06-13",
+            "end": "2026-06-14"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-05-10",
+          "p": "7e - 8e",
+          "t": "Tier 3",
+          "c": "Brussels Challenge Major Edition 2026",
+          "u": "https://liquipedia.net/fighters/Brussels_Challenge/2026/Major_Edition/2XKO",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "7th - 8th",
+          "to": {
+            "org": "CCL",
+            "end": "2026-05-10"
+          },
+          "ids": ["rza"],
+          "src": "https://liquipedia.net/fighters/RZA_(French_Player)/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-05-01",
+          "p": "3e",
+          "t": "Tier 1",
+          "c": "EVO Japan 2026",
+          "u": "https://liquipedia.net/fighters/Evolution_Championship_Series/2026/Japan/2XKO",
+          "pl": "",
+          "pr": "$12,676.30",
+          "s": "1 : 3",
+          "o": "United States",
+          "tm": "Gentle Mates",
+          "raw": "3rd",
+          "to": {
+            "org": "RTS",
+            "end": "2026-05-01",
+            "pool": "13,955,187.50",
+            "devise": "JPY"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-03-29",
+          "p": "2e",
+          "t": "Tier 2",
+          "c": "viennality XL",
+          "u": "https://liquipedia.net/fighters/Viennality/2026/2XKO",
+          "pl": "",
+          "pr": "$1,283.47",
+          "s": "1 : 3",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "start": "2026-03-28",
+            "end": "2026-03-29"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-02-22",
+          "p": "2e",
+          "t": "Tier 3",
+          "c": "Galaxian Explosion: Dark Resurrection III",
+          "u": "https://liquipedia.net/fighters/Galaxian_Explosion/Dark_Resurrection/3/2XKO",
+          "pl": "",
+          "pr": "$530.50",
+          "s": "0 : 3",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "[[RZA (French Player)",
+            "start": "2026-02-21",
+            "end": "2026-02-22",
+            "pool": "2,000",
+            "devise": "EUR"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-02-01",
+          "p": "33e - 48e",
+          "t": "Tier 1",
+          "c": "Frosty Faustings XVIII",
+          "u": "https://liquipedia.net/fighters/Frosty_Faustings/2026/2XKO",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "Japan",
+          "tm": "Gentle Mates",
+          "raw": "33rd - 48th",
+          "to": {
+            "org": "Frosty Faustings",
+            "start": "2026-01-30",
+            "end": "2026-02-01",
+            "pool": "50,027"
+          },
+          "ids": ["wawa"],
+          "src": "https://liquipedia.net/fighters/Wawa/Results",
+          "ret": "2026-12-24"
+        }
+      ],
       "awards": [],
       "teams": [
         {
@@ -4034,8 +4295,9 @@
             "org": "Epic Games, BLAST",
             "end": "2026-10-18"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Rax/Results",
+          "ret": "2026-12-24",
+          "ids": ["rax"]
         },
         {
           "d": "2026-10-17",
@@ -4053,8 +4315,9 @@
             "org": "Epic Games, BLAST",
             "end": "2026-10-17"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2026-10-15",
@@ -4116,8 +4379,9 @@
             "pool": "11,700",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-07-25",
@@ -4906,8 +5170,9 @@
             "pool": "5000",
             "devise": "CHF"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2025-07-13",
@@ -5365,8 +5630,9 @@
             "pool": "20,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-03-19",
@@ -6100,8 +6366,9 @@
             "pool": "223,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Rax/Results",
+          "ret": "2026-12-24",
+          "ids": ["rax"]
         },
         {
           "d": "2026-11-22",
@@ -6224,8 +6491,9 @@
             "org": "Epic Games, BLAST",
             "end": "2026-11-14"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Rax/Results",
+          "ret": "2026-12-24",
+          "ids": ["rax"]
         },
         {
           "d": "2026-11-12",
@@ -6435,8 +6703,9 @@
             "pool": "253,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Rax/Results",
+          "ret": "2026-12-24",
+          "ids": ["rax"]
         },
         {
           "d": "2026-10-27",
@@ -6457,8 +6726,9 @@
             "pool": "253,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2026-10-27",
@@ -6479,8 +6749,9 @@
             "pool": "253,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-10-27",
@@ -6585,8 +6856,9 @@
             "pool": "3000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Rax/Results",
+          "ret": "2026-12-24",
+          "ids": ["rax"]
         },
         {
           "d": "2026-10-20",
@@ -6627,8 +6899,9 @@
             "pool": "3000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-10-17",
@@ -6646,8 +6919,9 @@
             "org": "Epic Games, BLAST",
             "end": "2026-10-17"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-10-15",
@@ -6726,8 +7000,9 @@
             "org": "Epic Games, BLAST",
             "end": "2026-10-10"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-10-08",
@@ -6810,8 +7085,9 @@
             "pool": "11,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Rax/Results",
+          "ret": "2026-12-24",
+          "ids": ["rax"]
         },
         {
           "d": "2026-10-01",
@@ -7068,8 +7344,9 @@
             "pool": "23,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-09-19",
@@ -7320,8 +7597,9 @@
             "pool": "750",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-09-05",
@@ -7425,8 +7703,9 @@
             "pool": "300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-09-01",
@@ -7678,8 +7957,9 @@
             "pool": "50,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2026-08-15",
@@ -7741,8 +8021,9 @@
             "pool": "50,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-08-14",
@@ -7888,8 +8169,9 @@
             "pool": "11,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-08-06",
@@ -8380,8 +8662,9 @@
             "pool": "5,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-07-02",
@@ -8779,8 +9062,9 @@
             "pool": "32,450",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-06-10",
@@ -8800,8 +9084,9 @@
             "pool": "22,550",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-06-09",
@@ -8821,8 +9106,9 @@
             "pool": "31,950",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-06-09",
@@ -8842,8 +9128,9 @@
             "pool": "22,350",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-06-03",
@@ -9535,8 +9822,9 @@
             "pool": "11,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-04-09",
@@ -9577,8 +9865,9 @@
             "pool": "11,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2026-04-05",
@@ -9640,8 +9929,9 @@
             "pool": "5,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Kurama/Results",
+          "ret": "2026-12-24",
+          "ids": ["kurama"]
         },
         {
           "d": "2026-04-02",
@@ -10168,8 +10458,9 @@
             "pool": "11,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2026-03-07",
@@ -10878,8 +11169,9 @@
             "pool": "121,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2026-01-25",
@@ -11322,8 +11614,9 @@
             "pool": "38,250",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2025-12-21",
@@ -13020,8 +13313,9 @@
             "org": "Erazer, MYI Agency",
             "end": "2025-10-10"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-10-10",
@@ -13039,8 +13333,9 @@
             "org": "Erazer, MYI Agency",
             "end": "2025-10-10"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Malibuca/Results",
+          "ret": "2026-12-24",
+          "ids": ["malibuca"]
         },
         {
           "d": "2025-10-09",
@@ -13350,8 +13645,9 @@
             "org": "Erazer, MYI Agency",
             "end": "2025-09-29"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/P1ng/Results",
+          "ret": "2026-12-24",
+          "ids": ["p1ng"]
         },
         {
           "d": "2025-09-27",
@@ -13558,8 +13854,9 @@
             "org": "Erazer, MYI Agency",
             "end": "2025-09-22"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-09-22",
@@ -14019,8 +14316,9 @@
             "pool": "300",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-08-26",
@@ -14704,8 +15002,9 @@
             "pool": "80,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2025-07-26",
@@ -14725,8 +15024,9 @@
             "pool": "80,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Malibuca/Results",
+          "ret": "2026-12-24",
+          "ids": ["malibuca"]
         },
         {
           "d": "2025-07-23",
@@ -14746,8 +15046,9 @@
             "pool": "1,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2025-07-23",
@@ -14788,8 +15089,9 @@
             "pool": "1,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Malibuca/Results",
+          "ret": "2026-12-24",
+          "ids": ["malibuca"]
         },
         {
           "d": "2025-07-23",
@@ -14851,8 +15153,9 @@
             "pool": "1,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/P1ng/Results",
+          "ret": "2026-12-24",
+          "ids": ["p1ng"]
         },
         {
           "d": "2025-07-22",
@@ -15080,8 +15383,9 @@
             "pool": "1,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-07-06",
@@ -15291,8 +15595,9 @@
             "pool": "2,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-06-21",
@@ -16628,8 +16933,9 @@
             "pool": "32,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-04-06",
@@ -16649,8 +16955,9 @@
             "pool": "32,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2025-04-05",
@@ -16796,8 +17103,9 @@
             "pool": "32,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2025-03-25",
@@ -17258,8 +17566,9 @@
             "pool": "32,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2025-02-16",
@@ -18111,8 +18420,9 @@
             "pool": "99,250",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-12-08",
@@ -18174,8 +18484,9 @@
             "pool": "41,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-11-23",
@@ -18216,8 +18527,9 @@
             "pool": "42,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-11-22",
@@ -18237,8 +18549,9 @@
             "pool": "42,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-11-21",
@@ -18300,8 +18613,9 @@
             "pool": "30,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-11-18",
@@ -18321,8 +18635,9 @@
             "pool": "30,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-11-16",
@@ -18447,8 +18762,9 @@
             "pool": "36604",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-10-24",
@@ -18510,8 +18826,9 @@
             "pool": "42,300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-10-19",
@@ -18615,8 +18932,9 @@
             "pool": "41,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-10-06",
@@ -18783,8 +19101,9 @@
             "pool": "42,300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-09-23",
@@ -18804,8 +19123,9 @@
             "pool": "42,300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-09-22",
@@ -18930,8 +19250,9 @@
             "pool": "42,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-09-16",
@@ -18951,8 +19272,9 @@
             "pool": "42,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-09-14",
@@ -18972,8 +19294,9 @@
             "pool": "14,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-09-14",
@@ -18993,8 +19316,9 @@
             "pool": "14,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-09-14",
@@ -19014,8 +19338,9 @@
             "pool": "14,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-09-14",
@@ -19099,8 +19424,9 @@
             "pool": "10000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-09-01",
@@ -19120,8 +19446,9 @@
             "pool": "10000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-08-30",
@@ -19394,8 +19721,9 @@
             "pool": "20,400",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-07-22",
@@ -19415,8 +19743,9 @@
             "pool": "20,400",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-07-21",
@@ -19512,8 +19841,9 @@
             "pool": "35,450",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2024-06-27",
@@ -19575,8 +19905,9 @@
             "pool": "13,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Vanyak3kk/Results",
+          "ret": "2026-12-24",
+          "ids": ["vanyak3kk"]
         },
         {
           "d": "2024-06-23",
@@ -19778,8 +20109,9 @@
             "pool": "34,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-05-05",
@@ -19984,8 +20316,9 @@
             "pool": "33,400",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-03-17",
@@ -20005,8 +20338,9 @@
             "pool": "28,700",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2024-03-14",
@@ -20244,8 +20578,9 @@
             "pool": "34,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-12-21",
@@ -20307,8 +20642,9 @@
             "pool": "32,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-12-14",
@@ -20349,8 +20685,9 @@
             "pool": "33,700",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-12-08",
@@ -20370,8 +20707,9 @@
             "pool": "33,700",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-12-05",
@@ -20412,8 +20750,9 @@
             "pool": "20,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-11-30",
@@ -20538,8 +20877,9 @@
             "pool": "19,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-11-13",
@@ -20727,8 +21067,9 @@
             "pool": "22,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-10-21",
@@ -20812,8 +21153,9 @@
             "pool": "22,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-10-01",
@@ -20921,6 +21263,27 @@
           "ret": "2026-12-24"
         },
         {
+          "d": "2023-09-13",
+          "p": "2e",
+          "t": "D-Tier",
+          "c": "ASKIP Cup",
+          "u": "https://liquipedia.net/fortnite/ASKIP_Cup",
+          "pl": "",
+          "pr": "$321.97",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "end": "2023-09-13",
+            "pool": "1,450",
+            "devise": "EUR"
+          },
+          "ids": ["podasai"],
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24"
+        },
+        {
           "d": "2023-09-02",
           "p": "18e",
           "t": "B-Tier",
@@ -20938,8 +21301,9 @@
             "pool": "20,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-08-29",
@@ -21023,8 +21387,9 @@
             "pool": "22,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-08-02",
@@ -21065,8 +21430,9 @@
             "pool": "20,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-07-30",
@@ -21086,8 +21452,9 @@
             "pool": "20,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-07-29",
@@ -21126,8 +21493,9 @@
             "pool": "22,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-07-09",
@@ -21271,8 +21639,9 @@
             "pool": "21,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-06-25",
@@ -21416,8 +21785,9 @@
             "pool": "100250",
             "devise": "GBP"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-06-10",
@@ -21437,8 +21807,9 @@
             "pool": "100250",
             "devise": "GBP"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-06-03",
@@ -21477,8 +21848,9 @@
             "pool": "21,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-05-16",
@@ -21535,8 +21907,9 @@
             "pool": "22,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-05-07",
@@ -21597,8 +21970,9 @@
             "pool": "22,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Snayzy/Results",
+          "ret": "2026-12-24",
+          "ids": ["snayzy"]
         },
         {
           "d": "2023-04-30",
@@ -21618,8 +21992,9 @@
             "pool": "22,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         },
         {
           "d": "2023-04-26",
@@ -21679,8 +22054,9 @@
             "pool": "22,300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/PodaSai/Results",
+          "ret": "2026-12-24",
+          "ids": ["podasai"]
         }
       ],
       "awards": [],
@@ -21695,8 +22071,8 @@
       "players": ["vanyak3kk", "rax", "akiira", "pollo", "scroll", "sky"],
       "inactive": [],
       "coaches": [],
-      "staff": ["snayzy"],
-      "former": ["malibuca", "p1ng", "podasai", "swizzy", "mariuscow", "vergo", "ketzon", "kurama"]
+      "staff": [],
+      "former": ["malibuca", "p1ng", "podasai", "swizzy", "mariuscow", "vergo", "ketzon", "kurama", "snayzy"]
     },
     "league-of-legends": {
       "info": [],
