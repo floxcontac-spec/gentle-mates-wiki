@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-24T13:15+01:00",
+  "quand": "2026-12-24T13:39+01:00",
   "jeux": [],
   "restants": [
-    "denza",
-    "harry",
-    "joshh",
-    "synical",
-    "mopoz",
-    "dav1g",
-    "sausol",
-    "alex",
-    "delonge",
-    "martinez",
     "repk3ys",
     "wawa",
     "rza",
@@ -129,6 +119,12 @@
     "gauthier"
   ],
   "a_verifier": [
-    "elyona"
+    "elyona",
+    "mopoz",
+    "dav1g",
+    "sausol",
+    "alex",
+    "delonge",
+    "martinez"
   ]
 }

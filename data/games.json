@@ -2078,9 +2078,9 @@
             "pool": "1800000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Cobra/Results",
+          "src": "https://liquipedia.net/callofduty/Synical",
           "ret": "2026-12-24",
-          "ids": ["bance", "cobra"]
+          "ids": ["bance", "cobra", "denza", "harry", "synical"]
         },
         {
           "d": "2024-07-19",
