@@ -1,0 +1,87 @@
+name: "Palmarès · Mise à jour automatique (Liquipedia)"
+# Chaque nuit (ou à la main) : les nouveautés sûres sont publiées directement,
+# les cas douteux (conflit, incertitude, date future) vont dans une Pull Request.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+    inputs:
+      jeu:
+        description: "Jeu"
+        type: choice
+        options: ["tous", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        default: "tous"
+      depuis:
+        description: "Tournois depuis AAAA-MM-JJ (vide = réglage de sources.json, « tout » = tous)"
+        required: false
+        default: ""
+      essai:
+        description: "Essai à blanc : montrer sans rien écrire"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+concurrency:
+  group: liquipedia-import
+  cancel-in-progress: false
+jobs:
+  palmares:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+      IN_JEU: ${{ inputs.jeu || 'tous' }}
+      IN_DEPUIS: ${{ inputs.depuis }}
+      IN_ESSAI: ${{ inputs.essai && '--essai' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Lire Liquipedia et appliquer les nouveautés sûres
+        run: python3 scripts/palmares_auto.py --jeu "$IN_JEU" --depuis "$IN_DEPUIS" $IN_ESSAI
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Publier
+        if: ${{ !inputs.essai }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/games.json; then echo "Rien de nouveau à publier."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/games.json
+          git commit -m "data: mise à jour automatique du palmarès"
+          git pull --rebase origin main
+          python3 scripts/validate.py
+          git push origin HEAD:main
+          # un push fait par GitHub Actions ne déclenche pas le déploiement : on le lance
+          gh workflow run deploy.yml --ref main
+      # second passage : les pages sont en cache, aucune nouvelle lecture des pages de résultats
+      - name: Préparer les cas douteux
+        if: ${{ !inputs.essai }}
+        env:
+          REPORT_FILE: /tmp/douteux.md
+        run: |
+          python3 scripts/palmares_auto.py --jeu "$IN_JEU" --depuis "$IN_DEPUIS" --douteux
+          python3 scripts/validate.py
+      - name: Ouvrir / mettre à jour la Pull Request des cas douteux
+        if: ${{ !inputs.essai }}
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: data/games.json
+          branch: auto/palmares-douteux-${{ inputs.jeu || 'tous' }}
+          delete-branch: true
+          commit-message: "data: palmarès, cas douteux"
+          title: "Palmarès : cas douteux à vérifier"
+          body-path: /tmp/douteux.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
