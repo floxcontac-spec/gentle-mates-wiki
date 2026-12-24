@@ -1,4 +1,8 @@
 {
+  "palmares": {
+    "depuis": "",
+    "ignorer": []
+  },
   "matches": {
     "pandascore": {
       "enabled": false,
