@@ -78,6 +78,7 @@ jobs:
           IN_JEUX: ${{ inputs.jeux }}
         run: python3 scripts/profils_maj.py essai --ids "$IN_IDS" --jeux "$IN_JEUX"
       - name: Mettre à jour et publier par lots
+        id: maj
         if: ${{ !inputs.essai }}
         env:
           GH_TOKEN: ${{ github.token }}
@@ -103,12 +104,10 @@ jobs:
               fi
             fi
             grep -q "etat=continuer" /tmp/etat || break
+            # résumé presque plein : on s'arrête ici, la suite part dans une nouvelle exécution
+            [ "$(stat -c%s "$GITHUB_STEP_SUMMARY")" -lt 600000 ] || break
           done
-          grep -q "etat=continuer" /tmp/etat && python3 scripts/profils_maj.py pause
-          if ! git diff --quiet -- scripts/profils_file.json; then
-            git commit -q -m "profils : reprise" scripts/profils_file.json
-            git pull --rebase origin main && git push origin HEAD:main
-          fi
+          if grep -q "etat=continuer" /tmp/etat; then echo "suite=oui" >> "$GITHUB_OUTPUT"; fi
           [ $publie = 0 ] || gh workflow run deploy.yml --ref main
       - name: Préparer les cas douteux
         if: ${{ !inputs.essai }}
@@ -136,3 +135,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
+      # s'il reste des fiches, une nouvelle exécution démarre après celle-ci
+      # (si ce lancement échoue, la file est reprise automatiquement quelques heures plus tard)
+      - name: Lancer la suite
+        if: ${{ !cancelled() && steps.maj.outputs.suite == 'oui' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run profils-maj.yml --ref main -f action=continuer
