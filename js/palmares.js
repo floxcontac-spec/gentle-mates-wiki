@@ -70,10 +70,14 @@ const eRow=(g,sg)=>{if(g.length<2)return mRow(g[0],sg);const b=g[0];return resRo
 // Accueil : derniers résultats, tiers S et A uniquement, jusqu'à aujourd'hui (heure de Paris).
 const recent=()=>{const today=new Date().toLocaleDateString("sv-SE",{timeZone:"Europe/Paris"});
 const a=byEvent(merge(ALLR().filter(x=>isSA(x)&&tdate(x)&&x.t.d<=today)).sort(byDate)).slice(0,6);return a.length?a.map(g=>eRow(g,1)).join(""):empty("Aucun résultat renseigné.")};
-// Page d'un jeu : les 10 tournois S et A les plus récents ; « Afficher plus » ouvre la liste complète (tous les tiers).
-function gpreview(rows,href){const all=byEvent(rows),S=byEvent(rows.filter(isSA)),top=S.slice(0,TSHOW),w=top.filter(g=>isWin(g[0])),o=top.filter(g=>!isWin(g[0]));
-return (w.length?tsub("Titres remportés"+SAHINT)+w.map(g=>eRow(g)).join(""):"")+(o.length?tsub("Autres résultats"+SAHINT)+o.map(g=>eRow(g)).join(""):"")+
-(S.length?"":empty("Aucun résultat de tier S ou A."))+(all.length>top.length?tmore(href,"Afficher plus de résultats, tous tiers confondus").replace(">Afficher plus<",">Afficher plus de résultats<"):"")}
+// Ordre de priorité des pages jeux et joueurs : titres avant les autres résultats, puis tier S et A, B, C, D, et le reste.
+// À priorité égale, la liste garde son ordre (du plus récent au plus ancien).
+const tprio=t=>/^[SA]-Tier$/.test(t||"")?0:({"B-Tier":1,"C-Tier":2,"D-Tier":3}[t]??4);
+const prio=(win,t)=>(win?0:10)+tprio(t);
+// Page d'un jeu : 10 tournois ; « Afficher plus » ouvre la liste complète.
+function gpreview(rows,href){const all=byEvent(rows).sort((a,b)=>prio(isWin(a[0]),a[0].t.t)-prio(isWin(b[0]),b[0].t.t)),top=all.slice(0,TSHOW),w=top.filter(g=>isWin(g[0])),o=top.filter(g=>!isWin(g[0]));
+return (w.length?tsub("Titres remportés")+w.map(g=>eRow(g)).join(""):"")+(o.length?tsub("Autres résultats")+o.map(g=>eRow(g)).join(""):"")+
+(all.length>top.length?tmore(href,"Afficher plus de résultats").replace(">Afficher plus<",">Afficher plus de résultats<"):"")}
 // Page Palmarès : aperçu filtré ; la liste complète s'ouvre avec « Afficher plus » ou « Afficher tous les tournois ».
 window.rq=()=>{const g=$("#qg").value,y=$("#qy").value,k=$("#qr").value;history.replaceState({...history.state,q:[g,y,k]},"");
 const scope=g?GAMES.find(x=>x[1]==g)[0]:"tous";$("#qall").href="#palmares/"+scope;
