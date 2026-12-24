@@ -41,7 +41,7 @@ def item(cat, status, label, op, source, ret):
 def diff_entry(new, old, pid):
     """Champs vides complétables et champs différents, entre une ligne lue et une ligne enregistrée."""
     fill, conflict = {}, {}
-    for f in ("p", "raw", "t", "u", "pr", "s", "o", "a"):
+    for f in ("p", "raw", "t", "u", "pr", "s", "o", "a", "pl"):
         a, b = new.get(f, ""), old.get(f, "")
         if a and not b: fill[f] = a
         elif a and b and f in ("p", "pr", "s") and lib.norm(a) != lib.norm(b): conflict[f] = a
@@ -78,7 +78,7 @@ def event_item(e, cat, target, existing, source, ret, pid=""):
 
 def build_entry(r, cat, tm=""):
     if cat == "distinctions": return {k: r.get(k, "") for k in ("d", "t", "c", "a", "u")} | {"pl": ""}
-    e = {"d": r["d"], "p": r["p"], "t": r["t"], "c": r["c"], "u": r["u"], "pl": "", "pr": r["pr"], "s": r["s"], "o": r["o"], "tm": tm, "raw": r["raw"]}
+    e = {"d": r["d"], "p": r["p"], "t": r["t"], "c": r["c"], "u": r["u"], "pl": r.get("pl", ""), "pr": r["pr"], "s": r["s"], "o": r["o"], "tm": tm, "raw": r["raw"]}
     for k in ("incertain", "to"):
         if k in r: e[k] = r[k]
     return e
@@ -101,10 +101,41 @@ def add_details(client, wiki, rows, known, warn):
             # une page de série couvre plusieurs épreuves : ne reprendre ses détails que si les dates concordent
             if d and (not d.get("end") or day_gap(d["end"], r["d"]) <= 3): r["to"] = d
 
+def add_players(client, wiki, rows, known, team, warn):
+    """Joueurs lus sur la page du tournoi, pour les lignes qui n'en ont pas encore."""
+    want = {}
+    for r in rows:
+        if r.get("pl") or not r["u"] or any(e.get("pl") and same_event(r, e) for e in known): continue
+        try: w, title = lq.parse_url(r["u"])
+        except lq.LqError: continue
+        if w == wiki: want.setdefault(title.split("#")[0], []).append(r)
+    if not want: return
+    try: texts = client.wikitexts(wiki, list(want))
+    except lq.LqError as e: warn.append(f"joueurs des tournois non lus : {e}"); return
+    for title, rs in want.items():
+        text = texts.get(title, ""); pl = lq.parse_lineup(text, team); end = lq.parse_tournament(text).get("end")
+        for r in rs:
+            if pl and (not end or day_gap(end, r["d"]) <= 3): r["pl"] = pl
+
+def merge_players(rows):
+    """Page « Player_Results » : une ligne par joueur pour un même résultat, à réunir."""
+    out = {}
+    for r in rows:
+        k = (r["d"], r["c"], r["p"], r["u"])
+        if k not in out: out[k] = dict(r); continue
+        names = [n for x in (out[k], r) for n in x.get("pl", "").split(", ") if n]
+        if names: out[k]["pl"] = ", ".join(dict.fromkeys(names))
+    return list(out.values())
+
+def after(r, since):
+    """Date du tournoi à partir de « since » (dates partielles comparées sur leur longueur). '' = tout."""
+    return not since or r["d"] >= since[:len(r["d"])]
+
 # ---------------------------------------------------------------- collecte
 def read_page(client, wiki, title, warn, results_page=True):
     """(résultats, distinctions, source, date) depuis <page>/Results, sinon la page elle-même."""
-    for t in ([title + "/Results"] if results_page else []) + [title]:
+    subpages = (["/Player_Results"] if wiki == "fortnite" else []) + ["/Results"]
+    for t in ([title + s for s in subpages] if results_page else []) + [title]:
         try: real, html, ret = client.html(wiki, t)
         except lq.LqError as e:
             if t == title: warn.append(f"{title} : {e}")
@@ -228,7 +259,7 @@ def team_items(p, gname, hist, src, ret):
                 out.append(item("equipes", st, label, {"do": "none" if not diff else "ext_patch", "ref": [p["id"], i, dict(old)], "set": diff}, src, ret))
     return out
 
-def collect_game(client, G, slug, page="", cats=CATS):
+def collect_game(client, G, slug, page="", cats=CATS, since=""):
     if slug not in G["data"]: die(f"jeu « {slug} » inconnu : {', '.join(G['data'])}")
     d = G["data"][slug]; warn, items = [], []
     pages = [page] if page else [x[1] for x in d.get("src", []) if "Championship" not in x[1]]
@@ -238,7 +269,9 @@ def collect_game(client, G, slug, page="", cats=CATS):
         res, aw, src, ret = read_page(client, wiki, title, warn)
         if not res: warn.append(f"{title} : aucun tableau de résultats lisible (cela ne veut PAS dire qu'il n'y en a pas)")
         sub = next((t["name"] for t in d.get("teams", []) if lib.norm(t["name"]) == lib.norm(title)), "")
+        res = merge_players([r for r in res if after(r, since)]); aw = [a for a in aw if after(a, since)]
         add_details(client, wiki, res, {url_key(e.get("u")) for k in ("titles", "results") for e in d.get(k, []) if "to" in e}, warn)
+        add_players(client, wiki, res, d.get("titles", []) + d.get("results", []), sub, warn)
         for r in res:
             cat = cat_of(r)
             if cat not in cats: continue
