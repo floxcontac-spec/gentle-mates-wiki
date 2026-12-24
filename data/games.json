@@ -1790,9 +1790,9 @@
             "pool": "1800000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
           "ret": "2026-12-24",
-          "ids": ["veohz", "kismet", "lunarz"]
+          "ids": ["veohz", "kismet", "lunarz", "ojohnny", "diamondcon"]
         },
         {
           "d": "2025-06-22",
@@ -1813,9 +1813,9 @@
             "pool": "10000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/OJohnny/Results",
           "ret": "2026-12-24",
-          "ids": ["felo", "kismet", "lunarz"]
+          "ids": ["felo", "kismet", "lunarz", "ojohnny"]
         },
         {
           "d": "2025-05-26",
@@ -1856,9 +1856,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/Mohsen",
           "ret": "2026-12-24",
-          "ids": ["felo", "kismet", "lunarz"]
+          "ids": ["felo", "kismet", "lunarz", "ojohnny", "mohsen"]
         },
         {
           "d": "2025-05-19",
@@ -1877,9 +1877,9 @@
             "start": "2025-05-02",
             "end": "2025-05-18"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/OJohnny/Results",
           "ret": "2026-12-24",
-          "ids": ["felo", "kismet", "lunarz"]
+          "ids": ["felo", "kismet", "lunarz", "ojohnny"]
         },
         {
           "d": "2025-04-25",
@@ -1900,9 +1900,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/OJohnny/Results",
           "ret": "2026-12-24",
-          "ids": ["felo", "kismet", "lunarz"]
+          "ids": ["felo", "kismet", "lunarz", "ojohnny"]
         },
         {
           "d": "2025-04-21",
@@ -1921,9 +1921,9 @@
             "start": "2025-04-04",
             "end": "2025-04-20"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/OJohnny/Results",
           "ret": "2026-12-24",
-          "ids": ["felo", "kismet", "lunarz"]
+          "ids": ["felo", "kismet", "lunarz", "ojohnny"]
         },
         {
           "d": "2025-03-21",
@@ -1944,9 +1944,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/Priestahh/Results",
           "ret": "2026-12-24",
-          "ids": ["kismet", "lunarz"]
+          "ids": ["kismet", "lunarz", "lynz", "priestahh"]
         },
         {
           "d": "2025-03-17",
@@ -1965,9 +1965,9 @@
             "start": "2025-02-14",
             "end": "2025-03-16"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/Skyz/Results",
           "ret": "2026-12-24",
-          "ids": ["kismet", "lunarz"]
+          "ids": ["kismet", "lunarz", "lynz", "priestahh", "skyz"]
         },
         {
           "d": "2025-03-01",
@@ -1988,9 +1988,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "src": "https://liquipedia.net/callofduty/Priestahh/Results",
           "ret": "2026-12-24",
-          "ids": ["kismet", "lunarz"]
+          "ids": ["kismet", "lunarz", "lynz", "priestahh"]
         },
         {
           "d": "2025-01-31",
@@ -2011,9 +2011,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/KiSMET/Results",
+          "src": "https://liquipedia.net/callofduty/Skyz/Results",
           "ret": "2026-12-24",
-          "ids": ["kismet"]
+          "ids": ["kismet", "lynz", "priestahh", "skyz"]
         },
         {
           "d": "2025-01-27",
@@ -2032,9 +2032,9 @@
             "start": "2024-12-06",
             "end": "2025-01-26"
           },
-          "src": "https://liquipedia.net/callofduty/KiSMET/Results",
+          "src": "https://liquipedia.net/callofduty/Skyz/Results",
           "ret": "2026-12-24",
-          "ids": ["kismet"]
+          "ids": ["kismet", "lynz", "priestahh", "skyz"]
         },
         {
           "d": "2025-01-10",
@@ -2055,9 +2055,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/KiSMET/Results",
+          "src": "https://liquipedia.net/callofduty/Skyz/Results",
           "ret": "2026-12-24",
-          "ids": ["kismet"]
+          "ids": ["kismet", "lynz", "priestahh", "skyz"]
         },
         {
           "d": "2024-08-16",
@@ -2078,8 +2078,9 @@
             "pool": "1800000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Cobra/Results",
+          "ret": "2026-12-24",
+          "ids": ["bance", "cobra"]
         },
         {
           "d": "2024-07-19",
