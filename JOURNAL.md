@@ -1,0 +1,35 @@
+# Journal des modifications
+
+Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
+
+## État actuel
+- Les fichiers des entrées ci-dessous ont été remis à l'utilisateur, qui les ajoute lui-même sur GitHub : vérifier dans le dépôt qu'ils y sont.
+- `palmares-auto.yml` et `profils-maj.yml` n'ont **pas encore été testés sur le vrai Liquipedia** (tests unitaires et simulations seulement). Commencer par un essai à blanc.
+- Hypothèse à vérifier : les joueurs sont lus dans une colonne « Player » des pages de résultats (Fortnite notamment) ou sur la page du tournoi.
+- Les publications automatiques des workflows ne sont pas inscrites dans ce journal : les voir dans l'historique Git.
+
+## Modifications
+
+### 2026-12-24 02:50 — Journal des modifications
+- Auteur : Claude
+- Modification : création de ce journal et ajout dans `CLAUDE.md` de l'obligation de le tenir, pour qu'une autre IA puisse prendre le relais.
+- Fichiers : `JOURNAL.md` (nouveau), `CLAUDE.md`
+- Vérification : relecture ; aucun code modifié.
+
+### 2026-12-24 02:27 — Choix des jeux
+- Auteur : Claude
+- Modification : champ « jeux » (séparés par des virgules, vide = tous) pour les deux mises à jour automatiques.
+- Fichiers : `scripts/palmares_auto.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`, `.github/workflows/palmares-auto.yml`, `.github/workflows/profils-maj.yml`
+- Vérification : 87 tests réussis, simulation avec de fausses pages.
+
+### 2026-12-24 02:21 — Mise à jour complète des fiches
+- Auteur : Claude
+- Modification : passage sur toutes les fiches depuis Liquipedia, lancement immédiat ou à une heure choisie, traitement par lots, biographie rédigée à partir des données, cas douteux en Pull Request. Le script a été retouché à l’entrée suivante (choix des jeux).
+- Fichiers : `scripts/profils_maj.py`, `scripts/profils_file.json`, `scripts/tests/test_profils_maj.py`, `.github/workflows/profils-maj.yml`, `CLAUDE.md`
+- Vérification : tests et simulation sur les 155 fiches avec de fausses pages.
+
+### 2026-12-24 02:09 — Palmarès automatique quotidien
+- Auteur : Claude
+- Modification : mise à jour chaque jour à 3 h 17 ou à la main, date de départ réglable, publication directe sauf cas douteux (Pull Request), ajout des joueurs des tournois.
+- Fichiers : `scripts/palmares_auto.py`, `scripts/import_liquipedia.py`, `scripts/liquipedia.py`, `data/sources.json`, `scripts/tests/test_palmares_auto.py`, `.github/workflows/palmares-auto.yml`, `CLAUDE.md`
+- Vérification : tests et simulation avec de fausses pages.
