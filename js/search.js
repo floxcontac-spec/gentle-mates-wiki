@@ -40,7 +40,22 @@ const open=()=>{uiClose(w);w.classList.add("open");l.hidden=false;b.setAttribute
 const close=()=>{uiClose();b.focus()};
 b.onclick=()=>l.hidden?open():close();
 opts.forEach(o=>o.onclick=()=>{s.value=s.options[+o.dataset.i].value;close();s.dispatchEvent(new Event("input"));s.dispatchEvent(new Event("change"))});
-w.addEventListener("keydown",e=>{if(e.key=="Escape")close();else if(e.key=="Tab")uiClose();else if(e.key=="ArrowDown"||e.key=="ArrowUp"){e.preventDefault();if(l.hidden)return open();const i=opts.indexOf(document.activeElement);opts[(i+(e.key=="ArrowDown"?1:-1)+opts.length)%opts.length].focus()}});
+w.addEventListener("keydown",e=>{if(e.key=="Escape"){if(!l.hidden)e.stopPropagation();close()}else if(e.key=="Tab")uiClose();else if(e.key=="ArrowDown"||e.key=="ArrowUp"){e.preventDefault();if(l.hidden)return open();const i=opts.indexOf(document.activeElement);opts[(i+(e.key=="ArrowDown"?1:-1)+opts.length)%opts.length].focus()}});
 sync()}
-function uiEnhance(){document.querySelectorAll("#app .bar select").forEach(uiSelect);document.querySelectorAll('#app .bar input:not([type=date]):not([type=hidden]),#app .sbar input').forEach(uiField)}
+function uiEnhance(){document.querySelectorAll("#app .bar select").forEach(uiSelect);document.querySelectorAll('#app .bar input:not([type=date]):not([type=hidden]),#app .sbar input').forEach(uiField);document.querySelectorAll("#app .bar").forEach(uiFilters)}
+// Filtres repliés derrière un bouton ; la recherche (et les liens) restent visibles.
+const UIFILTER=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h9M18 6h3M3 12h3M12 12h9M3 18h11M20 18h1"/><circle cx="15" cy="6" r="2.6"/><circle cx="9" cy="12" r="2.6"/><circle cx="17" cy="18" r="2.6"/></svg>`;
+function uiFilters(bar){if(bar.querySelector(".fbtn"))return;
+const items=[...bar.children].filter(e=>e.matches(".dd,.fdl,#f-reset")),chips=bar.parentNode.querySelector(".ccats");if(!items.length&&!chips)return;
+const b=document.createElement("button"),panel=document.createElement("div");
+b.type="button";b.className="fbtn";b.title="Filtres";b.setAttribute("aria-expanded",false);b.innerHTML=UIFILTER+`<b hidden></b>`;
+panel.className="fpanel";panel.hidden=true;panel.append(...items);if(chips)panel.append(chips);
+const search=bar.querySelector(".fld");search?search.after(b):bar.prepend(b);bar.append(panel);
+// Pastille : nombre de filtres actifs (le tri n'est pas un filtre).
+const count=()=>{const n=[...panel.querySelectorAll("select")].filter(s=>!/(^po|tri)$/.test(s.id)&&s.selectedIndex>0).length+[...panel.querySelectorAll("input[type=date]")].filter(i=>i.value).length+($("#c-cat")&&$("#c-cat").value?1:0);
+const t=b.querySelector("b");t.textContent=n;t.hidden=!n;b.setAttribute("aria-label",n?"Filtres ("+n+" actif"+(n>1?"s":"")+")":"Filtres")};
+const show=v=>{panel.hidden=!v;b.setAttribute("aria-expanded",v);if(!v)uiClose()};
+b.onclick=()=>show(panel.hidden);
+bar.addEventListener("keydown",e=>{if(e.key=="Escape"&&!panel.hidden){show(false);b.focus()}});
+["click","change","input"].forEach(ev=>bar.addEventListener(ev,()=>setTimeout(count,0),true));count()}
 document.addEventListener("click",e=>uiClose(e.target.closest(".dd")));
