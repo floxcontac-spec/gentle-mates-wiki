@@ -16,7 +16,7 @@ on:
       game:
         description: "Jeu concerné (vide si un seul ; départ : vide = tous)"
         type: choice
-        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "call-of-duty-academy", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
         default: "auto"
       role:
         description: "Rôle (rôle / arrivée / catégorie) : Joueur, Head Coach…"
