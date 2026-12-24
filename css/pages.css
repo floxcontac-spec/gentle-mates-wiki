@@ -69,3 +69,15 @@ a.ev{display:block;color:inherit}a.ev:hover h3,a.ev:focus-visible h3{color:var(-
 .ccats button{background:#0b0b0b;border:2px solid var(--ln);border-bottom:3px solid var(--p);border-radius:12px;color:var(--tx)}
 .ccats button:hover,.ccats button[aria-pressed=true]{background:#2b1020;border-color:var(--p);color:#fff}
 @media(max-width:600px){.fld{flex-basis:100%;max-width:none}}
+
+/* Bouton « Filtres » et panneau des filtres */
+.bar .fld{flex:1 1 200px}
+.fbtn{position:relative;flex:none;width:44px;height:44px;display:grid;place-items:center;padding:0;background:#0b0b0b;border:2px solid var(--ln);border-bottom:3px solid var(--p);border-radius:12px;cursor:pointer}
+.fbtn svg{width:22px;height:22px;stroke:var(--p);fill:none;stroke-width:2.2;stroke-linecap:round}
+.fbtn:hover,.fbtn[aria-expanded=true]{border-color:var(--p);background:#2b1020}
+.fbtn b{position:absolute;top:-8px;right:-8px;min-width:19px;height:19px;padding:0 5px;border-radius:99px;background:var(--p);color:#000;font:700 12px/19px var(--b);text-align:center}
+.fbtn b[hidden]{display:none}
+.fpanel{flex-basis:100%;order:1;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px;border:1px solid var(--ln);border-radius:14px;background:#070707}
+.fpanel[hidden]{display:none}
+.fpanel .ccats{flex-basis:100%}
+@media(max-width:600px){.bar .fld{flex:1 1 0;min-width:0}}
