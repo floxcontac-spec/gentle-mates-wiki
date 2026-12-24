@@ -10,6 +10,18 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-24 13:12 — Correction de KeyError « career »
+- Auteur : Claude
+- Modification : la correction d'une distinction présente dans `games.json` visait la liste `career` de la fiche (plantage si la fiche n'en a pas, mauvaise ligne sinon). Elle vise maintenant `games.json`. Une erreur sur une fiche n'arrête plus les autres. Les publications faites avant ce correctif restent à vérifier (lignes `career` hors distinctions contenant un champ `a`, ou liens et niveau inattendus).
+- Fichiers : `scripts/import_liquipedia.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`
+- Vérification : test reproduisant le cas ; pas testé sur GitHub.
+
+### 2026-12-24 13:09 — Résumé GitHub trop volumineux
+- Auteur : Claude
+- Modification : erreur « GITHUB_STEP_SUMMARY upload aborted » (1498 Ko). Résumé limité à 900 Ko, texte de Pull Request à 60 000 caractères ; la mise à jour des fiches s'arrête à 600 Ko de résumé et lance elle-même une nouvelle exécution pour la suite. « continuer » accepte aussi de seuls cas douteux en attente. La cause exacte de l'exécution en échec n'est pas confirmée (journal non fourni).
+- Fichiers : `scripts/import_liquipedia.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`, `.github/workflows/profils-maj.yml`
+- Vérification : tests unitaires ; pas testé sur GitHub.
+
 ### 2026-12-24 02:50 — Journal des modifications
 - Auteur : Claude
 - Modification : création de ce journal et ajout dans `CLAUDE.md` de l'obligation de le tenir, pour qu'une autre IA puisse prendre le relais.
