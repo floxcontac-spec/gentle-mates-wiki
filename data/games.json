@@ -1387,9 +1387,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Veohz",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy", "veohz"]
         },
         {
           "d": "2025-12-01",
@@ -1409,9 +1409,9 @@
             "pool": "50000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2022-04-24",
@@ -1656,9 +1656,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2026-05-11",
@@ -1677,9 +1677,9 @@
             "start": "2026-04-17",
             "end": "2026-05-10"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2026-04-25",
@@ -1700,9 +1700,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2026-03-28",
@@ -1723,9 +1723,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2026-03-23",
@@ -1746,9 +1746,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2026-01-26",
@@ -1767,9 +1767,9 @@
             "start": "2025-12-05",
             "end": "2026-01-25"
           },
-          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "src": "https://liquipedia.net/callofduty/Envoy/Results",
           "ret": "2026-12-24",
-          "ids": ["neptune", "ghosty", "sib"]
+          "ids": ["neptune", "ghosty", "sib", "envoy"]
         },
         {
           "d": "2025-07-27",
@@ -1790,8 +1790,9 @@
             "pool": "1800000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["veohz", "kismet", "lunarz"]
         },
         {
           "d": "2025-06-22",
@@ -1812,8 +1813,9 @@
             "pool": "10000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["felo", "kismet", "lunarz"]
         },
         {
           "d": "2025-05-26",
@@ -1854,8 +1856,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["felo", "kismet", "lunarz"]
         },
         {
           "d": "2025-05-19",
@@ -1874,8 +1877,9 @@
             "start": "2025-05-02",
             "end": "2025-05-18"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["felo", "kismet", "lunarz"]
         },
         {
           "d": "2025-04-25",
@@ -1896,8 +1900,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["felo", "kismet", "lunarz"]
         },
         {
           "d": "2025-04-21",
@@ -1916,8 +1921,9 @@
             "start": "2025-04-04",
             "end": "2025-04-20"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["felo", "kismet", "lunarz"]
         },
         {
           "d": "2025-03-21",
@@ -1938,8 +1944,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["kismet", "lunarz"]
         },
         {
           "d": "2025-03-17",
@@ -1958,8 +1965,9 @@
             "start": "2025-02-14",
             "end": "2025-03-16"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["kismet", "lunarz"]
         },
         {
           "d": "2025-03-01",
@@ -1980,8 +1988,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Lunarz/Results",
+          "ret": "2026-12-24",
+          "ids": ["kismet", "lunarz"]
         },
         {
           "d": "2025-01-31",
@@ -2002,8 +2011,9 @@
             "pool": "375000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/KiSMET/Results",
+          "ret": "2026-12-24",
+          "ids": ["kismet"]
         },
         {
           "d": "2025-01-27",
@@ -2022,8 +2032,9 @@
             "start": "2024-12-06",
             "end": "2025-01-26"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/KiSMET/Results",
+          "ret": "2026-12-24",
+          "ids": ["kismet"]
         },
         {
           "d": "2025-01-10",
@@ -2044,8 +2055,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Los_Angeles_Guerrillas_M8/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/KiSMET/Results",
+          "ret": "2026-12-24",
+          "ids": ["kismet"]
         },
         {
           "d": "2024-08-16",
