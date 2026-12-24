@@ -7,7 +7,7 @@
   profils_maj.py essai [--jeux …] [--ids a,b]   montre les changements sans rien écrire
 
 --jeux : un ou plusieurs jeux séparés par des virgules (vide = tous)."""
-import argparse, copy, hashlib, json, os, re, sys, time
+import argparse, copy, hashlib, json, os, re, sys, time, traceback
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(__file__))
@@ -79,7 +79,7 @@ def preparer(action, heure="", ids="", essai=False, ref=None, jeux=""):
         go = True
     else:
         if action == "continuer":
-            if not s["restants"]: il.die("rien à continuer")
+            if not s["restants"] and not s["a_verifier"]: il.die("rien à continuer")
         else:
             G = lib.load("games")
             s = {"quand": "", "jeux": pa.games_of(jeux, G), "restants": select_ids(ids, jeux, lib.load("persons"), G), "a_verifier": []}
@@ -181,6 +181,10 @@ def process(client, P, G, flags, pid, ignored, doubtful=False, slugs=()):
         except (lq.LqError, SystemExit) as e:
             if blocking(str(e)): raise Bloque(str(e))
             return P, G, [f"❌ non mise à jour : {e}"], []
+        except Bloque: raise
+        except Exception as e:           # un problème sur une fiche n'arrête jamais toutes les autres
+            traceback.print_exc()
+            return P, G, [f"❌ non mise à jour (erreur interne {type(e).__name__} : {e})"], []
     if not doubtful and set_bio(p, G2, flags.get("names_fr", {})): lines.append("biographie mise à jour")
     try:
         ep.check_person(p)
@@ -223,19 +227,13 @@ def lot(client):
         write_state(s)
     output("etat", "bloque" if blocked else ("continuer" if s["restants"] else "fini"))
 
-def pause():
-    """Temps du job écoulé : la prochaine vérification (15 min) reprendra la file."""
-    s = read_state()
-    if s["restants"]: s["quand"] = now().isoformat(timespec="minutes"); write_state(s)
-
 def main(argv=None, client=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["preparer", "lot", "pause", "douteux", "essai"])
+    ap.add_argument("cmd", choices=["preparer", "lot", "douteux", "essai"])
     ap.add_argument("--action", default="lancer", choices=["lancer", "continuer", "annuler", "du"])
     ap.add_argument("--heure", default=""); ap.add_argument("--ids", default=""); ap.add_argument("--jeux", default=""); ap.add_argument("--essai", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "preparer": return preparer(a.action, a.heure.strip(), a.ids, a.essai, jeux=a.jeux)
-    if a.cmd == "pause": return pause()
     client = client or lq.Client()
     if a.cmd == "lot": return lot(client)
     if a.cmd == "douteux":
