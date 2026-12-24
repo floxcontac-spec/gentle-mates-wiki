@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Mise à jour quotidienne du palmarès de chaque jeu depuis Liquipedia.
 
-  palmares_auto.py [--jeu tous|SLUG] [--depuis AAAA-MM-JJ|tout] [--douteux] [--essai]
+  palmares_auto.py [--jeux "valorant, fortnite"] [--depuis AAAA-MM-JJ|tout] [--douteux] [--essai]
 
 Sans --douteux : applique les éléments SÛRS (nouveaux, ou qui complètent un champ vide).
 Avec --douteux : applique les éléments DOUTEUX (conflit, incertitude, date future), destinés à une Pull Request.
+--jeux         : un ou plusieurs jeux séparés par des virgules (vide = tous).
 --essai        : montre le résultat sans rien écrire."""
 import argparse, hashlib, json, os, sys
 from datetime import date
@@ -19,6 +20,24 @@ def since_of(arg, default):
         try: date.fromisoformat(v)
         except ValueError: il.die(f"date « {v} » invalide (AAAA-MM-JJ, « tout » ou vide)")
     return v
+
+ALIAS = {"cs": "counter-strike", "cs2": "counter-strike", "lol": "league-of-legends", "tft": "teamfight-tactics", "rl": "rocket-league",
+         "cod": "call-of-duty", "warzone": "call-of-duty-warzone", "gc": "valorant-game-changers", "aoe": "age-of-empires-iv",
+         "fg": "fighting-games", "2xko": "fighting-games"}
+
+def games_of(text, G):
+    """« valorant, Rocket League, cod » → slugs. Vide ou « tous » → [] (= tous les jeux)."""
+    names = {lib.norm(s): s for s in G["data"]}
+    names.update({lib.norm(g[1]): g[0] for g in G["games"] if g[0] in G["data"]})
+    names.update({k: v for k, v in ALIAS.items() if v in G["data"]})
+    out, bad = [], []
+    for word in (x.strip() for x in (text or "").split(",")):
+        if not word or word.lower() == "tous": continue
+        slug = names.get(lib.norm(word))
+        if not slug: bad.append(word)
+        elif slug not in out: out.append(slug)
+    if bad: il.die(f"jeu(x) inconnu(s) : {', '.join(bad)}. Choix possibles : {', '.join(G['data'])}")
+    return out
 
 def row_of(it):
     """(jeu, ligne) concernés par un élément."""
@@ -64,13 +83,16 @@ def report(chosen, warn, since, doubtful, dry, waiting=0):
 
 def main(argv=None, client=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--jeu", default="tous"); ap.add_argument("--depuis", default="")
+    ap.add_argument("--jeux", default=""); ap.add_argument("--depuis", default="")
     ap.add_argument("--douteux", action="store_true"); ap.add_argument("--essai", action="store_true")
     a = ap.parse_args(argv)
     conf = lib.load("sources").get("palmares", {})
     since = since_of(a.depuis, conf.get("depuis", ""))
     P, G = lib.load("persons"), lib.load("games")
-    slugs = [s for s, d in G["data"].items() if d.get("src")] if a.jeu == "tous" else [a.jeu]
+    chosen_games = games_of(a.jeux, G)
+    slugs = chosen_games or [s for s, d in G["data"].items() if d.get("src")]
+    if os.environ.get("GITHUB_OUTPUT"):          # nom de la branche des cas douteux
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f: f.write(f"branche={'-'.join(chosen_games) or 'tous'}\n")
     client = client or lq.Client()
     read, html = [], client.html
     def counted(*args):
