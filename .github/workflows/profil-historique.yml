@@ -25,7 +25,7 @@ on:
       game:
         description: "Jeu (vide = tous pour Liquipedia)"
         type: choice
-        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
+        options: ["auto", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "call-of-duty-academy", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
         default: "auto"
       team:
         description: "Équipe ou sous-équipe"
