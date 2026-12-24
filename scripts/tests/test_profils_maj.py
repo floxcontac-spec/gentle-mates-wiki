@@ -21,6 +21,32 @@ class ProfilsMaj(unittest.TestCase):
         self.assertEqual(pm.select_ids("", "fortnite", P, G), ["b"])
         self.assertEqual(pm.select_ids("", "", P, G), ["a", "b"])
 
+    def test_resume_limite(self):
+        text = "ligne é\n" * 200000
+        out = pm.il.cut(text, pm.il.SUMMARY_MAX, "fin")
+        self.assertLessEqual(len(out.encode()), pm.il.SUMMARY_MAX)
+        self.assertTrue(out.endswith("fin"))
+
+    def test_distinction_de_games_json(self):
+        """KeyError « career » : fiche sans « career », distinction déjà présente dans games.json."""
+        class Faux:
+            def html(s, wiki, title): return title, "", "2026-01-01"
+            def wikitexts(s, wiki, titles): return {t: "{{Infobox player\n|id=%s\n}}" % s.pseudo for t in titles}
+        old = pm.il.read_page
+        P, G = pm.lib.load("persons"), pm.lib.load("games")
+        pid = next(k for k, p in P.items() if "career" not in p and any(l[0] == "VALORANT" for l in p.get("lq", [])))
+        Faux.pseudo = P[pid]["pseudo"]
+        G["data"]["valorant"]["awards"] = [{"d": "2026-01-01", "c": "Cup", "a": "MVP", "pl": P[pid]["pseudo"], "u": ""}]
+        aw = {"d": "2026-01-01", "c": "Cup", "a": "MVP", "t": "S-Tier", "u": ""}
+        pm.il.read_page = lambda c, w, t, warn, results_page=True: ([], [aw], "https://liquipedia.net/valorant/X", "2026-01-02")
+        try:
+            items, _ = pm.il.collect_profile(Faux(), P, G, pm.lib.load("flags")["svg"], pid, "valorant")
+            found = [i for i in items if i["cat"] == "distinctions"]
+            self.assertEqual(found[0]["op"]["ref"][:3], ["games", "valorant", "awards"])
+            pm.il.apply(found, P, G)
+            self.assertEqual(G["data"]["valorant"]["awards"][0]["t"], "S-Tier")
+        finally: pm.il.read_page = old
+
     def test_douteux(self):
         P = {"a": {"type": "coach"}}
         d = lambda i: pm.is_doubtful(i, P, "2026-12-24")
