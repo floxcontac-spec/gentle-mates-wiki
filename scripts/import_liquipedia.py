@@ -213,7 +213,11 @@ def collect_profile(client, P, G, flags, pid, slug="", page="", cats=CATS):
                 if a.get("incertain"): e["incertain"] = True
                 ex = [("career", i, x) for i, x in enumerate(p.get("career", [])) if x.get("g") == gname and x.get("k") == "awards"]
                 ex += [("awards", i, x) for i, x in enumerate(G["data"][gslug].get("awards", [])) if lib.norm(x.get("pl")) == lib.norm(p["pseudo"])]
-                items.append(event_item(e, "distinctions", ["career", pid], ex, rsrc, rret))
+                it = event_item(e, "distinctions", ["career", pid], ex, rsrc, rret)
+                ref = it["op"].get("ref")
+                # distinction déjà dans games.json : la correction doit viser cette ligne, pas « career » de la fiche
+                if ref and ref[2] == "awards": ref[0], ref[1] = "games", gslug
+                items.append(it)
     return items, warn
 
 def team_items(p, gname, hist, src, ret):
@@ -394,13 +398,27 @@ def report(items, warn, chosen=None):
     L.append("\nSource : Liquipedia (CC BY-SA 3.0).")
     return "\n".join(L)
 
+SUMMARY_MAX = 900_000          # GitHub refuse un résumé d'étape de plus de 1024 Ko
+PR_MAX = 60_000                # et un texte de Pull Request de plus de 65 536 caractères
+
+def cut(text, size, note):
+    """Tronque à « size » octets, à la fin d'une ligne, en le signalant."""
+    raw = text.encode("utf-8")
+    if len(raw) <= size: return text
+    keep = raw[:max(0, size - len(note.encode("utf-8")))].decode("utf-8", "ignore")
+    return keep[:keep.rfind("\n") + 1] + note
+
 def emit(text):
-    print(text)
-    for var in ("GITHUB_STEP_SUMMARY",):
-        if os.environ.get(var):
-            with open(os.environ[var], "a", encoding="utf-8") as f: f.write(text + "\n")
+    print(text)                # le journal d'exécution garde toujours le texte complet
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        room = SUMMARY_MAX - (os.path.getsize(path) if os.path.exists(path) else 0)
+        if room > 500:
+            with open(path, "a", encoding="utf-8") as f:
+                f.write(cut(text + "\n", room, "\n**Résumé tronqué** : la suite est dans le journal d'exécution.\n"))
     if os.environ.get("REPORT_FILE"):
-        with open(os.environ["REPORT_FILE"], "w", encoding="utf-8") as f: f.write(text[:60000] + "\n")
+        with open(os.environ["REPORT_FILE"], "w", encoding="utf-8") as f:
+            f.write(cut(text + "\n", PR_MAX, "\n**Liste tronquée** : lire la liste complète dans le journal d'exécution AVANT de fusionner.\n"))
 
 def run(target, ident, mode="apercu", selection="", replace="", slug="", page="", cats=CATS, client=None):
     if mode == "importer" and not (selection.strip() or replace.strip()): die("rien de sélectionné : remplir « selection » et/ou « remplacer » (voir l'aperçu)")
