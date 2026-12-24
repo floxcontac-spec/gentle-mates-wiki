@@ -53,6 +53,10 @@ def names_of(G, slugs):
     if "fighting-games" in slugs: names |= {g[1] for g in G["fighting_games_subgames"]}
     return names
 
+def link_names(G, slugs):
+    """Noms des liens Liquipedia à lire : les fiches Academy utilisent leur lien « Call of Duty »."""
+    return names_of(G, slugs) | ({il.game_name(G, "call-of-duty")} if lq.ACADEMY_SLUG in slugs else set())
+
 def select_ids(ids, jeux, P, G):
     """Fiches demandées (toutes par défaut), limitées aux joueurs et au staff des jeux choisis."""
     out, slugs = ids_of(ids, P), pa.games_of(jeux, G)
@@ -159,7 +163,8 @@ def process(client, P, G, flags, pid, ignored, doubtful=False, slugs=()):
     if p.get("lq"):
         try:
             # sans choix de jeu : tous les liens ; sinon seulement les liens des jeux choisis
-            targets = [s for s in slugs if any(l[0] == il.game_name(G, s) for l in p["lq"])] if slugs else [""]
+            wanted = dict.fromkeys("call-of-duty" if s == lq.ACADEMY_SLUG else s for s in slugs)
+            targets = [s for s in wanted if any(l[0] == il.game_name(G, s) for l in p["lq"])] if slugs else [""]
             items, warn = [], []
             for slug in targets:
                 found, w = il.collect_profile(client, P2, G2, flags["svg"], pid, slug)
@@ -176,7 +181,7 @@ def process(client, P, G, flags, pid, ignored, doubtful=False, slugs=()):
             il.apply(chosen, P2, G2)
             lines = [f"`{code(pid, i)}` {il.MARK[i['status']]} · {i['label']} ([source]({i['source']}))" for i in chosen]
             if not doubtful:
-                al = add_aliases(client, p, names_of(G, slugs))
+                al = add_aliases(client, p, link_names(G, slugs))
                 if al: lines.append(f"autres pseudos : {', '.join(al)}")
         except (lq.LqError, SystemExit) as e:
             if blocking(str(e)): raise Bloque(str(e))

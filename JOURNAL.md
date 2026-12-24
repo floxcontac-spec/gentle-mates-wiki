@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-24 23:13 — Ajout du jeu Call of Duty Academy
+- Auteur : Claude
+- Modification : nouveau jeu avec Gentle Green et Gentle Pink (8 joueurs, 2 coachs ; Diamondcon et Denza réutilisés), logos, un bloc par équipe, résultats dont ceux d'avant l'annonce, adaptation des mises à jour automatiques. Retiré de leurs fiches : les équipes provisoires listées comme « autres équipes ».
+- Fichiers : `data/games.json`, `data/persons.json`, `data/logos.json`, `images/other/gentle-green.webp`, `images/other/gentle-pink.webp`, `js/games.js`, `js/players.js`, `scripts/liquipedia.py`, `scripts/import_liquipedia.py`, `scripts/palmares_auto.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`, six workflows, `CLAUDE.md`
+- Vérification : 90 tests, validation, page affichée dans un navigateur. Pages Liquipedia non lues directement (bloquées) : données issues d'extraits de recherche. Manquent : noms réels de Flames, Gwinn, Xotic ; Cups 3 et 4 de Pink. Exclu : « U18 Season 9 Kickoff » (à confirmer).
+
 ### 2026-12-24 13:12 — Correction de KeyError « career »
 - Auteur : Claude
 - Modification : la correction d'une distinction présente dans `games.json` visait la liste `career` de la fiche (plantage si la fiche n'en a pas, mauvaise ligne sinon). Elle vise maintenant `games.json`. Une erreur sur une fiche n'arrête plus les autres. Les publications faites avant ce correctif restent à vérifier (lignes `career` hors distinctions contenant un champ `a`, ou liens et niveau inattendus).

@@ -29,6 +29,8 @@ def day_gap(a, b):
 
 def same_event(a, b):
     """Même tournoi : même page ou même nom, ET dates à 3 jours près (une page peut couvrir plusieurs épreuves)."""
+    x, y = lq.academy_team(a.get("tm")), lq.academy_team(b.get("tm"))
+    if x and y and x != y: return False          # Green et Pink au même tournoi : deux résultats distincts
     named = lib._k(a.get("c")) == lib._k(b.get("c"))
     paged = a.get("u") and url_key(a.get("u")) == url_key(b.get("u"))
     return bool(named or paged) and day_gap(a.get("d", ""), b.get("d", "")) <= 3
@@ -194,12 +196,17 @@ def collect_profile(client, P, G, flags, pid, slug="", page="", cats=CATS):
             cat = cat_of(r)
             if cat not in cats: continue
             source, when = r.get("src", rsrc), r.get("ret", rret)
-            ours = bool(GM.search(r.get("tm", "")))
+            ac = lq.academy_team(r.get("tm", ""), p["pseudo"], r.get("d", ""))
+            ours = bool(ac or GM.search(r.get("tm", "")))
             if ours:   # résultat d'équipe Gentle Mates : palmarès du jeu (jamais recopié dans la fiche)
-                d = G["data"][gslug]; kind = "titles" if cat == "titres" else "results"
+                slug = lq.ACADEMY_SLUG if ac else gslug
+                if ac: r = dict(r, tm=ac)
+                d = G["data"][slug]; kind = "titles" if cat == "titres" else "results"
                 ex = [(k, i, e) for k in ("titles", "results") for i, e in enumerate(d.get(k, []))]
                 sub = next((t["name"] for t in d.get("teams", []) if lib.norm(t["name"]) == lib.norm(r["tm"])), r["tm"])
-                it = event_item(build_entry(r, cat, sub), cat, ["games", gslug, kind], ex, source, when, "" if r.get("via") else pid)
+                new = build_entry(r, cat, sub)
+                if ac and r.get("d", "") < lq.ACADEMY_ANNOUNCED: new["avant"] = True
+                it = event_item(new, cat, ["games", slug, kind], ex, source, when, "" if r.get("via") else pid)
             else:
                 e = build_entry(r, cat, r.get("tm", "")); e.update(k="titles" if cat == "titres" else "results", g=gname)
                 if r.get("via"): e["via"] = "equipe"
@@ -230,9 +237,12 @@ def team_items(p, gname, hist, src, ret):
         span = f"{h['start'] or '?'} → {h['end'] or 'présent'}"
         label = f"{h['team']} ({gname}{', ' + role if role else ''}) {span}"
         unsure = h["incertain"] or not h["start"]
-        if GM.search(h["team"]):
-            sub = "" if lib.norm(h["team"]) == "gentlemates" else h["team"]
-            rows = [(i, x) for i, x in enumerate(p["hist"]) if x[0] == gname and ((not x[4] and (x[6] == "former") == bool(h["end"])) or (x[4] and not h["start"]) or day_gap(x[4], h["start"]) <= 14 or (x[4] and x[4] <= (h["end"] or "9999") and h["start"] <= (x[5] or "9999")))]
+        game, ac = gname, lq.academy_team(h["team"])
+        if not ac and lq.academy_team(h["team"], p["pseudo"], "2026-11-01"): continue   # nom provisoire : pas une autre équipe
+        if ac: game = lq.ACADEMY_GAME
+        if ac or GM.search(h["team"]):
+            sub = ac or ("" if lib.norm(h["team"]) == "gentlemates" else h["team"])
+            rows = [(i, x) for i, x in enumerate(p["hist"]) if x[0] == game and ((not x[4] and (x[6] == "former") == bool(h["end"])) or (x[4] and not h["start"]) or day_gap(x[4], h["start"]) <= 14 or (x[4] and x[4] <= (h["end"] or "9999") and h["start"] <= (x[5] or "9999")))]
             if rows:
                 i, old = min(rows, key=lambda r: day_gap(r[1][4], h["start"]) if r[1][4] else 500)
                 fill, conflict = {}, {}
@@ -249,7 +259,7 @@ def team_items(p, gname, hist, src, ret):
                 elif fill: out.append(item("equipes", "incertain" if unsure else "completer", f"{label} — complète la ligne existante", {"do": "hist_patch", "ref": ref, "set": fill}, src, ret))
                 else: out.append(item("equipes", "doublon", label, {"do": "none", "ref": ref}, src, ret))
             else:
-                row = [gname, sub, job, detail, h["start"], h["end"], "former" if h["end"] else ("inactive" if detail == "Inactive" else "current"), ""]
+                row = [game, sub, job, detail, h["start"], h["end"], "former" if h["end"] else ("inactive" if detail == "Inactive" else "current"), ""]
                 note = "" if job else " — rôle non précisé par Liquipedia : à compléter après import"
                 out.append(item("equipes", "incertain" if unsure else "nouveau", label + note, {"do": "hist_add", "pid": p["id"], "row": row}, src, ret))
         else:

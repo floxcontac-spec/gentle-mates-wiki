@@ -38758,13 +38758,16 @@
     "real": "Conor Johst",
     "nat": "Canada",
     "type": "player",
-    "status": "Ancien",
-    "join": "2025-07-04",
-    "games": ["Call of Duty"],
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["Call of Duty", "Call of Duty Academy"],
     "role": "Joueur",
-    "hist": [["Call of Duty", "Los Angeles Guerrillas M8", "Joueur", "Loan", "2025-07-04", "2025-07-25", "former", "Team WaR"]],
+    "hist": [
+      ["Call of Duty", "Los Angeles Guerrillas M8", "Joueur", "Loan", "2025-07-04", "2025-07-25", "former", "Team WaR"],
+      ["Call of Duty Academy", "Gentle Green", "Joueur", "", "2026-11-25", "", "current", ""]
+    ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Diamondcon"]],
-    "bio": "Diamondcon (Conor Johst), Canada. Date de naissance : 16 avril 2000. Gentle Mates, Call of Duty (Joueur) : du 4 juillet 2025 au 25 juillet 2025. Autres équipes : Reign NA, Elite and Helix, Forfeit Gaming, Mount Olympus Gaming, Sixth Gear, Triumph, Subliners Academy, New York Subliners, NYSL, Team Canada, Team WaR, 705 Esports, LAG Academy, OMiT (Temp Sub), Decimate Gaming, ESG x RØKKR, Los Angeles Guerrillas, Minnesota RØKKR, Singapore Syndicate, › LAGM, WaR ( RFA ), NexT Threat, NexT Threat Black, Project Notorious, Gentle Green.",
+    "bio": "Diamondcon (Conor Johst), Canada. Date de naissance : 16 avril 2000. Gentle Mates, Call of Duty (Joueur) : du 4 juillet 2025 au 25 juillet 2025. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026. Autres équipes : Reign NA, Elite and Helix, Forfeit Gaming, Mount Olympus Gaming, Sixth Gear, Triumph, Subliners Academy, New York Subliners, NYSL, Team Canada, Team WaR, 705 Esports, LAG Academy, OMiT (Temp Sub), Decimate Gaming, ESG x RØKKR, Los Angeles Guerrillas, Minnesota RØKKR, Singapore Syndicate, › LAGM, WaR ( RFA ), NexT Threat, NexT Threat Black, Project Notorious. Titres enregistrés avec Gentle Mates : 1.",
     "stats": [],
     "photo": "images/players/Diamondcon.webp",
     "num": "",
@@ -38775,7 +38778,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "2883d88f24a1"
+        "auto": "97b46ca5db71"
       }
     },
     "ext": [
@@ -39066,83 +39069,9 @@
         "end": "2026-06-30",
         "src": "https://liquipedia.net/callofduty/Diamondcon",
         "ret": "2026-12-24"
-      },
-      {
-        "g": "Call of Duty",
-        "team": "Gentle Green",
-        "role": "",
-        "start": "2026-11-25",
-        "end": "",
-        "src": "https://liquipedia.net/callofduty/Diamondcon",
-        "ret": "2026-12-24"
       }
     ],
     "career": [
-      {
-        "d": "2026-12-06",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2027: Kickoff Classic",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1",
-        "pl": "",
-        "pr": "",
-        "s": "0 : 3",
-        "o": "Los Angeles Thieves",
-        "tm": "Gentle Green",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2026-11-22",
-        "p": "4e",
-        "t": "A-Tier",
-        "c": "Call of Duty Challengers 2027 - Cup 2: NA",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/2/North_America",
-        "pl": "",
-        "pr": "",
-        "s": "0 : 3",
-        "o": "Huntsmen",
-        "tm": "OrglessWIN",
-        "raw": "4th",
-        "to": {
-          "org": "Activision, FACEIT",
-          "start": "2026-11-21",
-          "end": "2026-11-22",
-          "pool": "2500",
-          "devise": "USD"
-        },
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2026-11-15",
-        "p": "1er",
-        "t": "A-Tier",
-        "c": "Call of Duty Challengers 2027 - Cup 1: NA",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/1/North_America",
-        "pl": "",
-        "pr": "$2,000",
-        "s": "4 : 0",
-        "o": "FriesInTheBag",
-        "tm": "OrglessWIN",
-        "raw": "1st",
-        "to": {
-          "org": "Activision, FACEIT",
-          "start": "2026-11-14",
-          "end": "2026-11-15",
-          "pool": "2500",
-          "devise": "USD"
-        },
-        "k": "titles",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
       {
         "d": "2026-08-01",
         "p": "5e - 6e",
@@ -60085,14 +60014,17 @@
     "pseudo": "Denza",
     "real": "Bjarne Sleebus",
     "nat": "Belgium",
-    "type": "player",
-    "status": "Ancien",
-    "join": "2024-07-30",
-    "games": ["Call of Duty"],
-    "role": "Joueur",
-    "hist": [["Call of Duty", "Gentle Mates", "Joueur", "Loan", "2024-07-30", "2024-08-16", "former", "Clutch Rayn Esport"]],
+    "type": "coach",
+    "status": "Actuel",
+    "join": "2026-11-25",
+    "games": ["Call of Duty", "Call of Duty Academy"],
+    "role": "Coach",
+    "hist": [
+      ["Call of Duty", "Gentle Mates", "Joueur", "Loan", "2024-07-30", "2024-08-16", "former", "Clutch Rayn Esport"],
+      ["Call of Duty Academy", "Gentle Pink", "Coach", "", "2026-11-25", "", "current", ""]
+    ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Denza"]],
-    "bio": "Denza (Bjarne Sleebus), Belgique. Date de naissance : 2 juillet 1998. Gentle Mates, Call of Duty (Joueur) : du 30 juillet 2024 au 16 août 2024. Autres équipes : PuLse Gaming, Aware Gaming.EU, XtroVert Esports, Movistar Riders, Overtime eSport, Brash eSports, Team Vitality, The Imperial, Vortex Gaming, Team WaR, Team Singularity, Passion, Elevate, Revenge Tour, Vengeance, Millennium 7, Retired, Orgless, Aphelion eSports, Aw0babobs, DxN, CoreCatt, Clutch Rayn Esport, Clutch Rayn, Adept Club, Exceptional Gaming, ASK Esport, Project 7 Esports, Project 7 White, OMiT Noir, OMiT, Gentle Pink.",
+    "bio": "Denza (Bjarne Sleebus), Belgique. Date de naissance : 2 juillet 1998. Gentle Mates, Call of Duty (Joueur) : du 30 juillet 2024 au 16 août 2024. Gentle Mates, Call of Duty Academy (Coach) : depuis le 25 novembre 2026. Autres équipes : PuLse Gaming, Aware Gaming.EU, XtroVert Esports, Movistar Riders, Overtime eSport, Brash eSports, Team Vitality, The Imperial, Vortex Gaming, Team WaR, Team Singularity, Passion, Elevate, Revenge Tour, Vengeance, Millennium 7, Retired, Orgless, Aphelion eSports, Aw0babobs, DxN, CoreCatt, Clutch Rayn Esport, Clutch Rayn, Adept Club, Exceptional Gaming, ASK Esport, Project 7 Esports, Project 7 White, OMiT Noir, OMiT.",
     "stats": [],
     "photo": "",
     "num": "",
@@ -60103,7 +60035,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "13c7477cff17"
+        "auto": "88a291fa384c"
       }
     },
     "ext": [
@@ -60482,15 +60414,6 @@
         "role": "",
         "start": "2026-05-09",
         "end": "2026-08-14",
-        "src": "https://liquipedia.net/callofduty/Denza",
-        "ret": "2026-12-24"
-      },
-      {
-        "g": "Call of Duty",
-        "team": "Gentle Pink",
-        "role": "Coach",
-        "start": "2026-11-25",
-        "end": "",
         "src": "https://liquipedia.net/callofduty/Denza",
         "ret": "2026-12-24"
       }
@@ -166658,6 +166581,182 @@
     "bio": "",
     "stats": [],
     "photo": "",
+    "num": ""
+  },
+  "flames": {
+    "id": "flames",
+    "pseudo": "Flames",
+    "real": "",
+    "nat": "United States",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Green", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Flames"]],
+    "bio": "Flames, États-Unis. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026. Titres enregistrés avec Gentle Mates : 1.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "f520fe50e707"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "craze": {
+    "id": "craze",
+    "pseudo": "Craze",
+    "real": "Jaskaran Malhi",
+    "nat": "United States",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Green", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Craze"]],
+    "bio": "Craze (Jaskaran Malhi), États-Unis. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026. Titres enregistrés avec Gentle Mates : 1.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "a74f99ac9432"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "gwinn": {
+    "id": "gwinn",
+    "pseudo": "Gwinn",
+    "real": "",
+    "nat": "United States",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Green", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Gwinn"]],
+    "bio": "Gwinn, États-Unis. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026. Titres enregistrés avec Gentle Mates : 1.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "ea9004576c72"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "xotic": {
+    "id": "xotic",
+    "pseudo": "Xotic",
+    "real": "",
+    "nat": "Canada",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Green", "Coach", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Xotic"]],
+    "bio": "Xotic, Canada. Gentle Mates, Call of Duty Academy (Coach) : depuis le 25 novembre 2026.",
+    "type": "coach",
+    "status": "Actuel",
+    "role": "Coach",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "a7d02a3c9966"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "kb": {
+    "id": "kb",
+    "pseudo": "KB",
+    "real": "Francis Biller",
+    "nat": "Colombia",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Pink", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/KB"]],
+    "bio": "KB (Francis Biller), Colombia. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "edf37123ff1a"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "manny": {
+    "id": "manny",
+    "pseudo": "Manny",
+    "real": "Emmanuel Lemos",
+    "nat": "Philippines",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Pink", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Manny"]],
+    "bio": "Manny (Emmanuel Lemos), Philippines. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "9c56b2036fca"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "prodahh": {
+    "id": "prodahh",
+    "pseudo": "Prodahh",
+    "real": "Brady Silowka",
+    "nat": "South Korea",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Pink", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Prodahh"]],
+    "bio": "Prodahh (Brady Silowka), Corée du Sud. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "31b31c34211f"
+      }
+    },
+    "photo": "",
+    "stats": [],
+    "num": ""
+  },
+  "ruper": {
+    "id": "ruper",
+    "pseudo": "Ruper",
+    "real": "Rodrigo Armendáriz",
+    "nat": "Mexico",
+    "games": ["Call of Duty Academy"],
+    "hist": [["Call of Duty Academy", "Gentle Pink", "Joueur", "", "2026-11-25", "", "current", ""]],
+    "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Ruper"]],
+    "bio": "Ruper (Rodrigo Armendáriz), Mexique. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026.",
+    "type": "player",
+    "status": "Actuel",
+    "role": "Joueur",
+    "join": "2026-11-25",
+    "sources": {
+      "bio": {
+        "auto": "126fa7430076"
+      }
+    },
+    "photo": "",
+    "stats": [],
     "num": ""
   }
 }

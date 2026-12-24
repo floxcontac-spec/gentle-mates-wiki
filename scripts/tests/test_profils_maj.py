@@ -47,6 +47,17 @@ class ProfilsMaj(unittest.TestCase):
             self.assertEqual(G["data"]["valorant"]["awards"][0]["t"], "S-Tier")
         finally: pm.il.read_page = old
 
+    def test_academy(self):
+        a = pm.lq.academy_team
+        self.assertEqual(a("M8.G"), "Gentle Green")
+        self.assertEqual(a("FriesInTheBag", "Ruper", "2026-11-15"), "Gentle Pink")
+        self.assertEqual(a("FriesInTheBag", "Felo", "2026-11-15"), "")
+        self.assertEqual(a("FriesInTheBag", "Ruper", "2026-03-04"), "")
+        e = {"c": "Cup", "d": "2026-12-13", "u": ""}
+        self.assertFalse(pm.il.same_event(dict(e, tm="Gentle Green"), dict(e, tm="Gentle Pink")))
+        card = "{{TeamCard|team=Gentle Pink|p1=Ruper}}"
+        self.assertEqual(pm.lq.parse_lineup(card, "Gentle Green"), "")
+
     def test_douteux(self):
         P = {"a": {"type": "coach"}}
         d = lambda i: pm.is_doubtful(i, P, "2026-12-24")

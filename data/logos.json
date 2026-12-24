@@ -10,7 +10,8 @@
     "rocket-league": "images/logos/games/rocket-league.png",
     "teamfight-tactics": "images/logos/games/teamfight-tactics.png",
     "valorant-game-changers": "images/logos/games/valorant-game-changers.png",
-    "valorant": "images/logos/games/valorant.png"
+    "valorant": "images/logos/games/valorant.png",
+    "call-of-duty-academy": "images/logos/games/call-of-duty.png"
   },
   "invert": ["counter-strike", "call-of-duty-warzone"],
   "invert2": ["rocket-league"],

@@ -22,7 +22,7 @@ def since_of(arg, default):
     return v
 
 ALIAS = {"cs": "counter-strike", "cs2": "counter-strike", "lol": "league-of-legends", "tft": "teamfight-tactics", "rl": "rocket-league",
-         "cod": "call-of-duty", "warzone": "call-of-duty-warzone", "gc": "valorant-game-changers", "aoe": "age-of-empires-iv",
+         "cod": "call-of-duty", "warzone": "call-of-duty-warzone", "academy": "call-of-duty-academy", "gc": "valorant-game-changers", "aoe": "age-of-empires-iv",
          "fg": "fighting-games", "2xko": "fighting-games"}
 
 def games_of(text, G):

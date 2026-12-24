@@ -29,6 +29,12 @@ Une mise à jour de contenu ne touche QUE `data/` (et ajoute éventuellement un 
 
 L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même : lui fournir les fichiers un par un, avec leur emplacement, **`JOURNAL.md` compris**.
 
+## Call of Duty Academy (`call-of-duty-academy`)
+- Deux équipes à ne jamais mélanger : `Gentle Green` et `Gentle Pink` (champ `tm` des résultats, colonne équipe de `hist`), chacune avec son coach. Logos : `images/other/gentle-*.webp`.
+- Avant l'annonce du 25/11/2026, elles jouaient sous un nom provisoire (`OrglessWIN`, `FriesInTheBag`) : ces résultats appartiennent à Gentle Mates (`"avant": true`). Ce n'était **pas** un rachat de roster.
+- Les fiches gardent un lien Liquipedia nommé « Call of Duty » ; le code répartit selon l'équipe (`liquipedia.academy_team`, à compléter si les effectifs changent).
+- Ne pas lancer `update-roster.yml` sur ce jeu : il ne gère pas deux équipes.
+
 ## Architecture
 ```
 index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier

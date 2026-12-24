@@ -153,7 +153,22 @@ def _players(cells):
         out += [n for n in names if re.search(r"\w", n) and n.upper() != "TBD" and n not in out]
     return ", ".join(out)
 
-GM_TEAM = re.compile(r"gentle\s*mates|(?<![a-z0-9])m8(?![a-z0-9])", re.I)
+GM_TEAM = re.compile(r"gentle\s*(mates|green|pink)|(?<![a-z0-9])m8(?![a-z0-9])", re.I)
+
+# Call of Duty Academy : deux équipes. Avant l'annonce (25/11/2026), elles jouaient sous un nom provisoire.
+ACADEMY_SLUG, ACADEMY_GAME, ACADEMY_ANNOUNCED = "call-of-duty-academy", "Call of Duty Academy", "2026-11-25"
+ACADEMY = {"Gentle Green": {"names": ("gentlegreen", "gentlematesgreen", "m8g", "m8green"), "temp": ("orglesswin", "orgl"),
+                            "members": ("flames", "diamondcon", "craze", "gwinn", "xotic")},
+           "Gentle Pink": {"names": ("gentlepink", "gentlematespink", "m8p", "m8pink"), "temp": ("friesinthebag", "fryinthebag", "fitb", "fry"),
+                           "members": ("kb", "manny", "prodahh", "ruper", "denza")}}
+
+def academy_team(team, pseudo="", day=""):
+    """Équipe Academy désignée par « team », ou ''. Un nom provisoire ne compte que pour ses membres, fin 2026."""
+    n = lib.norm(team or "")
+    for name, a in ACADEMY.items():
+        if n in a["names"]: return name
+        if n in a["temp"] and lib.norm(pseudo) in a["members"] and "2026-10-26" <= (day or "") < ACADEMY_ANNOUNCED: return name
+    return ""
 
 def _blocks(text, name):
     for m in re.finditer(r"\{\{\s*" + name + r"\s*(?=[|\n}])", text, re.I):
@@ -179,7 +194,9 @@ def parse_lineup(wikitext, team=""):
             if n: names.append(clean(n.group(1)))
         found.append((clean(m.group(1)), names))
     found = [(t, list(dict.fromkeys(n))) for t, n in found if n]
-    if team: found = [x for x in found if lib.norm(x[0]) == lib.norm(team)] or found
+    ac = academy_team(team)
+    if ac: found = [x for x in found if academy_team(x[0]) == ac]           # jamais la composition de l'autre équipe
+    elif team: found = [x for x in found if lib.norm(x[0]) == lib.norm(team)] or found
     lineups = {", ".join(n) for _, n in found}
     return lineups.pop() if len(lineups) == 1 else ""
 

@@ -5,6 +5,7 @@
     ["rocket-league", "Rocket League", "Équipe européenne."],
     ["fortnite", "Fortnite", "Section Fortnite."],
     ["call-of-duty", "Call of Duty", "Compétitions et rosters Call of Duty classiques."],
+    ["call-of-duty-academy", "Call of Duty Academy", "Les deux équipes Academy de Gentle Mates : Gentle Green et Gentle Pink."],
     ["call-of-duty-warzone", "Call of Duty Warzone", "Compétitions et rosters Warzone uniquement."],
     ["teamfight-tactics", "Teamfight Tactics", "À vérifier sur Liquipedia."],
     ["fighting-games", "Fighting Games", "Jeux de combat et joueurs concernés."],
@@ -27209,6 +27210,163 @@
       "coaches": [],
       "staff": [],
       "former": ["hallow", "cored"]
+    },
+    "call-of-duty-academy": {
+      "info": {},
+      "src": [["Gentle Green", "https://liquipedia.net/callofduty/Gentle_Green"], ["Gentle Pink", "https://liquipedia.net/callofduty/Gentle_Pink"]],
+      "titles": [
+        {
+          "d": "2026-11-15",
+          "p": "1er",
+          "t": "A-Tier",
+          "c": "Call of Duty Challengers 2027 - Cup 1: NA",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/1/North_America",
+          "pl": "Flames, Craze, Gwinn, Diamondcon",
+          "pr": "$2,000",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Green",
+          "raw": "1er",
+          "ids": ["flames", "craze", "gwinn", "diamondcon"],
+          "ret": "2026-12-24",
+          "avant": true
+        }
+      ],
+      "results": [
+        {
+          "d": "2026-12-13",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "Call of Duty Challengers 2027 - Cup 4: NA",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/4/North_America",
+          "pl": "Flames, Craze, Gwinn, Diamondcon",
+          "pr": "$500",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Green",
+          "raw": "2e",
+          "ids": ["flames", "craze", "gwinn", "diamondcon"],
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-12-13",
+          "p": "9e - 12e",
+          "t": "S-Tier",
+          "c": "Call of Duty League 2027: Kickoff Classic",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1",
+          "pl": "Flames, Craze, Gwinn, Diamondcon",
+          "pr": "",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Green",
+          "raw": "9e - 12e",
+          "ids": ["flames", "craze", "gwinn", "diamondcon"],
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-12-13",
+          "p": "13e - 16e",
+          "t": "S-Tier",
+          "c": "Call of Duty League 2027: Kickoff Classic",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1",
+          "pl": "KB, Manny, Prodahh, Ruper",
+          "pr": "",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Pink",
+          "raw": "13e - 16e",
+          "ids": ["kb", "manny", "prodahh", "ruper"],
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-11-22",
+          "p": "4e",
+          "t": "A-Tier",
+          "c": "Call of Duty Challengers 2027 - Cup 2: NA",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/2/North_America",
+          "pl": "Flames, Craze, Gwinn, Diamondcon",
+          "pr": "",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Green",
+          "raw": "4e",
+          "ids": ["flames", "craze", "gwinn", "diamondcon"],
+          "ret": "2026-12-24",
+          "avant": true
+        },
+        {
+          "d": "2026-11-22",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "Call of Duty Challengers 2027 - Cup 2: NA",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/2/North_America",
+          "pl": "KB, Manny, Prodahh, Ruper",
+          "pr": "$500",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Pink",
+          "raw": "2e",
+          "ids": ["kb", "manny", "prodahh", "ruper"],
+          "ret": "2026-12-24",
+          "avant": true
+        },
+        {
+          "d": "2026-11-15",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "Call of Duty Challengers 2027 - Cup 1: NA",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_Challengers/2027/Cup/1/North_America",
+          "pl": "KB, Manny, Prodahh, Ruper",
+          "pr": "$500",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Pink",
+          "raw": "2e",
+          "ids": ["kb", "manny", "prodahh", "ruper"],
+          "ret": "2026-12-24",
+          "avant": true
+        },
+        {
+          "d": "2026-10-26",
+          "p": "5e - 7e",
+          "t": "",
+          "c": "ConsoleKings $1000 4v4 S&D 2026-10-25",
+          "u": "",
+          "pl": "Flames, Craze, Gwinn, Diamondcon",
+          "pr": "",
+          "s": "",
+          "o": "",
+          "tm": "Gentle Green",
+          "raw": "5e - 7e",
+          "ids": ["flames", "craze", "gwinn", "diamondcon"],
+          "ret": "2026-12-24",
+          "avant": true
+        }
+      ],
+      "awards": [],
+      "teams": [
+        {
+          "name": "Gentle Green",
+          "win": "",
+          "created": "2026-11-25",
+          "disb": "",
+          "logo": "images/other/gentle-green.webp",
+          "col": "g"
+        },
+        {
+          "name": "Gentle Pink",
+          "win": "",
+          "created": "2026-11-25",
+          "disb": "",
+          "logo": "images/other/gentle-pink.webp",
+          "col": "p"
+        }
+      ],
+      "players": ["flames", "craze", "gwinn", "diamondcon", "kb", "manny", "prodahh", "ruper"],
+      "inactive": [],
+      "coaches": ["xotic", "denza"],
+      "staff": [],
+      "former": []
     }
   }
 }
