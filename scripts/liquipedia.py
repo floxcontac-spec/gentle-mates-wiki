@@ -95,8 +95,9 @@ class Tables(HTMLParser):
         elif tag == "tr": self.row = []
         elif tag in ("td", "th") and self.row is not None:
             span = a.get("colspan") or "1"
-            self.cell = {"th": tag == "th", "text": "", "names": [], "hrefs": [], "span": int(span) if span.isdigit() else 1}
+            self.cell = {"th": tag == "th", "text": "", "names": [], "hrefs": [], "links": [], "a": False, "span": int(span) if span.isdigit() else 1}
         if self.cell is not None:
+            if tag == "a": self.cell["a"] = True; self.cell["links"].append("")
             if a.get("data-highlightingclass"): self.cell["names"].append(a["data-highlightingclass"])
             if tag == "img" and a.get("alt") and not re.search(r"\.(png|jpe?g|svg|gif)$|logo|icon", a["alt"], re.I): self.cell["names"].append(a["alt"])
             h = a.get("href") or ""
@@ -108,6 +109,7 @@ class Tables(HTMLParser):
         if self.hidden:
             if tag == self.hidden[-1]: self.hidden.pop()
             return
+        if tag == "a" and self.cell is not None: self.cell["a"] = False
         if tag in ("td", "th") and self.cell is not None and self.row is not None:
             self.row += [self.cell] * min(self.cell["span"], 20); self.cell = None
         elif tag == "tr" and self.row is not None:
@@ -122,7 +124,9 @@ class Tables(HTMLParser):
             if t is not None: t["open"] = False
             self.row, self.cell = self.stack.pop()
     def handle_data(self, d):
-        if not self.hidden and self.cell is not None: self.cell["text"] += d
+        if not self.hidden and self.cell is not None:
+            self.cell["text"] += d
+            if self.cell["a"]: self.cell["links"][-1] += d
 
 def _cells(row, headers, pattern):
     seen = []
@@ -140,6 +144,44 @@ def _partial_date(s):
     y, mo, d = m.groups()
     if mo == "??": return y, True
     return (f"{y}-{mo}", True) if d == "??" else (f"{y}-{mo}-{d}", False)
+
+def _players(cells):
+    """Pseudos d'une colonne « Player / Roster » : texte des liens, sinon texte de la cellule."""
+    out = []
+    for c in cells:
+        names = [x for x in map(clean, c["links"]) if x] or [clean(x) for x in c["text"].split(",")]
+        out += [n for n in names if re.search(r"\w", n) and n.upper() != "TBD" and n not in out]
+    return ", ".join(out)
+
+GM_TEAM = re.compile(r"gentle\s*mates|(?<![a-z0-9])m8(?![a-z0-9])", re.I)
+
+def _blocks(text, name):
+    for m in re.finditer(r"\{\{\s*" + name + r"\s*(?=[|\n}])", text, re.I):
+        yield template_block(text[m.start():], name)
+
+def parse_lineup(wikitext, team=""):
+    """Joueurs Gentle Mates inscrits sur une page de tournoi (TeamCard ou TeamParticipants), sans le staff.
+    Retourne '' si l'équipe est absente ou si plusieurs compositions différentes rendent le choix incertain."""
+    text = re.sub(r"<!--.*?-->", "", wikitext or "", flags=re.S)
+    found = []   # (nom d'équipe, joueurs)
+    for b in _blocks(text, "TeamCard"):
+        name = clean(field(b, "team", "link"))
+        if not GM_TEAM.search(name): continue
+        names = [clean(x) for x in re.findall(r"\|\s*p\d+\s*=\s*([^|\n{}]*)", b)]
+        found.append((name, [n for n in names if n]))
+    for b in _blocks(text, "Opponent"):
+        m = re.match(r"\{\{\s*Opponent\s*\|\s*([^|\n{}=]+)", b, re.I)
+        if not m or not GM_TEAM.search(m.group(1)): continue
+        names = []
+        for p in _blocks(b, "Person"):
+            if re.search(r"\|\s*(role\s*=\s*[^|}]*(coach|manager|analyst)|type\s*=\s*staff|played\s*=\s*(false|no))", p, re.I): continue
+            n = re.match(r"\{\{\s*Person\s*\|\s*([^|{}=\n]+)", p, re.I)
+            if n: names.append(clean(n.group(1)))
+        found.append((clean(m.group(1)), names))
+    found = [(t, list(dict.fromkeys(n))) for t, n in found if n]
+    if team: found = [x for x in found if lib.norm(x[0]) == lib.norm(team)] or found
+    lineups = {", ".join(n) for _, n in found}
+    return lineups.pop() if len(lineups) == 1 else ""
 
 def parse_results(html, wiki):
     """Retourne (résultats, distinctions) lus dans les tableaux « Date / … / Tournament »."""
@@ -173,6 +215,8 @@ def parse_results(html, wiki):
             e.update(p=ordinal(place), raw=raw_place(place), s=clean(rc[0]["text"]) if rc else "",
                      o=_name(rc[-1]) if len(rc) > 1 else "", tm=_name(tm[-1]) if tm else "",
                      pr=prize if re.search(r"\d", prize) else "")
+            pl = _players(_cells(row, h, r"^(player|participant|roster|line-?up)"))
+            if pl: e["pl"] = pl
             results.append(e)
     return results, awards
 
