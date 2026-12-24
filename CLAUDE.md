@@ -12,6 +12,23 @@ Une mise à jour de contenu ne touche QUE `data/` (et ajoute éventuellement un 
 6. Ne rien inventer : dates, placements, gains viennent d'une source (Liquipedia, communiqué officiel). Date inconnue → laisser `""` (le site affiche « Non renseignée »). Dates au format `AAAA-MM-JJ`.
 7. Ne pas toucher aux clés `auto` (matchs) ni aux fichiers `photo-*.json` à la main : ils sont gérés par les automatisations.
 
+## Journal des modifications et passation (OBLIGATOIRE)
+**Avant de travailler** : lire `JOURNAL.md` (état du projet et dernières modifications).
+**Après CHAQUE modification** (données, code, style, images, workflows, documentation), dans le même travail :
+1. Ajouter une entrée dans `JOURNAL.md`, en tête de la liste (la plus récente d'abord) :
+```
+### AAAA-MM-JJ HH:MM — Sujet court
+- Auteur : nom de l'IA ou de la personne
+- Modification : ce qui a changé et pourquoi (une ou plusieurs phrases)
+- Fichiers : chemins touchés
+- Vérification : ce qui a été testé, et ce qui ne l'a pas été
+```
+2. Heure de Paris, lue sur l'horloge (`TZ=Europe/Paris date '+%F %H:%M'`), jamais inventée.
+3. Ne jamais effacer ni réécrire une ancienne entrée : une correction est une nouvelle entrée.
+4. Mettre à jour la section « État actuel » de `JOURNAL.md` si elle change.
+
+L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même : lui fournir les fichiers un par un, avec leur emplacement, **`JOURNAL.md` compris**.
+
 ## Architecture
 ```
 index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier
