@@ -7,11 +7,10 @@ on:
       timezone: "Europe/Paris"
   workflow_dispatch:
     inputs:
-      jeu:
-        description: "Jeu"
-        type: choice
-        options: ["tous", "valorant", "valorant-game-changers", "rocket-league", "fortnite", "call-of-duty", "call-of-duty-warzone", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "counter-strike", "league-of-legends"]
-        default: "tous"
+      jeux:
+        description: "Jeux, séparés par des virgules (vide = tous). Ex. valorant, rocket-league"
+        required: false
+        default: ""
       depuis:
         description: "Tournois depuis AAAA-MM-JJ (vide = réglage de sources.json, « tout » = tous)"
         required: false
@@ -33,7 +32,7 @@ jobs:
     timeout-minutes: 90
     env:
       LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
-      IN_JEU: ${{ inputs.jeu || 'tous' }}
+      IN_JEUX: ${{ inputs.jeux }}
       IN_DEPUIS: ${{ inputs.depuis }}
       IN_ESSAI: ${{ inputs.essai && '--essai' || '' }}
     steps:
@@ -42,7 +41,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Lire Liquipedia et appliquer les nouveautés sûres
-        run: python3 scripts/palmares_auto.py --jeu "$IN_JEU" --depuis "$IN_DEPUIS" $IN_ESSAI
+        id: lire
+        run: python3 scripts/palmares_auto.py --jeux "$IN_JEUX" --depuis "$IN_DEPUIS" $IN_ESSAI
       - name: Valider avant toute publication
         run: python3 scripts/validate.py
       - name: Publier
@@ -66,7 +66,7 @@ jobs:
         env:
           REPORT_FILE: /tmp/douteux.md
         run: |
-          python3 scripts/palmares_auto.py --jeu "$IN_JEU" --depuis "$IN_DEPUIS" --douteux
+          python3 scripts/palmares_auto.py --jeux "$IN_JEUX" --depuis "$IN_DEPUIS" --douteux
           python3 scripts/validate.py
       - name: Ouvrir / mettre à jour la Pull Request des cas douteux
         if: ${{ !inputs.essai }}
@@ -74,7 +74,7 @@ jobs:
         uses: peter-evans/create-pull-request@v7
         with:
           add-paths: data/games.json
-          branch: auto/palmares-douteux-${{ inputs.jeu || 'tous' }}
+          branch: auto/palmares-douteux-${{ steps.lire.outputs.branche }}
           delete-branch: true
           commit-message: "data: palmarès, cas douteux"
           title: "Palmarès : cas douteux à vérifier"
