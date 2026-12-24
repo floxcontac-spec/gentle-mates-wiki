@@ -26,6 +26,51 @@
       "src": [["Liquipedia — Age of Empires IV", "https://liquipedia.net/ageofempires/Gentle_Mates"]],
       "titles": [
         {
+          "d": "2026-12-06",
+          "p": "1er",
+          "t": "S-Tier",
+          "c": "EGC Masters Winter - Season 2",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/2026/Winter",
+          "pl": "",
+          "pr": "$4,600",
+          "s": "5 : 2",
+          "o": "Spain",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2026-11-14",
+            "end": "2026-12-06",
+            "pool": "20000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-10-02",
+          "p": "1er",
+          "t": "Showmatch",
+          "c": "The Crownfall - Showmatch",
+          "u": "https://liquipedia.net/ageofempires/The_Crownfall/Showmatch",
+          "pl": "",
+          "pr": "$300",
+          "s": "4 : 0",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Hit The Roof, Jeando",
+            "end": "2026-10-02",
+            "pool": "500",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
           "d": "2026-09-20",
           "p": "1er",
           "t": "S-Tier",
@@ -44,8 +89,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
         },
         {
           "d": "2026-06-28",
@@ -66,8 +112,31 @@
             "pool": "25000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
+        },
+        {
+          "d": "2026-05-01",
+          "p": "1er",
+          "t": "Weekly",
+          "c": "Cracked Cup #11",
+          "u": "https://liquipedia.net/ageofempires/Cracked_Cup/11",
+          "pl": "",
+          "pr": "$51",
+          "s": "3 : 0",
+          "o": "Sweden",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Crackedy",
+            "end": "2026-05-01",
+            "pool": "170",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
         },
         {
           "d": "2026-04-06",
@@ -88,8 +157,55 @@
             "pool": "40000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
+        },
+        {
+          "d": "2026-03-29",
+          "p": "1er",
+          "t": "C-Tier",
+          "c": "Tournoi Commu Jeando",
+          "u": "https://liquipedia.net/ageofempires/Tournoi_Commu_Jeando",
+          "pl": "",
+          "pr": "$46.18",
+          "s": "4 : 3",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Jeando",
+            "start": "2026-03-28",
+            "end": "2026-03-29",
+            "pool": "60",
+            "devise": "EUR"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-01-25",
+          "p": "1er",
+          "t": "Qualifier",
+          "c": "Road to Wololo: Londinium 1",
+          "u": "https://liquipedia.net/ageofempires/Road_to_Wololo/London/1",
+          "pl": "",
+          "pr": "",
+          "s": "4 : 0",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "EGCTV",
+            "start": "2026-01-24",
+            "end": "2026-01-25",
+            "pool": "2500",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
         },
         {
           "d": "2025-10-26",
@@ -110,8 +226,9 @@
             "pool": "20020",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
         },
         {
           "d": "2025-10-12",
@@ -132,8 +249,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
         },
         {
           "d": "2025-07-27",
@@ -154,8 +272,9 @@
             "pool": "25000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
         },
         {
           "d": "2025-05-18",
@@ -176,8 +295,77 @@
             "pool": "25000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
+        },
+        {
+          "d": "2025-04-12",
+          "p": "1er",
+          "t": "Showmatch",
+          "c": "MarineLorD vs Anotand",
+          "u": "https://liquipedia.net/ageofempires/MarineLorD_vs_Anotand",
+          "pl": "",
+          "pr": "$150",
+          "s": "4 : 3",
+          "o": "Belarus",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Historic Alliance Gaming",
+            "end": "2025-04-12",
+            "pool": "150",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-03-27",
+          "p": "1er",
+          "t": "Weekly",
+          "c": "KillerPigeon's Midweek Muster #18",
+          "u": "https://liquipedia.net/ageofempires/KillerPigeon%27s_Midweek_Muster/18",
+          "pl": "",
+          "pr": "$125",
+          "s": "4 : 1",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "KillerPigeon",
+            "start": "2025-03-21",
+            "end": "2025-03-27",
+            "pool": "300",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-03-20",
+          "p": "1er",
+          "t": "Weekly",
+          "c": "KillerPigeon's Midweek Muster #17",
+          "u": "https://liquipedia.net/ageofempires/KillerPigeon%27s_Midweek_Muster/17",
+          "pl": "",
+          "pr": "$125",
+          "s": "4 : 0",
+          "o": "Russia",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "KillerPigeon",
+            "start": "2025-03-14",
+            "end": "2025-03-20",
+            "pool": "300",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
         },
         {
           "d": "2024-10-05",
@@ -197,8 +385,9 @@
             "pool": "30000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
         },
         {
           "d": "2024-06-23",
@@ -219,8 +408,53 @@
             "pool": "25000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
+        },
+        {
+          "d": "2024-05-12",
+          "p": "1er",
+          "t": "Showmatch",
+          "c": "MarineLorD vs Wam01",
+          "u": "https://liquipedia.net/ageofempires/MarineLorD_vs_Wam01",
+          "pl": "",
+          "pr": "$150",
+          "s": "4 : 2",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Historic Alliance Gaming",
+            "end": "2024-05-12",
+            "pool": "150",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2024-03-31",
+          "p": "1er",
+          "t": "Monthly",
+          "c": "Rising Empires Weeklies 71: The Warchief Club",
+          "u": "https://liquipedia.net/ageofempires/Rising_Empires_Weeklies/71/The_Warchief_Club",
+          "pl": "",
+          "pr": "$375",
+          "s": "2 : 0",
+          "o": "Serbia",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Rising Empires",
+            "end": "2024-03-30",
+            "pool": "1500",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
         },
         {
           "d": "2024-03-24",
@@ -241,11 +475,876 @@
             "pool": "25000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/ageofempires/Gentle_Mates",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24",
+          "ids": ["marinelord"]
         }
       ],
-      "results": [],
+      "results": [
+        {
+          "d": "2026-12-04",
+          "p": "5e - 8e",
+          "t": "B-Tier",
+          "c": "Challenger Cup 2",
+          "u": "https://liquipedia.net/ageofempires/Challenger_Cup/2",
+          "pl": "",
+          "pr": "$35",
+          "s": "0 : 3",
+          "o": "Algeria",
+          "tm": "Gentle Mates",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "Hydralisk",
+            "start": "2026-11-21",
+            "end": "2026-12-06",
+            "pool": "500",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-12-02",
+          "p": "3e",
+          "t": "Monthly",
+          "c": "Jeando's Monthly Tourney #3",
+          "u": "https://liquipedia.net/ageofempires/Jeando%27s_Monthly_Tourney/3",
+          "pl": "",
+          "pr": "$30",
+          "s": "2 : 3",
+          "o": "Hungary",
+          "tm": "Gentle Mates",
+          "raw": "3rd",
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-11-08",
+          "p": "17e - 24e",
+          "t": "Qualifier",
+          "c": "EGC Masters Winter - Season 2: Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/2026/Winter/Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 3",
+          "o": "Algeria",
+          "tm": "Gentle Mates",
+          "raw": "17th - 24th",
+          "to": {
+            "org": "EGCTV",
+            "end": "2026-11-08"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-11-07",
+          "p": "1er - 8e",
+          "t": "Qualifier",
+          "c": "EGC Masters Winter - Season 2: Qualifier #1",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/2026/Winter/Qualifier/1",
+          "pl": "",
+          "pr": "",
+          "s": "3 : 1",
+          "o": "Turkey",
+          "tm": "Gentle Mates",
+          "raw": "1st - 8th",
+          "to": {
+            "org": "EGCTV",
+            "end": "2026-11-07"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-11-04",
+          "p": "5e - 8e",
+          "t": "B-Tier",
+          "c": "Tides of War",
+          "u": "https://liquipedia.net/ageofempires/Tides_of_War",
+          "pl": "",
+          "pr": "$25",
+          "s": "1 : 2",
+          "o": "Denmark",
+          "tm": "Gentle Mates",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "NightShift Gaming",
+            "start": "2026-11-03",
+            "end": "2026-11-04",
+            "pool": "600",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-10-24",
+          "p": "1er - 2e",
+          "t": "Qualifier",
+          "c": "The Crownfall - Group Stage",
+          "u": "https://liquipedia.net/ageofempires/The_Crownfall/Group_Stage",
+          "pl": "",
+          "pr": "",
+          "s": "4 : 2",
+          "o": "Belarus",
+          "tm": "Gentle Mates",
+          "raw": "1st - 2nd",
+          "to": {
+            "org": "Hit The Roof, Jeando",
+            "start": "2026-10-17",
+            "end": "2026-10-25",
+            "pool": "800",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-10-10",
+          "p": "9e - 16e",
+          "t": "Qualifier",
+          "c": "The Crownfall - Open Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/The_Crownfall/Open_Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Sweden",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "Hit The Roof, Jeando",
+            "start": "2026-10-10",
+            "end": "2026-10-11",
+            "pool": "200",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-10-03",
+          "p": "17e - 27e",
+          "t": "Qualifier",
+          "c": "The Crownfall - Open Qualifier #1",
+          "u": "https://liquipedia.net/ageofempires/The_Crownfall/Open_Qualifier/1",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "17th - 27th",
+          "to": {
+            "org": "Hit The Roof, Jeando",
+            "start": "2026-10-03",
+            "end": "2026-10-04",
+            "pool": "100",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-09-27",
+          "p": "9e - 16e",
+          "t": "Weekly",
+          "c": "hardcoRe Cup #3",
+          "u": "https://liquipedia.net/ageofempires/Weekly_hardcoRe/3",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 1",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "coRe, NightShift Gaming",
+            "end": "2026-09-27",
+            "pool": "200",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-09-24",
+          "p": "3e",
+          "t": "Monthly",
+          "c": "Jeando's Monthly Tourney #2",
+          "u": "https://liquipedia.net/ageofempires/Jeando%27s_Monthly_Tourney/2",
+          "pl": "",
+          "pr": "$20",
+          "s": "1 : 3",
+          "o": "Belarus",
+          "tm": "Gentle Mates",
+          "raw": "3rd",
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-09-11",
+          "p": "5e - 8e",
+          "t": "Weekly",
+          "c": "Weekly hardcoRe #1",
+          "u": "https://liquipedia.net/ageofempires/Weekly_hardcoRe/1",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "Serbia",
+          "tm": "Gentle Mates",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "coRe",
+            "end": "2026-09-11",
+            "pool": "100",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-08-23",
+          "p": "9e - 16e",
+          "t": "Qualifier",
+          "c": "EGC Masters Fall - Season 2: Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/2026/Fall/Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "United Kingdom",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "EGCTV",
+            "end": "2026-08-23"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-08-22",
+          "p": "17e - 32e",
+          "t": "Qualifier",
+          "c": "EGC Masters Fall - Season 2: Qualifier #1",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/2026/Fall/Qualifier/1",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "17th - 32nd",
+          "to": {
+            "org": "EGCTV",
+            "end": "2026-08-22"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-08-19",
+          "p": "9e - 16e",
+          "t": "B-Tier",
+          "c": "AoE4 Conqueror Tournament",
+          "u": "https://liquipedia.net/ageofempires/AoE4_Conqueror_Tournament",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "NightShift Gaming",
+            "start": "2026-08-19",
+            "end": "2026-08-20",
+            "pool": "225",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-06-23",
+          "p": "7e - 8e",
+          "t": "A-Tier",
+          "c": "The Elite Classic IV: Silver League",
+          "u": "https://liquipedia.net/ageofempires/The_Elite_Classic/4/Silver_League",
+          "pl": "",
+          "pr": "$205",
+          "s": "2 : 3",
+          "o": "Vietnam",
+          "tm": "Gentle Mates",
+          "raw": "7th - 8th",
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-05-31",
+          "p": "17e - 32e",
+          "t": "Qualifier",
+          "c": "The Elite Classic IV: Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/The_Elite_Classic/4/Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "17th - 32nd",
+          "to": {
+            "org": "EGCTV",
+            "end": "2026-05-31"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-05-30",
+          "p": "9e - 16e",
+          "t": "Qualifier",
+          "c": "The Elite Classic IV: Qualifier #1",
+          "u": "https://liquipedia.net/ageofempires/The_Elite_Classic/4/Qualifier/1",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Sweden",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "EGCTV",
+            "end": "2026-05-30"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-05-17",
+          "p": "4e",
+          "t": "S-Tier",
+          "c": "Homestead Cup",
+          "u": "https://liquipedia.net/ageofempires/Homestead_Cup",
+          "pl": "",
+          "pr": "$2,400",
+          "s": "FF : W",
+          "o": "Serbia",
+          "tm": "Gentle Mates",
+          "raw": "4th",
+          "to": {
+            "org": "AgeofRTS",
+            "start": "2026-05-12",
+            "end": "2026-05-17",
+            "pool": "20750",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-05-03",
+          "p": "2e",
+          "t": "A-Tier",
+          "c": "Epohers World Cup 2",
+          "u": "https://liquipedia.net/ageofempires/Epohers_World_Cup/2",
+          "pl": "",
+          "pr": "$500",
+          "s": "3 : 4",
+          "o": "Spain",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "Epohers",
+            "start": "2026-04-18",
+            "end": "2026-05-03",
+            "pool": "2500",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-04-12",
+          "p": "6e - 10e",
+          "t": "Qualifier",
+          "c": "Epohers World Cup 2: Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/Epohers_World_Cup/2/Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 3",
+          "o": "Isle of Man",
+          "tm": "Gentle Mates",
+          "raw": "6th - 10th",
+          "to": {
+            "org": "Epohers",
+            "end": "2026-04-12"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-03-15",
+          "p": "1er - 3e",
+          "t": "Qualifier",
+          "c": "Homestead Cup: Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/Homestead_Cup/Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "4 : 0",
+          "o": "Sweden",
+          "tm": "Gentle Mates",
+          "raw": "1st - 3rd",
+          "to": {
+            "org": "AgeofRTS",
+            "start": "2026-03-13",
+            "end": "2026-03-15"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-03-15",
+          "p": "2e",
+          "t": "C-Tier",
+          "c": "Prince de France",
+          "u": "https://liquipedia.net/ageofempires/Prince_de_France",
+          "pl": "",
+          "pr": "$63.07",
+          "s": "2 : 4",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "Jeando",
+            "start": "2026-03-07",
+            "end": "2026-03-15",
+            "pool": "200",
+            "devise": "EUR"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-02-20",
+          "p": "3e - 4e",
+          "t": "Weekly",
+          "c": "Cracked Cup #9",
+          "u": "https://liquipedia.net/ageofempires/Cracked_Cup/9",
+          "pl": "",
+          "pr": "$62.50",
+          "s": "1 : 2",
+          "o": "Russia",
+          "tm": "Gentle Mates",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "Crackedy",
+            "end": "2026-02-20",
+            "pool": "500",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-02-17",
+          "p": "9e - 16e",
+          "t": "FFA",
+          "c": "Corvinus's FFA Nomad Dominion",
+          "u": "https://liquipedia.net/ageofempires/Corvinus%27s_FFA_Nomad_Dominion",
+          "pl": "",
+          "pr": "$50",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "Corvinus1",
+            "start": "2026-02-02",
+            "end": "2026-02-17",
+            "pool": "1600",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-02-07",
+          "p": "2e",
+          "t": "C-Tier",
+          "c": "Ligue du Wololo (Saison 2)",
+          "u": "https://liquipedia.net/ageofempires/Ligue_du_Wololo/2",
+          "pl": "",
+          "pr": "",
+          "s": "2 : 3",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "L'Ordre du Wololo",
+            "start": "2026-01-12",
+            "end": "2026-02-07",
+            "pool": "50",
+            "devise": "USD"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-01-17",
+          "p": "17e - 32e",
+          "t": "Qualifier",
+          "c": "Road to Wololo: Londinium - Open Qualifier #2",
+          "u": "https://liquipedia.net/ageofempires/Road_to_Wololo/London/Qualifier/2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "17th - 32nd",
+          "to": {
+            "org": "EGCTV",
+            "start": "2026-01-17",
+            "end": "2026-01-18"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-01-10",
+          "p": "9e - 16e",
+          "t": "Qualifier",
+          "c": "Road to Wololo: Londinium - Open Qualifier #1",
+          "u": "https://liquipedia.net/ageofempires/Road_to_Wololo/London/Qualifier/1",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 3",
+          "o": "Finland",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "EGCTV",
+            "start": "2026-01-10",
+            "end": "2026-01-11"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-01-09",
+          "p": "9e - 16e",
+          "t": "Weekly",
+          "c": "Cracked Cup #3",
+          "u": "https://liquipedia.net/ageofempires/Cracked_Cup/3",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 1",
+          "o": "Isle of Man",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "Crackedy",
+            "end": "2026-01-09",
+            "pool": "173",
+            "devise": "EUR"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-01-02",
+          "p": "9e - 16e",
+          "t": "Weekly",
+          "c": "Cracked Cup #2",
+          "u": "https://liquipedia.net/ageofempires/Cracked_Cup/2",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 1",
+          "o": "Japan",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "Crackedy",
+            "end": "2026-01-02",
+            "pool": "200",
+            "devise": "EUR"
+          },
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-12-18",
+          "p": "9e - 16e",
+          "t": "FFA",
+          "c": "The Outback Octagon 4",
+          "u": "https://liquipedia.net/ageofempires/The_Outback_Octagon/4",
+          "pl": "",
+          "pr": "$200",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "Aussie Drongo",
+            "start": "2025-11-19",
+            "end": "2025-12-18",
+            "pool": "10000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-12-13",
+          "p": "3e",
+          "t": "S-Tier",
+          "c": "EGC Masters Finals 2025",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/Finals_2025",
+          "pl": "",
+          "pr": "$2,400",
+          "s": "3 : 4",
+          "o": "Spain",
+          "tm": "Gentle Mates",
+          "raw": "3rd",
+          "to": {
+            "org": "EGCTV",
+            "start": "2025-11-22",
+            "end": "2025-12-14",
+            "pool": "20000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-09-13",
+          "p": "5e - 8e",
+          "t": "A-Tier",
+          "c": "Epohers World Cup",
+          "u": "https://liquipedia.net/ageofempires/Epohers_World_Cup/1",
+          "pl": "",
+          "pr": "$150",
+          "s": "1 : 3",
+          "o": "Spain",
+          "tm": "Gentle Mates",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "Epohers",
+            "start": "2025-09-06",
+            "end": "2025-09-14",
+            "pool": "3000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-08-30",
+          "p": "1er - 2e",
+          "t": "Qualifier",
+          "c": "King of the Rockies 2025: Qualifier #3",
+          "u": "https://liquipedia.net/ageofempires/King_of_the_Rockies/2025/Qualifier/3",
+          "pl": "",
+          "pr": "",
+          "s": "3 : 0",
+          "o": "Germany",
+          "tm": "Gentle Mates",
+          "raw": "1st - 2nd",
+          "to": {
+            "org": "Rising Empires",
+            "end": "2025-08-30"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-07-13",
+          "p": "2e",
+          "t": "S-Tier",
+          "c": "EGC Masters Summer",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/Summer",
+          "pl": "",
+          "pr": "$4,800",
+          "s": "4 : 5",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "EGCTV",
+            "start": "2025-06-21",
+            "end": "2025-07-13",
+            "pool": "30000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-02-09",
+          "p": "2e",
+          "t": "S-Tier",
+          "c": "EGC Masters Winter",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/Winter",
+          "pl": "",
+          "pr": "$3,300",
+          "s": "2 : 5",
+          "o": "Serbia",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "EGCTV",
+            "start": "2025-01-18",
+            "end": "2025-02-09",
+            "pool": "20000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2024-11-10",
+          "p": "4e - 8e",
+          "t": "FFA",
+          "c": "The Outback Octagon 3",
+          "u": "https://liquipedia.net/ageofempires/The_Outback_Octagon/3",
+          "pl": "",
+          "pr": "$600",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates",
+          "raw": "4th - 8th",
+          "to": {
+            "org": "Aussie Drongo",
+            "start": "2024-10-12",
+            "end": "2024-11-10",
+            "pool": "20000",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2024-08-30",
+          "p": "4e",
+          "t": "B-Tier",
+          "c": "King of Dry Arabia #1",
+          "u": "https://liquipedia.net/ageofempires/King_of_Dry_Arabia/1",
+          "pl": "",
+          "pr": "$195",
+          "s": "2 : 3",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "4th",
+          "to": {
+            "org": "Whamen, Beastyqt",
+            "start": "2024-07-26",
+            "end": "2024-08-30",
+            "pool": "1500",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2024-05-05",
+          "p": "2e",
+          "t": "B-Tier",
+          "c": "Beast of the Hill #2",
+          "u": "https://liquipedia.net/ageofempires/Beast_of_the_Hill/2",
+          "pl": "",
+          "pr": "$215.44",
+          "s": "4/0",
+          "o": "Grp S.",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "Beastyqt, coRe",
+            "end": "2024-05-05",
+            "pool": "1150",
+            "devise": "EUR"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2024-04-28",
+          "p": "2e",
+          "t": "Monthly",
+          "c": "Rising Empires Weeklies 75: The Warchief Club",
+          "u": "https://liquipedia.net/ageofempires/Rising_Empires_Weeklies/75/The_Warchief_Club",
+          "pl": "",
+          "pr": "$225",
+          "s": "1 : 3",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "Rising Empires",
+            "start": "2024-04-27",
+            "end": "2024-04-28",
+            "pool": "1500",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        },
+        {
+          "d": "2024-04-07",
+          "p": "2e",
+          "t": "B-Tier",
+          "c": "Energy's Slapfest #2",
+          "u": "https://liquipedia.net/ageofempires/Energy%27s_Slapfest/2",
+          "pl": "",
+          "pr": "$250",
+          "s": "2 : 4",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "Energy, Matiz, Crackedy",
+            "start": "2024-04-06",
+            "end": "2024-04-07",
+            "pool": "1250",
+            "devise": "USD"
+          },
+          "ids": ["marinelord"],
+          "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
+          "ret": "2026-12-24"
+        }
+      ],
       "awards": [],
       "teams": [
         {
@@ -288,8 +1387,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2025-12-01",
@@ -309,8 +1409,9 @@
             "pool": "50000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2022-04-24",
@@ -376,9 +1477,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/04/Results",
-          "ret": "2026-12-23",
-          "ids": ["04"]
+          "src": "https://liquipedia.net/callofduty/Drazah/Results",
+          "ret": "2026-12-24",
+          "ids": ["04", "joedeceives", "abuzah", "drazah"]
         },
         {
           "d": "2026-11-09",
@@ -399,9 +1500,9 @@
             "pool": "100000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/04/Results",
-          "ret": "2026-12-23",
-          "ids": ["04"]
+          "src": "https://liquipedia.net/callofduty/Drazah/Results",
+          "ret": "2026-12-24",
+          "ids": ["04", "joedeceives", "abuzah", "drazah"]
         },
         {
           "d": "2026-08-08",
@@ -422,8 +1523,9 @@
             "pool": "1800000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["joedeceives", "estreal", "ghosty", "sib"]
         },
         {
           "d": "2026-07-18",
@@ -444,8 +1546,9 @@
             "pool": "2000000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["joedeceives", "estreal", "ghosty", "sib"]
         },
         {
           "d": "2026-06-29",
@@ -486,8 +1589,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["joedeceives", "estreal", "ghosty", "sib"]
         },
         {
           "d": "2026-06-22",
@@ -506,8 +1610,9 @@
             "start": "2026-05-29",
             "end": "2026-06-21"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["joedeceives", "estreal", "neptune", "ghosty", "sib"]
         },
         {
           "d": "2026-06-07",
@@ -528,8 +1633,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["joedeceives", "estreal", "ghosty", "sib"]
         },
         {
           "d": "2026-05-16",
@@ -550,8 +1656,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2026-05-11",
@@ -570,8 +1677,9 @@
             "start": "2026-04-17",
             "end": "2026-05-10"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2026-04-25",
@@ -592,8 +1700,9 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2026-03-28",
@@ -614,8 +1723,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2026-03-23",
@@ -636,8 +1746,9 @@
             "pool": "365000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2026-01-26",
@@ -656,8 +1767,9 @@
             "start": "2025-12-05",
             "end": "2026-01-25"
           },
-          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/Sib/Results",
+          "ret": "2026-12-24",
+          "ids": ["neptune", "ghosty", "sib"]
         },
         {
           "d": "2025-07-27",

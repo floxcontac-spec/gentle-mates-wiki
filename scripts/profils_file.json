@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-24T12:20+01:00",
+  "quand": "2026-12-24T12:31+01:00",
   "jeux": [],
   "restants": [
-    "marinelord",
-    "elyona",
-    "joedeceives",
-    "estreal",
-    "neptune",
-    "04",
-    "abuzah",
-    "drazah",
-    "ghosty",
-    "sib",
     "envoy",
     "cheek",
     "lounet",
@@ -158,5 +148,7 @@
     "squeezie",
     "gauthier"
   ],
-  "a_verifier": []
+  "a_verifier": [
+    "elyona"
+  ]
 }
