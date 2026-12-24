@@ -1,0 +1,138 @@
+name: "Profils · Mise à jour complète (Liquipedia)"
+# Lancer maintenant ou à une heure précise (heure de Paris). La file des fiches est dans scripts/profils_file.json.
+# Les changements sûrs sont publiés, les cas douteux vont dans une Pull Request.
+on:
+  schedule:
+    - cron: "*/15 * * * *"      # vérifie si une heure programmée est arrivée
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "Action"
+        type: choice
+        options: ["lancer", "continuer", "annuler"]
+        default: "lancer"
+      heure:
+        description: "Heure de lancement, ex. 05:00 (vide = maintenant)"
+        required: false
+        default: ""
+      jeux:
+        description: "Jeux, séparés par des virgules (vide = tous). Ex. valorant, rocket-league"
+        required: false
+        default: ""
+      ids:
+        description: "Fiches précises, séparées par des virgules (vide = toutes)"
+        required: false
+        default: ""
+      essai:
+        description: "Essai à blanc : montrer sans rien écrire"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+jobs:
+  porte:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.p.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Programmer ou vérifier l'heure
+        id: p
+        env:
+          IN_ACTION: ${{ github.event_name == 'schedule' && 'du' || inputs.action }}
+          IN_HEURE: ${{ inputs.heure }}
+          IN_IDS: ${{ inputs.ids }}
+          IN_JEUX: ${{ inputs.jeux }}
+          IN_ESSAI: ${{ inputs.essai && '--essai' || '' }}
+        run: |
+          python3 scripts/profils_maj.py preparer --action "$IN_ACTION" --heure "$IN_HEURE" --ids "$IN_IDS" --jeux "$IN_JEUX" $IN_ESSAI
+          git add -A scripts
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "profils : programmation"
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
+  maj:
+    needs: porte
+    if: ${{ needs.porte.outputs.go == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    concurrency:
+      group: liquipedia-import
+      cancel-in-progress: false
+    env:
+      LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Essai à blanc
+        if: ${{ inputs.essai }}
+        env:
+          IN_IDS: ${{ inputs.ids }}
+          IN_JEUX: ${{ inputs.jeux }}
+        run: python3 scripts/profils_maj.py essai --ids "$IN_IDS" --jeux "$IN_JEUX"
+      - name: Mettre à jour et publier par lots
+        if: ${{ !inputs.essai }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echecs=0; publie=0
+          while [ $SECONDS -lt 16200 ]; do
+            : > /tmp/etat
+            GITHUB_OUTPUT=/tmp/etat python3 scripts/profils_maj.py lot
+            python3 scripts/validate.py
+            avant=$(git rev-parse HEAD)
+            git add -A data/persons.json data/games.json scripts/profils_file.json 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -q -m "data: mise à jour automatique des fiches"
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                git diff --quiet "$avant" HEAD -- data || publie=1
+              else
+                # main a changé au même endroit : on repart de la version en ligne et on refait le lot
+                git rebase --abort || true; git fetch origin main; git reset --hard origin/main
+                echecs=$((echecs+1)); [ $echecs -lt 3 ] || exit 1
+                continue
+              fi
+            fi
+            grep -q "etat=continuer" /tmp/etat || break
+          done
+          grep -q "etat=continuer" /tmp/etat && python3 scripts/profils_maj.py pause
+          if ! git diff --quiet -- scripts/profils_file.json; then
+            git commit -q -m "profils : reprise" scripts/profils_file.json
+            git pull --rebase origin main && git push origin HEAD:main
+          fi
+          [ $publie = 0 ] || gh workflow run deploy.yml --ref main
+      - name: Préparer les cas douteux
+        if: ${{ !inputs.essai }}
+        env:
+          REPORT_FILE: /tmp/douteux.md
+        run: |
+          python3 scripts/profils_maj.py douteux
+          python3 scripts/validate.py
+      - name: Ouvrir / mettre à jour la Pull Request des cas douteux
+        if: ${{ !inputs.essai }}
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          add-paths: |
+            data/persons.json
+            data/games.json
+          branch: auto/profils-douteux
+          delete-branch: true
+          commit-message: "data: fiches, cas douteux"
+          title: "Fiches : cas douteux à vérifier"
+          body-path: /tmp/douteux.md
+          labels: automatique
+      - name: Lancer la validation sur la Pull Request
+        if: ${{ steps.cpr.outputs.pull-request-number != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run validate.yml --ref "${{ steps.cpr.outputs.pull-request-branch }}"
