@@ -99,7 +99,8 @@ Les images des actus (`img`) sont des fichiers à ajouter dans `images/other/`. 
 **Ajouter un jeu** (rare, touche le code d'affichage) : entrée dans `games.json > games` + `data`, logo `images/logos/games/<slug>.png` + `logos.json > games`.
 
 ## Automatisations (GitHub Actions)
-Tout passe par **Pull Request** : rien d'automatique n'est publié sans fusion humaine. Chaque script valide les données avant d'ouvrir la PR.
+Tout passe par **Pull Request**, sauf `palmares-auto.yml`, qui publie directement les nouveautés sûres. Chaque script valide les données avant de publier ou d'ouvrir la PR.
+- `palmares-auto.yml` (chaque jour à 3 h 17, heure de Paris, ou à la main) : Liquipedia → `games.json` (titres, résultats, joueurs). Les cas douteux (conflit, incertitude, date future) vont dans une Pull Request. `data/sources.json > palmares` : `depuis` (`AAAA-MM-JJ`, vide = tout) et `ignorer` (codes refusés).
 - `fetch-matches.yml` (toutes les 3 h) : PandaScore → `matches.json > auto`. Secret `PANDASCORE_TOKEN` ; `data/sources.json > matches.pandascore` (`enabled`, `team_id` par section).
 - `fetch-photos.yml` (lundi) : Liquipedia (liens `lq`). Variable `LIQUIPEDIA_USER_AGENT` obligatoire. Ne télécharge que les fichiers sous licence libre (`allowed_licenses`) ; les autres vont dans `photo-candidates.json` pour décision humaine (`accept_ids`). Ne remplace jamais une photo existante.
 - `fetch-feeds.yml` (toutes les 6 h) : flux RSS / YouTube déclarés dans `data/sources.json > feeds` (ajout seulement).
