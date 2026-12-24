@@ -13,7 +13,7 @@ on:
         description: "Jeu (auto = déduit de l'adresse ; à préciser pour valorant-game-changers et call-of-duty-warzone)"
         type: choice
         default: auto
-        options: [auto, valorant, valorant-game-changers, rocket-league, fortnite, call-of-duty, call-of-duty-warzone, teamfight-tactics, fighting-games, age-of-empires-iv, counter-strike, league-of-legends]
+        options: [auto, valorant, valorant-game-changers, rocket-league, fortnite, call-of-duty, call-of-duty-warzone, call-of-duty-academy, teamfight-tactics, fighting-games, age-of-empires-iv, counter-strike, league-of-legends]
       person_type:
         description: "Type (auto = déduit du rôle Liquipedia)"
         type: choice
