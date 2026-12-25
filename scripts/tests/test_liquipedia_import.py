@@ -42,6 +42,22 @@ class Base(unittest.TestCase):
         self.tmp = tempfile.mkdtemp(); shutil.copytree(os.path.join(ROOT, "data"), os.path.join(self.tmp, "data"))
         shutil.copytree(os.path.join(ROOT, "images"), os.path.join(self.tmp, "images")); shutil.copytree(SCRIPTS, os.path.join(self.tmp, "scripts"))
         self.old = lib.ROOT, lib.DATA; lib.ROOT, lib.DATA = self.tmp, os.path.join(self.tmp, "data")
+        self.fixture()
+    def fixture(self):
+        """Fiche « boaster » et palmarès VALORANT neufs : les tests ne dépendent jamais des mises à jour du dépôt."""
+        P, G = lib.load("persons"), lib.load("games")
+        old = P.get("boaster", {})
+        P["boaster"] = {"id": "boaster", "pseudo": "Boaster", "real": "Jake Howlett", "nat": "United Kingdom", "type": "player", "status": "Actuel",
+                        "join": "", "games": ["VALORANT"], "role": "Joueur", "hist": [["VALORANT", "", "Joueur", "", "", "", "current", ""]],
+                        "lq": [["VALORANT", "https://liquipedia.net/valorant/Boaster"]], "bio": "", "stats": [], "photo": old.get("photo", ""), "num": ""}
+        for pid in ("zen", "starxo"):          # fiches fusionnées dans « boaster » par un test
+            if pid in P: P[pid].pop("career", None); P[pid].pop("ext", None)
+        for d in G["data"].values():
+            for k in ("players", "coaches", "staff", "former", "inactive"):
+                if "boaster" in d.get(k, []): d[k].remove("boaster")
+        V = G["data"]["valorant"]; V.setdefault("players", []).append("boaster")
+        V["titles"], V["results"], V["awards"] = [], [], []
+        lib.save("persons", P); lib.save("games", G)
     def tearDown(self): lib.ROOT, lib.DATA = self.old; shutil.rmtree(self.tmp)
     def raw(self): return [open(os.path.join(lib.DATA, n + ".json"), encoding="utf-8").read() for n in ("persons", "games")]
     def client(self, fake=None): return lq.Client(get=fake or Fake(), ua="test", cache="", sleep=lambda s: None)
