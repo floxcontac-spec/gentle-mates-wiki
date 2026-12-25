@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "download": true,
   "pages": {
     "valorant": {
@@ -11,6 +11,11 @@
       "url": "https://www.gentlemates.com/esports?game=call-of-duty",
       "status": "ok",
       "images": 42
+    },
+    "call-of-duty-academy": {
+      "url": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "status": "ok",
+      "images": 15
     },
     "fortnite": {
       "url": "https://www.gentlemates.com/esports?game=fortnite",
@@ -38,7 +43,7 @@
       "images": 25
     }
   },
-  "images_found": 226,
+  "images_found": 241,
   "matched": [
     {
       "id": "04",
@@ -95,6 +100,24 @@
       "skipped": "hors --only"
     },
     {
+      "id": "craze",
+      "pseudo": "Craze",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/craze.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
+      "id": "diamondcon",
+      "pseudo": "Diamondcon",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/diamondcon.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
       "id": "drazah",
       "pseudo": "Drazah",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty/de7fd84c-4f87-41f1-8008-de772e5a454f.png?width=500&height=667&quality=75",
@@ -113,6 +136,14 @@
       "skipped": "hors --only"
     },
     {
+      "id": "flames",
+      "pseudo": "Flames",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/flames.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
+    },
+    {
       "id": "gobosteur",
       "pseudo": "Gobosteur",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/teamfight-tactics/950f7ff2-9517-4ee7-9de4-ee6c263a965e.png?width=500&height=667&quality=75",
@@ -127,6 +158,15 @@
       "src": "https://auth.gentlemates.com/storage/v1/render/image/public/gentle-mates-assets/11%20-%20New%20cropped%20players/M8-GROMALOK-2-2026-BY-MAXIME-2.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=warzone",
       "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
+      "id": "gwinn",
+      "pseudo": "Gwinn",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/gwinn.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
       "downloaded": false,
       "skipped": "hors --only"
     },
@@ -149,6 +189,15 @@
       "skipped": "hors --only"
     },
     {
+      "id": "kb",
+      "pseudo": "KB",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/kb.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
       "id": "kozzy",
       "pseudo": "kozzy",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/11e4d144-13d1-403c-8f8b-5afb375f1c2b.png?width=500&height=667&quality=75",
@@ -167,11 +216,29 @@
       "skipped": "hors --only"
     },
     {
+      "id": "lynz",
+      "pseudo": "Lynz",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/lynz.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
       "id": "magnum",
       "pseudo": "Magnum",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/valorant/08df5060-efc9-40b1-b15c-45c201822c2c.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
+      "id": "manny",
+      "pseudo": "Manny",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/manny.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
       "downloaded": false,
       "skipped": "hors --only"
     },
@@ -212,11 +279,29 @@
       "skipped": "hors --only"
     },
     {
+      "id": "prodahh",
+      "pseudo": "Prodahh",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/prodahh.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
       "id": "rax",
       "pseudo": "Rax",
       "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/fortnite/e8bcaf65-a28f-49f0-9bca-8dd7a8584344.png?width=500&height=667&quality=75",
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
+      "downloaded": false,
+      "skipped": "hors --only"
+    },
+    {
+      "id": "ruper",
+      "pseudo": "Ruper",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/ruper.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
       "downloaded": false,
       "skipped": "hors --only"
     },
