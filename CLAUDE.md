@@ -40,6 +40,11 @@ L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même :
 - `brawks`, `gotaga`, `squeezie` sont les cofondateurs (`staff`), jamais des joueurs Rocket League.
 - La règle s'applique à chaque `lib.save` et à chaque import Liquipedia. Après la fusion d'une ancienne Pull Request ou une édition à la main, lancer le workflow `regles.yml`. Ne jamais réintroduire ces données.
 
+## Une de l'accueil (`data/site.json > hero`, `js/hero.js`)
+- `ids` : joueur mis devant ; `rotation` : un tableau par jour (positions en `[x, y visage, largeur visage, plan]` sur une scène de 1410 x 1207) ; `modeles` : positions si l'effectif change ; `jours_champion` : durée d'un titre S ou A.
+- Photos : `scripts/hero_images.py` les prépare au déploiement (`images/hero/`, `data/hero-images.json`, non versionnés). Visage mal détecté : `hero.reglages`.
+- En local, lancer ce script avant de tester. Aperçus : `?une=rocket-league`, `?date=2026-12-20`.
+
 ## Architecture
 ```
 index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier
