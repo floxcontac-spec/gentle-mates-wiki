@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-26 00:05 — Une de l'accueil : rotation des rosters et champions
+- Auteur : Claude
+- Modification : demande et maquettes de l'utilisateur. Kurama n'est plus à la une. Un tableau différent chaque jour ; après un titre S ou A, l'équipe (ou le seul joueur en AoE / jeux de combat) est affichée 3 jours avec « Champion(s) ». Photos recadrées et contours créés au déploiement. Nouvelles photos de Rax et Diamondcon.
+- Fichiers : `js/hero.js`, `js/pages.js`, `js/boot.js`, `css/home.css`, `data/site.json`, `data/persons.json`, `images/players/rax-2.webp`, `images/players/diamondcon-2.webp`, `scripts/hero_images.py`, `scripts/validate.py`, `.github/workflows/deploy.yml`, `.gitignore`, `CLAUDE.md`
+- Vérification : validation, 93 tests, tous les tableaux, survol, clic et largeur mobile dans un navigateur local. Le déploiement GitHub n'a pas été testé. Les deux recrues jeux de combat ne sont pas dans les données.
+
 ### 2026-12-25 22:52 — Logos des sponsors
 - Auteur : Claude
 - Modification : logos en PNG transparent sur un fond sombre commun, logos foncés passés en blanc, fond bleu de Bitstack retiré. Visa et Logitech G refaits en haute définition depuis le paquet npm simple-icons (Visa sans la mention « Premier »). SCUF, Volvic Juicy et Lofi Girl restent en basse définition : fichiers à obtenir.
