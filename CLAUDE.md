@@ -43,6 +43,7 @@ L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même :
 ## Une de l'accueil (`data/site.json > hero`, `js/hero.js`)
 - `ids` : joueur mis devant ; `rotation` : un tableau par jour (positions en `[x, y visage, largeur visage, plan]` sur une scène de 1410 x 1207) ; `modeles` : positions si l'effectif change ; `jours_champion` : durée d'un titre S ou A.
 - Photos : `scripts/hero_images.py` les prépare au déploiement (`images/hero/`, `data/hero-images.json`, non versionnés). Visage mal détecté : `hero.reglages`.
+- Choix manuel : formulaire « Une de l'accueil » (`une.yml`, `scripts/une.py`, `hero.forcer`) ; il passe avant les vraies victoires.
 - En local, lancer ce script avant de tester. Aperçus : `?une=rocket-league`, `?date=2026-12-20`.
 
 ## Architecture
