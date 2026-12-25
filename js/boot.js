@@ -2,7 +2,7 @@
 // Les JSON sont exposés en variables globales sous les noms utilisés par le code historique.
 (function(){
   var FILES=["site","persons","games","matches","news","videos","media","club","sponsors","logos","flags","timeline"];
-  var SCRIPTS=["logos","state","core","games","players","sources","palmares","calendar","gallery","timeline","media","pages","players-list","router","search","init"];
+  var SCRIPTS=["logos","state","core","games","players","sources","palmares","calendar","gallery","timeline","media","hero","pages","players-list","router","search","init"];
   var fail=function(msg){
     var a=document.getElementById("app");
     if(a)a.innerHTML='<div class="warn"><b>Le site n’a pas pu charger ses données.</b><p>'+msg+'</p><p>Si vous ouvrez le fichier directement (file://), lancez un serveur local : <code>python3 -m http.server</code> puis ouvrez http://localhost:8000.</p></div>';
@@ -14,13 +14,15 @@
       return r.json();
     }).catch(function(e){throw new Error("data/"+f+".json : "+e.message)});
   };
-  Promise.all(FILES.map(get)).then(function(D){
-    var d={};FILES.forEach(function(f,i){d[f]=D[i]});
+  // data/hero-images.json est créé au déploiement : son absence ne doit pas bloquer le site.
+  var heroimg=get("hero-images").catch(function(e){console.warn(e.message);return{}});
+  Promise.all(FILES.map(get).concat(heroimg)).then(function(D){
+    var d={};FILES.forEach(function(f,i){d[f]=D[i]});d.heroimg=D[FILES.length];
     var site=d.site,logos=d.logos;
     Object.assign(window,{
       SITE_ASSETS:site.assets,LOGO:site.assets.logo,LOGO2:site.assets.logo2,PICTO:site.assets.picto,
       DONATE_URL:site.donate_url,YT_CHANNEL_ID:site.youtube_channel_id,FEATURED:site.featured,NAV:site.nav,
-      HERO:{W:site.hero.W,H:site.hero.H,layers:site.hero.layers,polys:site.hero.polys},HERO_IDS:site.hero.ids,
+      HERO:site.hero,HIMG:d.heroimg,
       GMD:{persons:d.persons,games:d.games.data},
       GAMES:d.games.games,FGCAT:d.games.fighting_games_category,FG:d.games.fighting_games_subgames,NOTES:d.games.notes,
       MATCHES:d.matches.manual,LIQUIPEDIA_MATCHES:d.matches.auto,
