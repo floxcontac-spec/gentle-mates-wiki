@@ -26945,9 +26945,9 @@
             "pool": "100,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "src": "https://liquipedia.net/valorant/MadC",
           "ret": "2026-12-25",
-          "ids": ["beyaz", "logan", "natank", "takas", "wailers"]
+          "ids": ["beyaz", "logan", "natank", "takas", "wailers", "madc"]
         },
         {
           "d": "2023-06-10",
@@ -26968,9 +26968,9 @@
             "pool": "22,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "src": "https://liquipedia.net/valorant/MadC",
           "ret": "2026-12-25",
-          "ids": ["apo", "beyaz", "logan", "natank", "takas", "wailers"]
+          "ids": ["apo", "beyaz", "logan", "natank", "takas", "wailers", "madc"]
         },
         {
           "d": "2023-03-12",
@@ -27008,9 +27008,9 @@
           "o": "Eintracht Frankfurt",
           "tm": "",
           "raw": "13th - 16th",
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/H1ber/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo", "proxh", "marteen", "minny"]
+          "ids": ["bipo", "proxh", "marteen", "minny", "starxo", "h1ber"]
         },
         {
           "d": "2026-07-09",
@@ -27031,9 +27031,9 @@
             "pool": "2,000,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/Starxo/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo", "proxh", "marteen", "minny"]
+          "ids": ["bipo", "proxh", "marteen", "minny", "starxo"]
         },
         {
           "d": "2026-05-23",
@@ -27047,8 +27047,8 @@
           "o": "FUT",
           "tm": "",
           "raw": "1st - 2nd",
-          "ids": ["bipo", "marteen", "minny"],
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"],
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25"
         },
         {
@@ -27063,8 +27063,8 @@
           "o": "EF",
           "tm": "",
           "raw": "5th - 6th",
-          "ids": ["bipo", "marteen", "minny"],
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"],
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25"
         },
         {
@@ -27079,8 +27079,8 @@
           "o": "AG",
           "tm": "",
           "raw": "7th - 8th",
-          "ids": ["bipo", "marteen", "minny"],
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"],
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25"
         },
         {
@@ -27100,9 +27100,9 @@
             "start": "2026-01-20",
             "end": "2026-02-15"
           },
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo", "marteen", "minny"]
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"]
         },
         {
           "d": "2025-12-08",
@@ -27116,9 +27116,9 @@
           "o": "Natus Vincere",
           "tm": "",
           "raw": "9th - 16th",
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo", "marteen", "minny"]
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"]
         },
         {
           "d": "2025-12-05",
@@ -27139,9 +27139,9 @@
             "pool": "6,800",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo", "marteen", "minny"]
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"]
         },
         {
           "d": "2025-11-22",
@@ -27162,9 +27162,9 @@
             "pool": "35000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/GLYPH/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo", "marteen", "minny"]
+          "ids": ["bipo", "marteen", "minny", "starxo", "glyph"]
         },
         {
           "d": "2025-08-31",
@@ -27261,9 +27261,9 @@
             "pool": "250,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/KAdavra/Results",
+          "src": "https://liquipedia.net/valorant/Derly",
           "ret": "2026-12-25",
-          "ids": ["beyaz", "natank", "takas", "wailers", "kadavra"]
+          "ids": ["beyaz", "natank", "takas", "wailers", "kadavra", "derly"]
         },
         {
           "d": "2024-05-12",
@@ -27282,9 +27282,9 @@
             "start": "2024-04-03",
             "end": "2024-05-12"
           },
-          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "src": "https://liquipedia.net/valorant/MadC",
           "ret": "2026-12-25",
-          "ids": ["beyaz", "logan", "natank", "takas", "wailers"]
+          "ids": ["beyaz", "logan", "natank", "takas", "wailers", "derly", "madc"]
         },
         {
           "d": "2024-03-01",
@@ -27303,9 +27303,9 @@
             "start": "2024-02-20",
             "end": "2024-03-01"
           },
-          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "src": "https://liquipedia.net/valorant/MadC",
           "ret": "2026-12-25",
-          "ids": ["beyaz", "logan", "natank", "takas", "wailers"]
+          "ids": ["beyaz", "logan", "natank", "takas", "wailers", "derly", "madc"]
         }
       ],
       "awards": [],
@@ -27319,7 +27319,7 @@
       ],
       "players": ["boaster", "alfajer", "kozzy", "ruxic", "magnum"],
       "inactive": [],
-      "coaches": ["kaplan", "desmo"],
+      "coaches": ["kaplan", "desmo", "ex6tenz"],
       "staff": ["azox", "beyaz", "manyfender", "placido", "luinwes"],
       "former": [
         "apo",
@@ -27342,7 +27342,6 @@
         "h1ber",
         "glyph",
         "derly",
-        "ex6tenz",
         "madc",
         "goked",
         "mcjuankar",
