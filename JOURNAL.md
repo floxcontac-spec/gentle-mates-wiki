@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-25 01:00 — Page Call of Duty Academy du site officiel
+- Auteur : Claude
+- Modification : ajout de `call-of-duty-academy` aux pages de gentlemates.com lues par le script des photos officielles (page signalée par l'utilisateur).
+- Fichiers : `scripts/fetch_official_photos.py`
+- Vérification : tests unitaires ; page officielle non ouverte.
+
 ### 2026-12-24 23:13 — Ajout du jeu Call of Duty Academy
 - Auteur : Claude
 - Modification : nouveau jeu avec Gentle Green et Gentle Pink (8 joueurs, 2 coachs ; Diamondcon et Denza réutilisés), logos, un bloc par équipe, résultats dont ceux d'avant l'annonce, adaptation des mises à jour automatiques. Retiré de leurs fiches : les équipes provisoires listées comme « autres équipes ».
