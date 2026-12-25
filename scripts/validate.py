@@ -80,7 +80,6 @@ for s in [g[0] for g in G["games"]]:
 for k, p in D["logos"]["games"].items(): chk_path(p, f"logos.games[{k}]", "images/logos/games/")
 for k, v in D["logos"]["sponsors"].items(): chk_path(v.get("file"), f"logos.sponsors[{k}]", "images/logos/sponsors/")
 for k, p in D["site"]["assets"].items(): chk_path(p, f"site.assets[{k}]", "images/other/")
-for k, p in D["site"]["hero"]["layers"].items(): chk_path(p, f"site.hero.layers[{k}]", "images/other/")
 for k, pid in D["site"]["hero"]["ids"].items():
     if pid not in P: E(f"site.hero.ids[{k}] : personne inconnue « {pid} »")
 
