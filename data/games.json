@@ -26922,8 +26922,9 @@
             "pool": "2,490,000",
             "devise": "TRY"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ret": "2026-12-25",
+          "ids": ["comeback", "kamyk", "proxh", "minny"]
         },
         {
           "d": "2023-07-16",
@@ -27007,9 +27008,9 @@
           "o": "Eintracht Frankfurt",
           "tm": "",
           "raw": "13th - 16th",
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo"]
+          "ids": ["bipo", "proxh", "marteen", "minny"]
         },
         {
           "d": "2026-07-09",
@@ -27030,9 +27031,9 @@
             "pool": "2,000,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo"]
+          "ids": ["bipo", "proxh", "marteen", "minny"]
         },
         {
           "d": "2026-05-23",
@@ -27046,8 +27047,8 @@
           "o": "FUT",
           "tm": "",
           "raw": "1st - 2nd",
-          "ids": ["bipo"],
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ids": ["bipo", "marteen", "minny"],
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25"
         },
         {
@@ -27062,8 +27063,8 @@
           "o": "EF",
           "tm": "",
           "raw": "5th - 6th",
-          "ids": ["bipo"],
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ids": ["bipo", "marteen", "minny"],
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25"
         },
         {
@@ -27078,8 +27079,8 @@
           "o": "AG",
           "tm": "",
           "raw": "7th - 8th",
-          "ids": ["bipo"],
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ids": ["bipo", "marteen", "minny"],
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25"
         },
         {
@@ -27099,9 +27100,9 @@
             "start": "2026-01-20",
             "end": "2026-02-15"
           },
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo"]
+          "ids": ["bipo", "marteen", "minny"]
         },
         {
           "d": "2025-12-08",
@@ -27115,9 +27116,9 @@
           "o": "Natus Vincere",
           "tm": "",
           "raw": "9th - 16th",
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo"]
+          "ids": ["bipo", "marteen", "minny"]
         },
         {
           "d": "2025-12-05",
@@ -27138,9 +27139,9 @@
             "pool": "6,800",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo"]
+          "ids": ["bipo", "marteen", "minny"]
         },
         {
           "d": "2025-11-22",
@@ -27161,9 +27162,9 @@
             "pool": "35000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "src": "https://liquipedia.net/valorant/Minny/Results",
           "ret": "2026-12-25",
-          "ids": ["bipo"]
+          "ids": ["bipo", "marteen", "minny"]
         },
         {
           "d": "2025-08-31",
@@ -27184,8 +27185,9 @@
             "pool": "250000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ret": "2026-12-25",
+          "ids": ["comeback", "kamyk", "proxh", "minny"]
         },
         {
           "d": "2025-05-19",
@@ -27199,8 +27201,9 @@
           "o": "Natus Vincere",
           "tm": "",
           "raw": "6th",
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ret": "2026-12-25",
+          "ids": ["kamyk", "proxh", "zyppan", "minny"]
         },
         {
           "d": "2025-05-18",
@@ -27219,8 +27222,9 @@
             "start": "2025-03-26",
             "end": "2025-05-18"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ret": "2026-12-25",
+          "ids": ["click", "kamyk", "zyppan", "kadavra", "minny"]
         },
         {
           "d": "2025-01-30",
@@ -27233,7 +27237,10 @@
           "s": "0 : 2",
           "o": "FNC",
           "tm": "",
-          "raw": "7th - 8th"
+          "raw": "7th - 8th",
+          "ids": ["click", "zyppan", "kadavra", "robbiebk", "minny"],
+          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2024-07-20",
@@ -27254,9 +27261,9 @@
             "pool": "250,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "src": "https://liquipedia.net/valorant/KAdavra/Results",
           "ret": "2026-12-25",
-          "ids": ["beyaz", "natank", "takas", "wailers"]
+          "ids": ["beyaz", "natank", "takas", "wailers", "kadavra"]
         },
         {
           "d": "2024-05-12",

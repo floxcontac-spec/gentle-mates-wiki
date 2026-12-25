@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-25T10:00+01:00",
+  "quand": "2026-12-25T10:11+01:00",
   "jeux": [],
   "restants": [
-    "click",
-    "comeback",
-    "kamyk",
-    "proxh",
-    "veqaj",
-    "zyppan",
-    "kadavra",
-    "robbiebk",
-    "marteen",
-    "minny",
     "starxo",
     "h1ber",
     "glyph",
@@ -83,6 +73,8 @@
     "radosin",
     "mout",
     "bipo",
-    "beyaz"
+    "beyaz",
+    "veqaj",
+    "robbiebk"
   ]
 }
