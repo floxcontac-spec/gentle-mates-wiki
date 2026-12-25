@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-25T08:27+01:00",
+  "quand": "2026-12-25T08:39+01:00",
   "jeux": [],
   "restants": [
-    "ragner",
-    "white",
-    "kamilius",
-    "comp",
-    "empyros",
-    "erdote",
-    "zicssi",
-    "doigby",
-    "eternity",
-    "donby",
     "hansen",
     "gotoone",
     "krakmo",
@@ -114,6 +104,8 @@
     "nikof",
     "ketzon",
     "eika",
-    "bao"
+    "bao",
+    "kamilius",
+    "zicssi"
   ]
 }

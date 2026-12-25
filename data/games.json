@@ -22278,9 +22278,9 @@
           "o": "ROSS",
           "tm": "",
           "raw": "9th - 16th",
-          "ids": ["eika"],
-          "src": "https://liquipedia.net/leagueoflegends/Eika/Results",
-          "ret": "2026-12-24"
+          "ids": ["eika", "comp", "empyros", "erdote", "zicssi"],
+          "src": "https://liquipedia.net/leagueoflegends/Zicssi/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-10-12",
@@ -22322,9 +22322,9 @@
             "start": "2025-07-23",
             "end": "2025-09-12"
           },
-          "src": "https://liquipedia.net/leagueoflegends/Eika/Results",
-          "ret": "2026-12-24",
-          "ids": ["eika"]
+          "src": "https://liquipedia.net/leagueoflegends/Zicssi/Results",
+          "ret": "2026-12-25",
+          "ids": ["eika", "comp", "empyros", "erdote", "zicssi"]
         },
         {
           "d": "2025-06-17",
@@ -22338,9 +22338,9 @@
           "o": "BAR",
           "tm": "",
           "raw": "5th - 8th",
-          "ids": ["eika"],
-          "src": "https://liquipedia.net/leagueoflegends/Eika/Results",
-          "ret": "2026-12-24"
+          "ids": ["eika", "comp", "empyros", "erdote", "zicssi"],
+          "src": "https://liquipedia.net/leagueoflegends/Zicssi/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-05-29",
@@ -22359,9 +22359,9 @@
             "start": "2025-04-09",
             "end": "2025-05-29"
           },
-          "src": "https://liquipedia.net/leagueoflegends/Eika/Results",
-          "ret": "2026-12-24",
-          "ids": ["eika"]
+          "src": "https://liquipedia.net/leagueoflegends/Zicssi/Results",
+          "ret": "2026-12-25",
+          "ids": ["eika", "comp", "empyros", "erdote", "zicssi"]
         },
         {
           "d": "2025-02-27",
@@ -22380,9 +22380,9 @@
             "start": "2025-01-22",
             "end": "2025-02-27"
           },
-          "src": "https://liquipedia.net/leagueoflegends/Eika/Results",
-          "ret": "2026-12-24",
-          "ids": ["eika"]
+          "src": "https://liquipedia.net/leagueoflegends/Zicssi/Results",
+          "ret": "2026-12-25",
+          "ids": ["eika", "comp", "empyros", "erdote", "zicssi"]
         },
         {
           "d": "2024-09-24",
@@ -22419,9 +22419,9 @@
           "o": "VITB",
           "tm": "",
           "raw": "5th - 8th",
-          "ids": ["eika", "bao"],
-          "src": "https://liquipedia.net/leagueoflegends/BAO/Results",
-          "ret": "2026-12-24"
+          "ids": ["eika", "bao", "ragner", "white", "kamilius", "donby"],
+          "src": "https://liquipedia.net/leagueoflegends/Donby",
+          "ret": "2026-12-25"
         },
         {
           "d": "2024-07-18",
@@ -22435,9 +22435,9 @@
           "o": "Grp S.",
           "tm": "",
           "raw": "8th",
-          "ids": ["bao", "mireu"],
-          "src": "https://liquipedia.net/leagueoflegends/Mireu/Results",
-          "ret": "2026-12-24"
+          "ids": ["bao", "mireu", "ragner", "white", "kamilius", "donby"],
+          "src": "https://liquipedia.net/leagueoflegends/Donby",
+          "ret": "2026-12-25"
         },
         {
           "d": "2024-04-28",
@@ -22458,8 +22458,9 @@
             "pool": "75,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/leagueoflegends/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/leagueoflegends/Donby",
+          "ret": "2026-12-25",
+          "ids": ["ragner", "white", "kamilius", "donby"]
         },
         {
           "d": "2024-04-20",
@@ -22486,9 +22487,9 @@
           "o": "KCB",
           "tm": "",
           "raw": "3rd",
-          "ids": ["eika", "bao"],
-          "src": "https://liquipedia.net/leagueoflegends/BAO/Results",
-          "ret": "2026-12-24"
+          "ids": ["eika", "bao", "ragner", "white", "kamilius", "donby"],
+          "src": "https://liquipedia.net/leagueoflegends/Donby",
+          "ret": "2026-12-25"
         }
       ],
       "awards": [
@@ -22497,7 +22498,10 @@
           "t": "B-Tier",
           "c": "LFL 2024 Spring",
           "a": "3rd All-Pro Team",
-          "pl": "Ragner"
+          "pl": "Ragner",
+          "u": "https://liquipedia.net/leagueoflegends/LFL/2024/Spring",
+          "src": "https://liquipedia.net/leagueoflegends/Ragner/Results",
+          "ret": "2026-12-25"
         }
       ],
       "teams": [
