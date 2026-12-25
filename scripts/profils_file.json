@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-25T08:39+01:00",
+  "quand": "2026-12-25T09:00+01:00",
   "jeux": [],
   "restants": [
-    "hansen",
-    "gotoone",
-    "krakmo",
-    "nalkya",
-    "skyyart",
-    "atow",
-    "vatira",
-    "zen",
-    "itachi",
-    "eversax",
     "juicy",
     "seikoo",
     "yujin",
@@ -106,6 +96,8 @@
     "eika",
     "bao",
     "kamilius",
-    "zicssi"
+    "zicssi",
+    "gotoone",
+    "zen"
   ]
 }
