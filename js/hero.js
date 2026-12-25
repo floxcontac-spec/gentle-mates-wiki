@@ -43,10 +43,23 @@ const sol=Math.max(...s.joueurs.map(j=>j[1][0]));
 return `<div class="une-t">${s.titre?`<div class="une-ch"><b>${esc(s.titre)}</b><span>${esc(s.detail)}</span></div>`:""}${s.joueurs.map(([id,[x,y,w,z]])=>{const q=P[id],k=w/150,
 jeu=s.mix?`<small>${q.games[0]||""}</small>`:"";
 return `<a class="hz" href="#joueur/${id}" aria-label="Page de ${q.pseudo}" style="left:${pc((x-300*k)/14.1)};top:${pc((y-130*k-400)/8.07)};width:${pc(600*k/14.1)};z-index:${z};clip-path:${HIMG[id]}"><img src="images/hero/${id}.webp" alt="${q.pseudo}"></a><span class="h3tag" style="left:${pc(x/14.1)}">${q.pseudo}${jeu}</span>`}).join("")}</div>`}
+// Choix fait avec le formulaire « Une de l'accueil » (hero.forcer).
+function force(f,today){
+if(!f||(f.jusqu_au&&today>f.jusqu_au))return null;
+const sc=HERO.rotation.find(s=>s.nom==f.une);
+let ids=f.joueurs?f.joueurs.filter(ok):f.une=="fortnite"?roster("fortnite"):null,slug=sc&&sc.jeu||f.une;
+let s=null;
+if(ids){const m=HERO.rotation.find(s=>s.slots&&s.ids.length==ids.length&&s.ids.every(i=>ids.includes(i)));
+if(ids.length)s={joueurs:placer(ids,m,slug),mix:f.joueurs&&new Set(ids.map(i=>P[i].games[0])).size>1}}
+else if(sc)s=rotation(sc);
+if(s&&f.victoire){const jeux=[...new Set(s.joueurs.map(j=>P[j[0]].games[0]))];
+Object.assign(s,{titre:s.joueurs.length>1?"Champions":"Champion",detail:(jeux.length==1?jeux[0]+", ":"")+"simulation"})}
+return s}
 let minuteur;
 return()=>{
 const today=jour(),voulu=new URLSearchParams(location.search).get("une");
-let c=voulu?[]:champions(today);
+const f=voulu?null:force(HERO.forcer,today);
+let c=f?[f]:voulu?[]:champions(today);
 if(!c.length){const l=HERO.rotation.map(rotation).filter(Boolean);if(!l.length)return"";
 c=[l.find(s=>s.nom==voulu)||l[num(today)%l.length]]}
 clearInterval(minuteur);let i=0;
