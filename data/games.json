@@ -562,6 +562,22 @@
           "ret": "2026-12-24"
         },
         {
+          "d": "2026-11-07",
+          "p": "17e - 24e",
+          "t": "Qualifier",
+          "c": "EGC Masters Winter - Season 2: Qualifier #1",
+          "u": "https://liquipedia.net/ageofempires/EGC_Masters/2026/Winter/Qualifier/1",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 3",
+          "o": "China",
+          "tm": "Gentle Mates",
+          "raw": "17th - 24th",
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-25"
+        },
+        {
           "d": "2026-11-04",
           "p": "5e - 8e",
           "t": "B-Tier",
@@ -583,6 +599,22 @@
           "ids": ["marinelord"],
           "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
           "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-11-03",
+          "p": "9e - 16e",
+          "t": "B-Tier",
+          "c": "Tides of War",
+          "u": "https://liquipedia.net/ageofempires/Tides_of_War",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 2",
+          "o": "Canada",
+          "tm": "Gentle Mates",
+          "raw": "9th - 16th",
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-10-24",
@@ -1118,6 +1150,22 @@
           "ids": ["marinelord"],
           "src": "https://liquipedia.net/ageofempires/MarineLorD/Results",
           "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-12-18",
+          "p": "17e - 32e",
+          "t": "FFA",
+          "c": "The Outback Octagon 4",
+          "u": "https://liquipedia.net/ageofempires/The_Outback_Octagon/4",
+          "pl": "",
+          "pr": "",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates",
+          "raw": "17th - 32nd",
+          "ids": ["elyona"],
+          "src": "https://liquipedia.net/ageofempires/Elyona/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-12-13",
@@ -3346,8 +3394,9 @@
             "pool": "25,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-02-14",
@@ -3368,8 +3417,9 @@
             "pool": "25,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-02-04",
@@ -3387,8 +3437,9 @@
             "org": "RLG",
             "end": "2026-02-04"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         }
       ],
       "results": [
@@ -3409,8 +3460,9 @@
             "start": "2026-07-21",
             "end": "2026-07-26"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Alex_(Spanish_player)/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex"]
         },
         {
           "d": "2026-07-23",
@@ -3431,8 +3483,9 @@
             "pool": "410000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Alex_(Spanish_player)/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex"]
         },
         {
           "d": "2026-07-17",
@@ -3453,8 +3506,9 @@
             "pool": "100,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Alex_(Spanish_player)/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex"]
         },
         {
           "d": "2026-06-20",
@@ -3475,8 +3529,9 @@
             "pool": "25,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-06-16",
@@ -3497,8 +3552,9 @@
             "pool": "50,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-05-31",
@@ -3519,8 +3575,9 @@
             "pool": "50,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-05-13",
@@ -3533,7 +3590,10 @@
           "s": "0 : 2",
           "o": "magic",
           "tm": "",
-          "raw": "9th - 11th"
+          "raw": "9th - 11th",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez", "repk3ys"],
+          "src": "https://liquipedia.net/counterstrike/Repk3ys",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-05-03",
@@ -3552,8 +3612,9 @@
             "start": "2026-04-29",
             "end": "2026-05-03"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-04-26",
@@ -3574,8 +3635,9 @@
             "pool": "50,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Repk3ys",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez", "repk3ys"]
         },
         {
           "d": "2026-04-14",
@@ -3589,8 +3651,9 @@
           "o": "RED Canids",
           "tm": "",
           "raw": "13th - 16th",
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-04-02",
@@ -3611,8 +3674,9 @@
             "pool": "100,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-03-25",
@@ -3633,8 +3697,9 @@
             "pool": "50,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-02-22",
@@ -3655,8 +3720,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-02-06",
@@ -3675,8 +3741,9 @@
             "start": "2026-02-06",
             "end": "2026-02-08"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-01-23",
@@ -3695,8 +3762,9 @@
             "start": "2026-01-21",
             "end": "2026-01-23"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2026-01-17",
@@ -3730,8 +3798,9 @@
             "pool": "377500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-12-21",
@@ -3752,8 +3821,9 @@
             "pool": "5,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-11-16",
@@ -3774,8 +3844,9 @@
             "pool": "330,000",
             "devise": "CNY"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-10-30",
@@ -3796,8 +3867,9 @@
             "pool": "1,250,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-10-11",
@@ -3818,8 +3890,9 @@
             "pool": "50,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-10-07",
@@ -3832,7 +3905,10 @@
           "s": "0 : 2",
           "o": "MongolZ",
           "tm": "",
-          "raw": "12th - 14th"
+          "raw": "12th - 14th",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"],
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-09-27",
@@ -3853,8 +3929,9 @@
             "pool": "15,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-09-20",
@@ -3875,8 +3952,9 @@
             "pool": "500,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-09-14",
@@ -3897,8 +3975,9 @@
             "pool": "5,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-08-30",
@@ -3919,8 +3998,9 @@
             "pool": "8,400",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         },
         {
           "d": "2025-08-27",
@@ -3934,8 +4014,9 @@
           "o": "OG",
           "tm": "",
           "raw": "7th - 8th",
-          "src": "https://liquipedia.net/counterstrike/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/counterstrike/Martinez/Results",
+          "ret": "2026-12-25",
+          "ids": ["mopoz", "dav1g", "sausol", "alex", "martinez"]
         }
       ],
       "awards": [],
@@ -4112,6 +4193,22 @@
           "ret": "2026-12-24"
         },
         {
+          "d": "2026-06-14",
+          "p": "7e - 8e",
+          "t": "Tier 2",
+          "c": "The MIXUP 2026",
+          "u": "https://liquipedia.net/fighters/The_MIXUP/2026/2XKO",
+          "pl": "",
+          "pr": "$140.60",
+          "s": "0 : 2",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "7th - 8th",
+          "ids": ["rza"],
+          "src": "https://liquipedia.net/fighters/RZA_(French_Player)/Results",
+          "ret": "2026-12-25"
+        },
+        {
           "d": "2026-05-10",
           "p": "7e - 8e",
           "t": "Tier 3",
@@ -4154,6 +4251,22 @@
           "ret": "2026-12-24"
         },
         {
+          "d": "2026-05-01",
+          "p": "25e - 32e",
+          "t": "Tier 1",
+          "c": "EVO Japan 2026",
+          "u": "https://liquipedia.net/fighters/Evolution_Championship_Series/2026/Japan/2XKO",
+          "pl": "",
+          "pr": "",
+          "s": "1 : 2",
+          "o": "Japan",
+          "tm": "Gentle Mates",
+          "raw": "25th - 32nd",
+          "ids": ["rza"],
+          "src": "https://liquipedia.net/fighters/RZA_(French_Player)/Results",
+          "ret": "2026-12-25"
+        },
+        {
           "d": "2026-03-29",
           "p": "2e",
           "t": "Tier 2",
@@ -4172,6 +4285,22 @@
           "ids": ["wawa"],
           "src": "https://liquipedia.net/fighters/Wawa/Results",
           "ret": "2026-12-24"
+        },
+        {
+          "d": "2026-03-29",
+          "p": "5e - 6e",
+          "t": "Tier 2",
+          "c": "viennality XL",
+          "u": "https://liquipedia.net/fighters/Viennality/2026/2XKO",
+          "pl": "",
+          "pr": "$199.65",
+          "s": "0 : 2",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "5th - 6th",
+          "ids": ["rza"],
+          "src": "https://liquipedia.net/fighters/RZA_(French_Player)/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-02-22",
@@ -22258,8 +22387,8 @@
       "players": ["vanyak3kk", "rax", "akiira", "pollo", "scroll", "sky"],
       "inactive": [],
       "coaches": [],
-      "staff": [],
-      "former": ["malibuca", "p1ng", "podasai", "swizzy", "mariuscow", "vergo", "ketzon", "kurama", "snayzy"]
+      "staff": ["snayzy"],
+      "former": ["malibuca", "p1ng", "podasai", "swizzy", "mariuscow", "vergo", "ketzon", "kurama", "nikof"]
     },
     "league-of-legends": {
       "info": [],
@@ -22304,6 +22433,22 @@
           "ids": ["eika"],
           "src": "https://liquipedia.net/leagueoflegends/Eika/Results",
           "ret": "2026-12-24"
+        },
+        {
+          "d": "2025-10-12",
+          "p": "10e",
+          "t": "Misc",
+          "c": "SoloQ Challenge #3",
+          "u": "https://liquipedia.net/leagueoflegends/SoloQ_Challenge/3",
+          "pl": "",
+          "pr": "",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates",
+          "raw": "10th",
+          "ids": ["zicssi"],
+          "src": "https://liquipedia.net/leagueoflegends/Zicssi/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-09-12",
@@ -23061,6 +23206,22 @@
             "pool": "18250",
             "devise": "USD"
           },
+          "ids": ["yujin"],
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25"
+        },
+        {
+          "d": "2025-08-31",
+          "p": "4e",
+          "t": "Showmatch",
+          "c": "JohnnyBoi_i Showmatch: 2v2 Mix-ups: France",
+          "u": "https://liquipedia.net/rocketleague/JohnnyBoi_i/Showmatch/2v2_Mix-ups:_France/2",
+          "pl": "",
+          "pr": "",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates Alpine",
+          "raw": "4th",
           "ids": ["yujin"],
           "src": "https://liquipedia.net/rocketleague/Yujin/Results",
           "ret": "2026-12-25"
