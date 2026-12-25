@@ -1,0 +1,37 @@
+name: "Données · Appliquer les règles du site"
+on:
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Essai à blanc : montrer sans rien écrire"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: liquipedia-import
+  cancel-in-progress: false
+jobs:
+  regles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Nettoyer
+        run: python3 scripts/regles.py ${{ inputs.essai && '--essai' || '' }}
+      - name: Valider
+        run: python3 scripts/validate.py
+      - name: Publier
+        if: ${{ !inputs.essai }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data; then echo "Rien à corriger."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: application des règles du site" data
+          git pull --rebase origin main && git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
