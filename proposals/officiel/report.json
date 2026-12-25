@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "download": true,
   "pages": {
     "valorant": {
@@ -11,6 +11,11 @@
       "url": "https://www.gentlemates.com/esports?game=call-of-duty",
       "status": "ok",
       "images": 42
+    },
+    "call-of-duty-academy": {
+      "url": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "status": "ok",
+      "images": 15
     },
     "fortnite": {
       "url": "https://www.gentlemates.com/esports?game=fortnite",
@@ -38,7 +43,7 @@
       "images": 25
     }
   },
-  "images_found": 226,
+  "images_found": 241,
   "matched": [
     {
       "id": "04",
@@ -47,7 +52,7 @@
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "abuzah",
@@ -56,7 +61,7 @@
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "akiira",
@@ -65,7 +70,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "alfajer",
@@ -74,7 +79,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "berryx",
@@ -83,7 +88,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "boaster",
@@ -92,7 +97,24 @@
       "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "craze",
+      "pseudo": "Craze",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/craze.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
+    },
+    {
+      "id": "diamondcon",
+      "pseudo": "Diamondcon",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/diamondcon.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "drazah",
@@ -101,7 +123,7 @@
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "enkeo",
@@ -110,7 +132,15 @@
       "page": "https://www.gentlemates.com/esports?game=warzone",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "flames",
+      "pseudo": "Flames",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/flames.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "gobosteur",
@@ -119,7 +149,7 @@
       "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "gromalok",
@@ -128,7 +158,15 @@
       "page": "https://www.gentlemates.com/esports?game=warzone",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "gwinn",
+      "pseudo": "Gwinn",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/gwinn.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "jedusor",
@@ -137,7 +175,7 @@
       "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "joedeceives",
@@ -146,7 +184,15 @@
       "page": "https://www.gentlemates.com/esports?game=call-of-duty",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "kb",
+      "pseudo": "KB",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/kb.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "kozzy",
@@ -155,7 +201,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "l3scoco",
@@ -164,7 +210,16 @@
       "page": "https://www.gentlemates.com/esports?game=teamfight-tactics",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "lynz",
+      "pseudo": "Lynz",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/lynz.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": true,
+      "downloaded": false,
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "magnum",
@@ -173,7 +228,15 @@
       "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "manny",
+      "pseudo": "Manny",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/manny.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "marti",
@@ -182,7 +245,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "nami",
@@ -191,7 +254,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "niasen",
@@ -200,7 +263,7 @@
       "page": "https://www.gentlemates.com/esports?game=warzone",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "pollo",
@@ -209,7 +272,15 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "prodahh",
+      "pseudo": "Prodahh",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/prodahh.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "rax",
@@ -218,7 +289,15 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
+    },
+    {
+      "id": "ruper",
+      "pseudo": "Ruper",
+      "src": "https://gmrxbbhhyyrtmsftofdp.supabase.co/storage/v1/render/image/public/assets/players/call-of-duty-academy/ruper.webp?width=500&height=667&quality=75",
+      "page": "https://www.gentlemates.com/esports?game=call-of-duty-academy",
+      "had_photo": false,
+      "downloaded": true
     },
     {
       "id": "ruxic",
@@ -227,7 +306,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "safiaa",
@@ -236,7 +315,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "scroll",
@@ -245,7 +324,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "sky",
@@ -254,7 +333,7 @@
       "page": "https://www.gentlemates.com/esports?game=fortnite",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "wawa",
@@ -263,7 +342,7 @@
       "page": "https://www.gentlemates.com/esports?game=fighting-games",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     },
     {
       "id": "wens",
@@ -272,7 +351,7 @@
       "page": "https://www.gentlemates.com/esports?game=valorant-game-changers",
       "had_photo": true,
       "downloaded": false,
-      "skipped": "hors --only"
+      "skipped": "photo déjà présente (conservée)"
     }
   ],
   "doubtful": [],
