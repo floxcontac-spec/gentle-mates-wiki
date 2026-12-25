@@ -1513,7 +1513,7 @@
           "t": "S-Tier",
           "c": "Call of Duty League 2027: Kickoff Classic",
           "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1",
-          "pl": "",
+          "pl": "flag",
           "pr": "",
           "s": "1 : 4",
           "o": "FaZe Vegas",
@@ -1526,8 +1526,8 @@
             "pool": "20000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Drazah/Results",
-          "ret": "2026-12-24",
+          "src": "https://liquipedia.net/callofduty/Paris_Gentle_Mates/Results",
+          "ret": "2026-12-25",
           "ids": ["04", "joedeceives", "abuzah", "drazah"]
         },
         {
