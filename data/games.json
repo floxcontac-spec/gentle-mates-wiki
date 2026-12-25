@@ -22569,6 +22569,52 @@
           "ids": ["atow", "vatira", "zen"]
         },
         {
+          "d": "2026-09-18",
+          "p": "1er",
+          "t": "S-Tier",
+          "c": "RLCS 2026 - 1v1 World Championship",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/1v1",
+          "pl": "",
+          "pr": "$50,000",
+          "s": "4 : 2",
+          "o": "Saudi Arabia",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "BLAST (Organizer)",
+            "start": "2026-09-16",
+            "end": "2026-09-18",
+            "pool": "85,000",
+            "devise": "USD"
+          },
+          "ids": ["nass"],
+          "src": "https://liquipedia.net/rocketleague/Nass/Results",
+          "ret": "2026-12-25"
+        },
+        {
+          "d": "2026-06-21",
+          "p": "1er",
+          "t": "Qualifier",
+          "c": "RLCS 2026: Europe 1v1 Open",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/1v1/Europe",
+          "pl": "",
+          "pr": "$7,000",
+          "s": "4 : 3",
+          "o": "France",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "BLAST (Organizer)",
+            "start": "2026-06-12",
+            "end": "2026-06-21",
+            "pool": "44,000",
+            "devise": "USD"
+          },
+          "ids": ["nass"],
+          "src": "https://liquipedia.net/rocketleague/Nass/Results",
+          "ret": "2026-12-25"
+        },
+        {
           "d": "2026-04-12",
           "p": "1er",
           "t": "A-Tier",
@@ -22587,8 +22633,9 @@
             "pool": "136,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2026-02-22",
@@ -22609,8 +22656,9 @@
             "pool": "354,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2026-02-01",
@@ -22631,8 +22679,32 @@
             "pool": "136,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
+        },
+        {
+          "d": "2025-12-06",
+          "p": "1er",
+          "t": "Showmatch",
+          "c": "Feer D.O.N.-ATHON 1v1",
+          "u": "https://liquipedia.net/rocketleague/Feer/D.O.N.-ATHON/1v1",
+          "pl": "",
+          "pr": "$1,000",
+          "s": "4 : 2",
+          "o": "Germany",
+          "tm": "Gentle Mates",
+          "raw": "1st",
+          "to": {
+            "org": "Feer",
+            "start": "2025-10-06",
+            "end": "2025-12-06",
+            "pool": "1937.50",
+            "devise": "USD"
+          },
+          "ids": ["nass"],
+          "src": "https://liquipedia.net/rocketleague/Nass/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-11-01",
@@ -22652,8 +22724,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2025-10-19",
@@ -22672,8 +22745,9 @@
             "start": "2025-10-15",
             "end": "2025-10-19"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2024-03-31",
@@ -22694,9 +22768,9 @@
             "pool": "255,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         }
       ],
       "results": [
@@ -22758,8 +22832,9 @@
             "pool": "1,200,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2026-08-15",
@@ -22780,8 +22855,9 @@
             "pool": "1,025,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2026-06-07",
@@ -22802,8 +22878,9 @@
             "pool": "88,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["nass", "oski"]
         },
         {
           "d": "2026-05-24",
@@ -22824,8 +22901,9 @@
             "pool": "904,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2026-04-26",
@@ -22846,8 +22924,9 @@
             "pool": "136,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2026-03-27",
@@ -22868,8 +22947,32 @@
             "pool": "133,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
+        },
+        {
+          "d": "2026-03-06",
+          "p": "2e",
+          "t": "C-Tier",
+          "c": "Feer Frenzy",
+          "u": "https://liquipedia.net/rocketleague/Feer/Feer_Frenzy",
+          "pl": "",
+          "pr": "$400",
+          "s": "3 : 4",
+          "o": "Saudi Arabia",
+          "tm": "Gentle Mates",
+          "raw": "2nd",
+          "to": {
+            "org": "Feer",
+            "start": "2026-03-05",
+            "end": "2026-03-06",
+            "pool": "1500",
+            "devise": "USD"
+          },
+          "ids": ["nass"],
+          "src": "https://liquipedia.net/rocketleague/Nass/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-01-18",
@@ -22890,8 +22993,9 @@
             "pool": "136,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
         },
         {
           "d": "2025-12-05",
@@ -22912,8 +23016,54 @@
             "pool": "133,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Oski/Results",
+          "ret": "2026-12-25",
+          "ids": ["archie", "nass", "oski"]
+        },
+        {
+          "d": "2025-08-31",
+          "p": "5e",
+          "t": "Showmatch",
+          "c": "JohnnyBoi_i Showmatch: 2v2 Mix-ups: France",
+          "u": "https://liquipedia.net/rocketleague/JohnnyBoi_i/Showmatch/2v2_Mix-ups:_France/2",
+          "pl": "",
+          "pr": "",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates Alpine",
+          "raw": "5th",
+          "to": {
+            "org": "JohnnyBoi_i",
+            "end": "2025-08-31",
+            "pool": "675",
+            "devise": "USD"
+          },
+          "ids": ["juicy"],
+          "src": "https://liquipedia.net/rocketleague/Juicy_(French_Player)/Results",
+          "ret": "2026-12-25"
+        },
+        {
+          "d": "2025-08-31",
+          "p": "7e - 8e",
+          "t": "B-Tier",
+          "c": "Champions Road 2025 - 1v1 Open: EU",
+          "u": "https://liquipedia.net/rocketleague/Champions_Road/2025/1v1_Open/Europe",
+          "pl": "",
+          "pr": "$600",
+          "s": "0 : 3",
+          "o": "Germany",
+          "tm": "Gentle Mates Alpine",
+          "raw": "7th - 8th",
+          "to": {
+            "org": "Psyonix",
+            "start": "2025-08-29",
+            "end": "2025-08-31",
+            "pool": "18250",
+            "devise": "USD"
+          },
+          "ids": ["yujin"],
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-08-10",
@@ -22934,8 +23084,9 @@
             "pool": "0",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "yujin"]
         },
         {
           "d": "2025-06-28",
@@ -22956,8 +23107,9 @@
             "pool": "351,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "yujin"]
         },
         {
           "d": "2025-06-01",
@@ -22978,8 +23130,9 @@
             "pool": "108,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "yujin"]
         },
         {
           "d": "2025-05-18",
@@ -23000,8 +23153,9 @@
             "pool": "108,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "yujin"]
         },
         {
           "d": "2025-05-04",
@@ -23022,8 +23176,32 @@
             "pool": "106,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Yujin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "yujin"]
+        },
+        {
+          "d": "2025-03-09",
+          "p": "3e - 4e",
+          "t": "A-Tier",
+          "c": "RLCS 2025 - Birmingham Major: EU 1v1 Open",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2025/1v1/Birmingham_Major/Europe",
+          "pl": "",
+          "pr": "$5,000",
+          "s": "1 : 4",
+          "o": "Morocco",
+          "tm": "Gentle Mates Alpine",
+          "raw": "3rd - 4th",
+          "to": {
+            "org": "BLAST (Organizer)",
+            "start": "2025-02-28",
+            "end": "2025-03-09",
+            "pool": "100,900",
+            "devise": "USD"
+          },
+          "ids": ["juicy"],
+          "src": "https://liquipedia.net/rocketleague/Juicy_(French_Player)/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-02-21",
@@ -23044,8 +23222,9 @@
             "pool": "108,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Radosin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "radosin"]
         },
         {
           "d": "2025-01-31",
@@ -23066,8 +23245,9 @@
             "pool": "108,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Radosin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "radosin"]
         },
         {
           "d": "2025-01-12",
@@ -23088,8 +23268,31 @@
             "pool": "106,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Radosin/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo", "radosin"]
+        },
+        {
+          "d": "2024-10-28",
+          "p": "9e - 16e",
+          "t": "C-Tier",
+          "c": "Arm The Rebels - 3: Europe",
+          "u": "https://liquipedia.net/rocketleague/Arm_The_Rebels/3/Europe",
+          "pl": "",
+          "pr": "",
+          "s": "2 : 3",
+          "o": "France",
+          "tm": "Gentle Mates Alpine",
+          "raw": "9th - 16th",
+          "to": {
+            "org": "Chalked Cast, Terrance",
+            "end": "2024-10-28",
+            "pool": "1000",
+            "devise": "USD"
+          },
+          "ids": ["juicy"],
+          "src": "https://liquipedia.net/rocketleague/Juicy_(French_Player)/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2024-09-14",
@@ -23110,9 +23313,9 @@
             "pool": "1,165,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-08-24",
@@ -23133,9 +23336,9 @@
             "pool": "600,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-06-23",
@@ -23156,9 +23359,9 @@
             "pool": "255,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-06-14",
@@ -23178,8 +23381,9 @@
             "pool": "850",
             "devise": "GBP"
           },
-          "src": "https://liquipedia.net/rocketleague/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
+          "ret": "2026-12-25",
+          "ids": ["juicy", "seikoo"]
         },
         {
           "d": "2024-06-01",
@@ -23200,9 +23404,9 @@
             "pool": "119,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-05-19",
@@ -23223,9 +23427,9 @@
             "pool": "119,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-05-05",
@@ -23246,9 +23450,9 @@
             "pool": "119,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-03-09",
@@ -23269,9 +23473,9 @@
             "pool": "119,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-02-24",
@@ -23292,9 +23496,9 @@
             "pool": "119,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         },
         {
           "d": "2024-02-11",
@@ -23315,9 +23519,9 @@
             "pool": "119,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/rocketleague/Itachi/Results",
+          "src": "https://liquipedia.net/rocketleague/Seikoo/Results",
           "ret": "2026-12-25",
-          "ids": ["itachi"]
+          "ids": ["itachi", "juicy", "seikoo"]
         }
       ],
       "awards": [
@@ -23326,7 +23530,10 @@
           "t": "S-Tier",
           "c": "RLCS 2026 - Boston Major",
           "a": "Boston Major MVP",
-          "pl": "nass"
+          "pl": "nass",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2026/Boston_Major",
+          "src": "https://liquipedia.net/rocketleague/Nass/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-10-19",
@@ -23340,7 +23547,10 @@
           "t": "Qualifier",
           "c": "Coupe de France Slash 2025 - Online Main Event",
           "a": "Day 5 MVP",
-          "pl": "nass"
+          "pl": "nass",
+          "u": "https://liquipedia.net/rocketleague/Webedia/Coupe_de_France_Slash/2025/Main_Event",
+          "src": "https://liquipedia.net/rocketleague/Nass/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2024-09-09",
@@ -23357,7 +23567,10 @@
           "t": "S-Tier",
           "c": "RLCS 2024 - Major 1: Copenhagen",
           "a": "Major 1 MVP",
-          "pl": "juicy"
+          "pl": "juicy",
+          "u": "https://liquipedia.net/rocketleague/Rocket_League_Championship_Series/2024/Major_1",
+          "src": "https://liquipedia.net/rocketleague/Juicy_(French_Player)/Results",
+          "ret": "2026-12-25"
         }
       ],
       "teams": [

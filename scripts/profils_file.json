@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-25T09:00+01:00",
+  "quand": "2026-12-25T09:16+01:00",
   "jeux": [],
   "restants": [
-    "juicy",
-    "seikoo",
-    "yujin",
-    "radosin",
-    "archie",
-    "nass",
-    "oski",
-    "snaski",
-    "azox",
-    "mout",
     "l3scoco",
     "jedusor",
     "opale",
@@ -98,6 +88,9 @@
     "kamilius",
     "zicssi",
     "gotoone",
-    "zen"
+    "zen",
+    "yujin",
+    "radosin",
+    "mout"
   ]
 }
