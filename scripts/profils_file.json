@@ -1,17 +1,7 @@
 {
-  "quand": "2026-12-25T09:16+01:00",
+  "quand": "2026-12-25T09:26+01:00",
   "jeux": [],
   "restants": [
-    "l3scoco",
-    "jedusor",
-    "opale",
-    "bipo",
-    "apo",
-    "beyaz",
-    "logan",
-    "natank",
-    "takas",
-    "wailers",
     "click",
     "comeback",
     "kamyk",
@@ -91,6 +81,8 @@
     "zen",
     "yujin",
     "radosin",
-    "mout"
+    "mout",
+    "bipo",
+    "beyaz"
   ]
 }

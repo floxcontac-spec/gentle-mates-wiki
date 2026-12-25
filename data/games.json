@@ -23610,8 +23610,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-05-31",
@@ -23632,8 +23633,9 @@
             "pool": "4,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-05-24",
@@ -23654,8 +23656,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-09-21",
@@ -23676,8 +23679,9 @@
             "pool": "30000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-01-19",
@@ -23698,8 +23702,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-06-02",
@@ -23720,8 +23725,9 @@
             "pool": "5,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-05-13",
@@ -23742,8 +23748,9 @@
             "pool": "3,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-04-28",
@@ -23764,8 +23771,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-02-18",
@@ -23808,8 +23816,9 @@
             "pool": "5,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         }
       ],
       "results": [
@@ -23832,8 +23841,9 @@
             "pool": "26,110",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-12-19",
@@ -23876,8 +23886,9 @@
             "pool": "26,110",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-12-13",
@@ -23898,8 +23909,9 @@
             "pool": "311300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-12-13",
@@ -23986,8 +23998,9 @@
             "pool": "311300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-11-29",
@@ -24053,8 +24066,9 @@
           "o": "",
           "tm": "",
           "raw": "88th",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-11-14",
@@ -24075,8 +24089,9 @@
             "pool": "470,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-11-01",
@@ -24097,8 +24112,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-10-04",
@@ -24119,8 +24135,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-09-20",
@@ -24141,8 +24158,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-09-19",
@@ -24163,8 +24181,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-09-05",
@@ -24178,8 +24197,9 @@
           "o": "",
           "tm": "",
           "raw": "9th",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-09-05",
@@ -24200,8 +24220,9 @@
             "pool": "30,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-09-05",
@@ -24222,8 +24243,9 @@
             "pool": "30,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-07-12",
@@ -24244,8 +24266,9 @@
             "pool": "470,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-07-04",
@@ -24266,8 +24289,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-07-04",
@@ -24310,8 +24334,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-06-28",
@@ -24325,8 +24350,9 @@
           "o": "",
           "tm": "",
           "raw": "39th",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Opale/Results",
+          "ret": "2026-12-25",
+          "ids": ["opale"]
         },
         {
           "d": "2026-06-07",
@@ -24347,8 +24373,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-06-06",
@@ -24391,8 +24418,9 @@
             "pool": "11500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Opale/Results",
+          "ret": "2026-12-25",
+          "ids": ["opale"]
         },
         {
           "d": "2026-06-05",
@@ -24413,8 +24441,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-06-04",
@@ -24435,8 +24464,9 @@
             "pool": "1500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-05-31",
@@ -24457,8 +24487,9 @@
             "pool": "4,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-05-31",
@@ -24479,8 +24510,9 @@
             "pool": "4,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Opale/Results",
+          "ret": "2026-12-25",
+          "ids": ["opale"]
         },
         {
           "d": "2026-05-31",
@@ -24523,8 +24555,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-05-24",
@@ -24558,8 +24591,9 @@
             "start": "2026-05-15",
             "end": "2026-05-17"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Opale/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco", "jedusor", "opale"]
         },
         {
           "d": "2026-05-10",
@@ -24602,8 +24636,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-05-10",
@@ -24624,8 +24659,9 @@
             "pool": "30,200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-05-10",
@@ -24646,8 +24682,9 @@
             "pool": "11500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Opale/Results",
+          "ret": "2026-12-25",
+          "ids": ["opale"]
         },
         {
           "d": "2026-04-28",
@@ -24668,8 +24705,9 @@
             "pool": "8950",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-03-15",
@@ -24690,8 +24728,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-03-14",
@@ -24712,8 +24751,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-02-13",
@@ -24734,8 +24774,9 @@
             "pool": "30200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-02-08",
@@ -24756,8 +24797,9 @@
             "pool": "11500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-01-31",
@@ -24778,8 +24820,9 @@
             "pool": "30200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2026-01-18",
@@ -24800,8 +24843,9 @@
             "pool": "11500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2026-01-10",
@@ -24822,8 +24866,9 @@
             "pool": "30200",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-12-13",
@@ -24844,8 +24889,9 @@
             "pool": "311,300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-12-13",
@@ -24885,8 +24931,9 @@
             "org": "Riot Games, ESL FACEIT Group",
             "end": "2025-12-12"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco", "jedusor"]
         },
         {
           "d": "2025-12-12",
@@ -24907,8 +24954,9 @@
             "pool": "311,300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-11-14",
@@ -24929,8 +24977,9 @@
             "pool": "470000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-11-02",
@@ -24951,8 +25000,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-11-02",
@@ -24966,8 +25016,9 @@
           "o": "",
           "tm": "",
           "raw": "34th",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-11-02",
@@ -25025,8 +25076,9 @@
             "pool": "30000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-10-04",
@@ -25047,8 +25099,9 @@
             "pool": "30000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-10-03",
@@ -25084,8 +25137,9 @@
           "o": "",
           "tm": "",
           "raw": "23rd",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-09-21",
@@ -25143,8 +25197,9 @@
             "pool": "30000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-08-29",
@@ -25165,8 +25220,9 @@
             "pool": "30000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-08-12",
@@ -25209,8 +25265,9 @@
             "pool": "470000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-06-28",
@@ -25231,8 +25288,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-06-28",
@@ -25253,8 +25311,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-06-22",
@@ -25275,8 +25334,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-06-21",
@@ -25297,8 +25357,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-06-21",
@@ -25341,8 +25402,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-05-25",
@@ -25363,8 +25425,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-05-24",
@@ -25407,8 +25470,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-04-26",
@@ -25429,8 +25493,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-04-26",
@@ -25473,8 +25538,9 @@
             "pool": "470000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-03-15",
@@ -25495,8 +25561,9 @@
             "pool": "470000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-03-02",
@@ -25517,8 +25584,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-03-01",
@@ -25539,8 +25607,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-02-28",
@@ -25605,8 +25674,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2025-02-15",
@@ -25627,8 +25697,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Jedusor/Results",
+          "ret": "2026-12-25",
+          "ids": ["jedusor"]
         },
         {
           "d": "2025-01-17",
@@ -25686,8 +25757,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-11-02",
@@ -25730,8 +25802,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-10-18",
@@ -25816,8 +25889,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-09-19",
@@ -25838,8 +25912,9 @@
             "pool": "200,000",
             "devise": "CNY"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-08-25",
@@ -25860,8 +25935,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-08-25",
@@ -25926,8 +26002,9 @@
             "pool": "46000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-06-23",
@@ -25970,8 +26047,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-06-09",
@@ -26014,8 +26092,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-06-02",
@@ -26058,8 +26137,9 @@
             "pool": "200,000",
             "devise": "CNY"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-05-25",
@@ -26102,8 +26182,9 @@
             "pool": "11,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-05-13",
@@ -26183,8 +26264,9 @@
             "pool": "3,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-04-02",
@@ -26227,8 +26309,9 @@
             "pool": "1500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-02-25",
@@ -26271,8 +26354,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-02-09",
@@ -26315,8 +26399,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-01-28",
@@ -26359,8 +26444,9 @@
             "pool": "5,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-01-13",
@@ -26381,8 +26467,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2024-01-12",
@@ -26488,8 +26575,9 @@
             "pool": "304,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2023-10-22",
@@ -26510,8 +26598,9 @@
             "pool": "71650",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2023-10-16",
@@ -26532,8 +26621,9 @@
             "pool": "10,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2023-10-08",
@@ -26554,8 +26644,9 @@
             "pool": "11,450",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/L3SCoco/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco"]
         },
         {
           "d": "2023-10-06",
@@ -26591,8 +26682,9 @@
           "o": "Bad Beat",
           "tm": "",
           "raw": "1st - 4th",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/tft/Opale/Results",
+          "ret": "2026-12-25",
+          "ids": ["l3scoco", "jedusor", "opale"]
         },
         {
           "d": "",
@@ -26691,8 +26783,9 @@
             "pool": "100,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "ret": "2026-12-25",
+          "ids": ["beyaz", "logan", "natank", "takas", "wailers"]
         },
         {
           "d": "2023-06-10",
@@ -26713,8 +26806,9 @@
             "pool": "22,500",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "ret": "2026-12-25",
+          "ids": ["apo", "beyaz", "logan", "natank", "takas", "wailers"]
         },
         {
           "d": "2023-03-12",
@@ -26752,8 +26846,9 @@
           "o": "Eintracht Frankfurt",
           "tm": "",
           "raw": "13th - 16th",
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25",
+          "ids": ["bipo"]
         },
         {
           "d": "2026-07-09",
@@ -26774,8 +26869,9 @@
             "pool": "2,000,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25",
+          "ids": ["bipo"]
         },
         {
           "d": "2026-05-23",
@@ -26788,7 +26884,10 @@
           "s": "3 : 0",
           "o": "FUT",
           "tm": "",
-          "raw": "1st - 2nd"
+          "raw": "1st - 2nd",
+          "ids": ["bipo"],
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-05-10",
@@ -26801,7 +26900,10 @@
           "s": "0 : 2",
           "o": "EF",
           "tm": "",
-          "raw": "5th - 6th"
+          "raw": "5th - 6th",
+          "ids": ["bipo"],
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-03-08",
@@ -26814,7 +26916,10 @@
           "s": "1 : 2",
           "o": "AG",
           "tm": "",
-          "raw": "7th - 8th"
+          "raw": "7th - 8th",
+          "ids": ["bipo"],
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-02-14",
@@ -26833,8 +26938,9 @@
             "start": "2026-01-20",
             "end": "2026-02-15"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25",
+          "ids": ["bipo"]
         },
         {
           "d": "2025-12-08",
@@ -26848,8 +26954,9 @@
           "o": "Natus Vincere",
           "tm": "",
           "raw": "9th - 16th",
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25",
+          "ids": ["bipo"]
         },
         {
           "d": "2025-12-05",
@@ -26870,8 +26977,9 @@
             "pool": "6,800",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25",
+          "ids": ["bipo"]
         },
         {
           "d": "2025-11-22",
@@ -26892,8 +27000,9 @@
             "pool": "35000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Bipo/Results",
+          "ret": "2026-12-25",
+          "ids": ["bipo"]
         },
         {
           "d": "2025-08-31",
@@ -26984,8 +27093,9 @@
             "pool": "250,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "ret": "2026-12-25",
+          "ids": ["beyaz", "natank", "takas", "wailers"]
         },
         {
           "d": "2024-05-12",
@@ -27004,8 +27114,9 @@
             "start": "2024-04-03",
             "end": "2024-05-12"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "ret": "2026-12-25",
+          "ids": ["beyaz", "logan", "natank", "takas", "wailers"]
         },
         {
           "d": "2024-03-01",
@@ -27024,8 +27135,9 @@
             "start": "2024-02-20",
             "end": "2024-03-01"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wailers/Results",
+          "ret": "2026-12-25",
+          "ids": ["beyaz", "logan", "natank", "takas", "wailers"]
         }
       ],
       "awards": [],
