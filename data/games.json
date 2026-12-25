@@ -26899,9 +26899,9 @@
             "pool": "90000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates/Results",
-          "ret": "2026-12-24",
-          "ids": ["alfajer", "kozzy", "ruxic", "magnum"]
+          "src": "https://liquipedia.net/valorant/Boaster/Results",
+          "ret": "2026-12-25",
+          "ids": ["alfajer", "kozzy", "ruxic", "magnum", "boaster"]
         },
         {
           "d": "2025-06-29",
@@ -27378,9 +27378,9 @@
             "pool": "33,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "src": "https://liquipedia.net/valorant/Tokameite/Results",
           "ret": "2026-12-25",
-          "ids": ["berryx", "marti", "nami", "wens"]
+          "ids": ["berryx", "marti", "nami", "wens", "tokameite"]
         }
       ],
       "results": [
@@ -27443,9 +27443,9 @@
             "pool": "500,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "src": "https://liquipedia.net/valorant/Safiaa/Results",
           "ret": "2026-12-25",
-          "ids": ["berryx", "marti", "nami", "wens"]
+          "ids": ["berryx", "marti", "nami", "wens", "safiaa"]
         },
         {
           "d": "2026-08-30",
@@ -27466,9 +27466,9 @@
             "pool": "35000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "src": "https://liquipedia.net/valorant/Tokameite/Results",
           "ret": "2026-12-25",
-          "ids": ["berryx", "marti", "nami", "wens"]
+          "ids": ["berryx", "marti", "nami", "wens", "tokameite"]
         },
         {
           "d": "2026-05-24",
@@ -27489,9 +27489,9 @@
             "pool": "33000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "src": "https://liquipedia.net/valorant/Tokameite/Results",
           "ret": "2026-12-25",
-          "ids": ["berryx", "marti", "nami", "wens"]
+          "ids": ["berryx", "marti", "nami", "wens", "tokameite"]
         }
       ],
       "awards": [],
@@ -27590,6 +27590,28 @@
           "o": "",
           "tm": "",
           "raw": "1st"
+        },
+        {
+          "d": "2025-12-08",
+          "p": "1er",
+          "t": "C-Tier",
+          "c": "Champion's Arena #2",
+          "u": "https://liquipedia.net/callofduty/Champion%27s_Arena/2",
+          "pl": "",
+          "pr": "$3,882",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates/Warzone",
+          "raw": "1st",
+          "to": {
+            "org": "CHOWH1",
+            "end": "2025-12-08",
+            "pool": "4,000",
+            "devise": "EUR"
+          },
+          "ids": ["enkeo"],
+          "src": "https://liquipedia.net/callofduty/Enkeo/Results",
+          "ret": "2026-12-25"
         }
       ],
       "results": [
@@ -27605,6 +27627,28 @@
           "o": "",
           "tm": "",
           "raw": "2nd"
+        },
+        {
+          "d": "2026-08-08",
+          "p": "5e - 8e",
+          "t": "S-Tier",
+          "c": "Esports World Cup 2026 - BO7",
+          "u": "https://liquipedia.net/callofduty/Esports_World_Cup/2026/BO7",
+          "pl": "",
+          "pr": "$75,000",
+          "s": "3 : 4",
+          "o": "Team Falcons",
+          "tm": "Gentle Mates",
+          "raw": "5th - 8th",
+          "to": {
+            "org": "ESL FACEIT Group",
+            "start": "2026-08-05",
+            "end": "2026-08-09",
+            "pool": "1800000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-08-02",
@@ -27625,8 +27669,9 @@
             "pool": "1000000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/HalloW/Results",
+          "ret": "2026-12-25",
+          "ids": ["enkeo", "gromalok", "hallow"]
         },
         {
           "d": "2026-06-09",
@@ -27659,8 +27704,31 @@
             "pool": "100,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/HalloW/Results",
+          "ret": "2026-12-25",
+          "ids": ["enkeo", "gromalok", "hallow"]
+        },
+        {
+          "d": "2026-04-19",
+          "p": "2e",
+          "t": "C-Tier",
+          "c": "Champion's Arena #3",
+          "u": "https://liquipedia.net/callofduty/Champion%27s_Arena/3",
+          "pl": "",
+          "pr": "",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates/Warzone",
+          "raw": "2nd",
+          "to": {
+            "org": "CHOWH1",
+            "end": "2026-04-19",
+            "pool": "5,000",
+            "devise": "EUR"
+          },
+          "ids": ["enkeo"],
+          "src": "https://liquipedia.net/callofduty/Enkeo/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2026-03-29",
@@ -27679,8 +27747,9 @@
             "pool": "100,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/HalloW/Results",
+          "ret": "2026-12-25",
+          "ids": ["enkeo", "gromalok", "hallow"]
         },
         {
           "d": "2026-03-18",
@@ -27694,6 +27763,29 @@
           "o": "",
           "tm": "",
           "raw": "2nd"
+        },
+        {
+          "d": "2026-02-19",
+          "p": "39e",
+          "t": "B-Tier",
+          "c": "Warzone Total Frenzy - Chaos Reigns",
+          "u": "https://liquipedia.net/callofduty/Warzone_Total_Frenzy/Chaos_Reigns",
+          "pl": "",
+          "pr": "$250",
+          "s": "",
+          "o": "-",
+          "tm": "Gentle Mates/Warzone",
+          "raw": "39th",
+          "to": {
+            "org": "Warzone Total Frenzy",
+            "start": "2026-02-18",
+            "end": "2026-02-19",
+            "pool": "26,000",
+            "devise": "USD"
+          },
+          "ids": ["enkeo"],
+          "src": "https://liquipedia.net/callofduty/Enkeo/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-10-01",
@@ -27727,8 +27819,31 @@
             "pool": "1000000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/HalloW/Results",
+          "ret": "2026-12-25",
+          "ids": ["enkeo", "gromalok", "hallow"]
+        },
+        {
+          "d": "2025-07-27",
+          "p": "9e - 12e",
+          "t": "S-Tier",
+          "c": "Esports World Cup 2025 - BO6",
+          "u": "https://liquipedia.net/callofduty/Esports_World_Cup/2025/BO6",
+          "pl": "",
+          "pr": "$40,000",
+          "s": "1/2",
+          "o": "Grp S.",
+          "tm": "Gentle Mates",
+          "raw": "9th - 12th",
+          "to": {
+            "org": "ESL",
+            "start": "2025-07-24",
+            "end": "2025-07-27",
+            "pool": "1800000",
+            "devise": "USD"
+          },
+          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Results",
+          "ret": "2026-12-25"
         },
         {
           "d": "2025-06-08",
@@ -27747,8 +27862,9 @@
             "start": "2025-05-31",
             "end": "2025-06-08"
           },
-          "src": "https://liquipedia.net/callofduty/Gentle_Mates/Warzone/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/callofduty/HalloW/Results",
+          "ret": "2026-12-25",
+          "ids": ["enkeo", "gromalok", "hallow"]
         }
       ],
       "awards": [],
