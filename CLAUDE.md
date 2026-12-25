@@ -1,59 +1,163 @@
-# Journal des modifications
+# CLAUDE.md — Gentle Mates Wiki (projet de fans)
 
-Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
+Site statique (HTML/CSS/JS sans build) : **le contenu est dans `data/*.json`, l'apparence dans `css/` et `js/`, les images dans `images/`.**
+Une mise à jour de contenu ne touche QUE `data/` (et ajoute éventuellement un fichier dans `images/`).
 
-## État actuel
-- Les fichiers des entrées ci-dessous ont été remis à l'utilisateur, qui les ajoute lui-même sur GitHub : vérifier dans le dépôt qu'ils y sont.
-- `palmares-auto.yml` et `profils-maj.yml` n'ont **pas encore été testés sur le vrai Liquipedia** (tests unitaires et simulations seulement). Commencer par un essai à blanc.
-- Hypothèse à vérifier : les joueurs sont lus dans une colonne « Player » des pages de résultats (Fortnite notamment) ou sur la page du tournoi.
-- Les publications automatiques des workflows ne sont pas inscrites dans ce journal : les voir dans l'historique Git.
+## Règles d'or
+1. **Mise à jour de contenu = éditer uniquement `data/*.json`.** Ne jamais modifier `index.html`, `css/`, `js/`, `scripts/`, `.github/` pour une simple mise à jour.
+2. **Ne jamais supprimer, renommer, écraser ni ré-encoder un fichier de `images/`.** Pour changer une photo : ajouter un nouveau fichier et changer le chemin dans le JSON.
+3. **Jamais de Base64 / `data:` dans les JSON** : uniquement des chemins (`images/...`). Le validateur le refuse.
+4. **Modifier le minimum** : ne réécrire que les lignes concernées (le JSON est formaté une fiche par bloc, les tableaux courts sur une ligne : conserver ce format, indentation de 2 espaces, UTF-8, pas de virgule finale).
+5. **Après CHAQUE modification de données : `python3 scripts/validate.py`** (doit afficher `OK`). Corriger toute `ERREUR` avant de commit.
+6. Ne rien inventer : dates, placements, gains viennent d'une source (Liquipedia, communiqué officiel). Date inconnue → laisser `""` (le site affiche « Non renseignée »). Dates au format `AAAA-MM-JJ`.
+7. Ne pas toucher aux clés `auto` (matchs) ni aux fichiers `photo-*.json` à la main : ils sont gérés par les automatisations.
 
-## Modifications
+## Journal des modifications et passation (OBLIGATOIRE)
+**Avant de travailler** : lire `JOURNAL.md` (état du projet et dernières modifications).
+**Après CHAQUE modification** (données, code, style, images, workflows, documentation), dans le même travail :
+1. Ajouter une entrée dans `JOURNAL.md`, en tête de la liste (la plus récente d'abord) :
+```
+### AAAA-MM-JJ HH:MM — Sujet court
+- Auteur : nom de l'IA ou de la personne
+- Modification : ce qui a changé et pourquoi (une ou plusieurs phrases)
+- Fichiers : chemins touchés
+- Vérification : ce qui a été testé, et ce qui ne l'a pas été
+```
+2. Heure de Paris, lue sur l'horloge (`TZ=Europe/Paris date '+%F %H:%M'`), jamais inventée.
+3. Ne jamais effacer ni réécrire une ancienne entrée : une correction est une nouvelle entrée.
+4. Mettre à jour la section « État actuel » de `JOURNAL.md` si elle change.
 
-### 2026-12-25 01:00 — Page Call of Duty Academy du site officiel
-- Auteur : Claude
-- Modification : ajout de `call-of-duty-academy` aux pages de gentlemates.com lues par le script des photos officielles (page signalée par l'utilisateur).
-- Fichiers : `scripts/fetch_official_photos.py`
-- Vérification : tests unitaires ; page officielle non ouverte.
+L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même : lui fournir les fichiers un par un, avec leur emplacement, **`JOURNAL.md` compris**.
 
-### 2026-12-24 23:13 — Ajout du jeu Call of Duty Academy
-- Auteur : Claude
-- Modification : nouveau jeu avec Gentle Green et Gentle Pink (8 joueurs, 2 coachs ; Diamondcon et Denza réutilisés), logos, un bloc par équipe, résultats dont ceux d'avant l'annonce, adaptation des mises à jour automatiques. Retiré de leurs fiches : les équipes provisoires listées comme « autres équipes ».
-- Fichiers : `data/games.json`, `data/persons.json`, `data/logos.json`, `images/other/gentle-green.webp`, `images/other/gentle-pink.webp`, `js/games.js`, `js/players.js`, `scripts/liquipedia.py`, `scripts/import_liquipedia.py`, `scripts/palmares_auto.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`, six workflows, `CLAUDE.md`
-- Vérification : 90 tests, validation, page affichée dans un navigateur. Pages Liquipedia non lues directement (bloquées) : données issues d'extraits de recherche. Manquent : noms réels de Flames, Gwinn, Xotic ; Cups 3 et 4 de Pink. Exclu : « U18 Season 9 Kickoff » (à confirmer).
+## Call of Duty Academy (`call-of-duty-academy`)
+- Deux équipes à ne jamais mélanger : `Gentle Green` et `Gentle Pink` (champ `tm` des résultats, colonne équipe de `hist`), chacune avec son coach. Logos : `images/other/gentle-*.webp`.
+- Avant l'annonce du 25/11/2026, elles jouaient sous un nom provisoire (`OrglessWIN`, `FriesInTheBag`) : ces résultats appartiennent à Gentle Mates (`"avant": true`). Ce n'était **pas** un rachat de roster.
+- Les fiches gardent un lien Liquipedia nommé « Call of Duty » ; le code répartit selon l'équipe (`liquipedia.academy_team`, à compléter si les effectifs changent).
+- Ne pas lancer `update-roster.yml` sur ce jeu : il ne gère pas deux équipes.
 
-### 2026-12-24 13:12 — Correction de KeyError « career »
-- Auteur : Claude
-- Modification : la correction d'une distinction présente dans `games.json` visait la liste `career` de la fiche (plantage si la fiche n'en a pas, mauvaise ligne sinon). Elle vise maintenant `games.json`. Une erreur sur une fiche n'arrête plus les autres. Les publications faites avant ce correctif restent à vérifier (lignes `career` hors distinctions contenant un champ `a`, ou liens et niveau inattendus).
-- Fichiers : `scripts/import_liquipedia.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`
-- Vérification : test reproduisant le cas ; pas testé sur GitHub.
+## Règles permanentes du site (`scripts/regles.py`)
+- **Call of Duty : rien d'avant le 04/12/2024** venant des Los Angeles Guerrillas ou attribué à Gentle Mates (palmarès, roster, passages, lignes Guerrillas des fiches). Exception en attente de confirmation : l'équipe « Gentle Mates » de juillet-août 2024.
+- `brawks`, `gotaga`, `squeezie` sont les cofondateurs (`staff`), jamais des joueurs Rocket League.
+- La règle s'applique à chaque `lib.save` et à chaque import Liquipedia. Après la fusion d'une ancienne Pull Request ou une édition à la main, lancer le workflow `regles.yml`. Ne jamais réintroduire ces données.
 
-### 2026-12-24 13:09 — Résumé GitHub trop volumineux
-- Auteur : Claude
-- Modification : erreur « GITHUB_STEP_SUMMARY upload aborted » (1498 Ko). Résumé limité à 900 Ko, texte de Pull Request à 60 000 caractères ; la mise à jour des fiches s'arrête à 600 Ko de résumé et lance elle-même une nouvelle exécution pour la suite. « continuer » accepte aussi de seuls cas douteux en attente. La cause exacte de l'exécution en échec n'est pas confirmée (journal non fourni).
-- Fichiers : `scripts/import_liquipedia.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`, `.github/workflows/profils-maj.yml`
-- Vérification : tests unitaires ; pas testé sur GitHub.
+## Architecture
+```
+index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier
+css/                  base, layout, players, pages, home (chargés dans cet ordre : la cascade en dépend)
+js/boot.js            charge data/*.json puis js/*.js dans l'ordre (liste SCRIPTS)
+js/*.js               code d'affichage (routeur par hash #accueil, #jeux/valorant, #joueur/zen…)
+data/                 TOUT le contenu (voir ci-dessous)
+images/players/       <id>.webp, une photo par personne (id = clé dans persons.json)
+images/logos/games/   <slug-du-jeu>.png      images/logos/sponsors/<slug>.webp
+images/other/         logo, picto, filigrane CoD, calques de la une (hero-L/C/R.webp)
+images/people/        <id>.jpg facultatif : portraits des dirigeants (clé de data/club.json > directors)
+scripts/              validate.py, fetch_photos.py, fetch_matches.py, fetch_feeds.py, optimize_images.py, tests/
+.github/workflows/    validate, fetch-matches, fetch-photos, fetch-feeds, deploy
+```
+Test local : `python3 -m http.server` puis http://localhost:8000 (ouvrir le fichier en `file://` ne marche pas : `fetch` est bloqué).
 
-### 2026-12-24 02:50 — Journal des modifications
-- Auteur : Claude
-- Modification : création de ce journal et ajout dans `CLAUDE.md` de l'obligation de le tenir, pour qu'une autre IA puisse prendre le relais.
-- Fichiers : `JOURNAL.md` (nouveau), `CLAUDE.md`
-- Vérification : relecture ; aucun code modifié.
+## Fichiers de données
+| Fichier | Contenu |
+|---|---|
+| `persons.json` | 137 fiches, objet `{id: fiche}` |
+| `games.json` | `games` (liste des jeux), `data` (rosters/palmarès par jeu), `notes`, sous-jeux « Fighting Games » |
+| `matches.json` | `manual` (à la main) et `auto` (automatique) |
+| `news.json`, `videos.json`, `media.json` | tableaux (vides au départ) |
+| `club.json` | `sources` (références numérotées), `sources_extra`, `directors` (dirigeants) |
+| `sponsors.json` | `now` et `old` (tableaux de sponsors) |
+| `timeline.json` | chronologie `[date, titre, texte]` |
+| `logos.json` | chemins des logos jeux/sponsors, listes `invert`/`invert2` (logos à inverser en CSS) |
+| `site.json` | navigation, URL de don, chaîne YouTube, joueur « featured », chemins des images fixes, une de l'accueil |
+| `flags.json` | drapeaux SVG par pays et traduction française du pays |
+| `sources.json` | configuration des automatisations (jamais publié) |
+| `photo-candidates.json`, `photo-credits.json` | gérés par `fetch_photos.py` (jamais publiés) |
 
-### 2026-12-24 02:27 — Choix des jeux
-- Auteur : Claude
-- Modification : champ « jeux » (séparés par des virgules, vide = tous) pour les deux mises à jour automatiques.
-- Fichiers : `scripts/palmares_auto.py`, `scripts/profils_maj.py`, `scripts/tests/test_profils_maj.py`, `.github/workflows/palmares-auto.yml`, `.github/workflows/profils-maj.yml`
-- Vérification : 87 tests réussis, simulation avec de fausses pages.
+### persons.json — une fiche
+```json
+"zen": {
+  "id": "zen",                  // = la clé ; [a-z0-9-], jamais modifié après création
+  "pseudo": "ZEN", "real": "Prénom Nom ou \"\"", "nat": "France",   // nat = clé de flags.json (anglais : France, Germany…)
+  "type": "player",             // player | coach | staff
+  "status": "Actuel",           // Actuel | Ancien   (seules valeurs valides)
+  "join": "2024-03-22",         // date d'arrivée (AAAA-MM-JJ ou "")
+  "games": ["VALORANT"],        // NOMS affichés des jeux (pas les slugs), identiques à games.json > games[i][1]
+  "role": "Joueur",             // Joueur | Head Coach | Coach | Assistant Coach | Manager | Analyste | …
+  "hist": [ ["VALORANT","","Joueur","","2024-03-22","","current",""] ],
+  "lq": [ ["VALORANT","https://liquipedia.net/valorant/ZEN"] ],     // [jeu, URL Liquipedia]
+  "bio": "", "stats": [], "photo": "images/players/zen.webp", "num": ""   // num = numéro de maillot ("" si inconnu)
+}
+```
+`hist` = une ligne par passage, **8 colonnes** : `[jeu, équipe, rôle, précision, début, fin, état, équipe suivante]`
+- jeu : nom affiché ; équipe : sous-équipe (`""` ou ex. `Paris Gentle Mates`) ; rôle : `Joueur` ou titre de coach/staff ;
+- précision : `""`, `Loan`, `Substitute`, `Inactive`, `RFA`… ; début/fin : `AAAA-MM-JJ` (fin = `""` si toujours là) ;
+- état : **`current` | `former` | `inactive`** ; équipe suivante : où la personne est partie (`""` si inconnu).
 
-### 2026-12-24 02:21 — Mise à jour complète des fiches
-- Auteur : Claude
-- Modification : passage sur toutes les fiches depuis Liquipedia, lancement immédiat ou à une heure choisie, traitement par lots, biographie rédigée à partir des données, cas douteux en Pull Request. Le script a été retouché à l’entrée suivante (choix des jeux).
-- Fichiers : `scripts/profils_maj.py`, `scripts/profils_file.json`, `scripts/tests/test_profils_maj.py`, `.github/workflows/profils-maj.yml`, `CLAUDE.md`
-- Vérification : tests et simulation sur les 155 fiches avec de fausses pages.
+### games.json > data[slug] — un jeu
+Slugs : `valorant, valorant-game-changers, rocket-league, fortnite, call-of-duty, call-of-duty-warzone, teamfight-tactics, fighting-games, age-of-empires-iv, counter-strike, league-of-legends` (2XKO est un alias de `fighting-games`, ne pas dupliquer).
+Listes d'**ids de personnes** : `players` (roster actuel), `coaches`, `staff`, `former` (anciens), `inactive` (garder `[]` : fusionné dans `former`).
+`titles` (victoires) et `results` (autres résultats) : `{d: date, p: placement affiché ("1er","2e"), t: tier ("S-Tier","Qualifier"…), c: compétition, u: lien Liquipedia, pl: joueurs, pr: dotation, s: score final, o: adversaire final, tm: équipe, raw: "1st", loc: lieu, mt: parcours [..]}`.
+`awards` : `{d, t, c, a: distinction, pl}`. `teams` : `[{name, win: gains, created, disb: date de dissolution}]`. `src` : `[[libellé, url]]`.
+Un titre = entrée dans `titles` ; un résultat non gagnant = entrée dans `results`. Copier la forme d'une entrée existante du même jeu.
 
-### 2026-12-24 02:09 — Palmarès automatique quotidien
-- Auteur : Claude
-- Modification : mise à jour chaque jour à 3 h 17 ou à la main, date de départ réglable, publication directe sauf cas douteux (Pull Request), ajout des joueurs des tournois.
-- Fichiers : `scripts/palmares_auto.py`, `scripts/import_liquipedia.py`, `scripts/liquipedia.py`, `data/sources.json`, `scripts/tests/test_palmares_auto.py`, `.github/workflows/palmares-auto.yml`, `CLAUDE.md`
-- Vérification : tests et simulation avec de fausses pages.
+### matches.json
+`manual`: `{"game":"VALORANT","slug":"valorant","teams":["Gentle Mates","Adversaire"],"start":"2026-11-05T18:00:00+01:00","comp":"VCT …","url":"https://…"}`
+`auto` : mêmes champs + `id` (`pandascore:123`) et `source` — rempli uniquement par `fetch_matches.py`.
+`start` = ISO 8601 **avec fuseau**. Le site n'affiche que les matchs futurs (7 jours sur l'accueil).
+
+### news.json / videos.json / media.json
+news : `{"title","date":"2026-12-01","url","img":"images/other/xxx.webp","tag"}` — vidéos : `{"id":"<id YouTube>","title","date"}` — media : `{"src":"images/…","title","kind":"Artwork","added":"AAAA-MM-JJ","credit"}`.
+Les images des actus (`img`) sont des fichiers à ajouter dans `images/other/`. Les photos des joueurs apparaissent automatiquement dans la page Média.
+
+## Recettes
+**Un joueur quitte son équipe** (ex. « passe-le dans les anciens, date de départ »)
+1. `persons.json` : `status` → `"Ancien"` ; dans `hist`, sur la ligne du jeu : col. 6 (fin) = date, col. 7 (état) = `"former"`, col. 8 = équipe suivante si connue.
+2. `games.json` > `data[slug]` : retirer son id de `players` et l'ajouter à `former`.
+3. S'il joue plusieurs jeux, ne traiter que le jeu concerné ; `status` reste `Actuel` tant qu'une ligne `current` existe.
+4. `python3 scripts/validate.py`.
+
+**Ajouter un joueur** (ex. « avec son profil Liquipedia et sa photo »)
+1. Choisir l'id (pseudo en minuscules, `[a-z0-9-]`, unique) ; ajouter la fiche dans `persons.json` en copiant une fiche existante (`status: "Actuel"`, `hist` avec état `current`, `lq` = lien fourni, `photo: ""`).
+2. Ajouter l'id dans `games.json` > `data[slug].players` (ou `coaches` / `staff`).
+3. Photo : si l'utilisateur fournit un fichier → le convertir en WebP (≤ 600 px de large) dans `images/players/<id>.webp` et mettre `"photo": "images/players/<id>.webp"`. Sinon lancer le workflow *Photos des joueurs* (`only_ids: <id>`) ; ne jamais copier une image dont les droits sont inconnus.
+4. `validate.py`.
+
+**Modifier un roster** : déplacer les ids entre `players` / `coaches` / `staff` / `former`, et mettre à jour `hist` de chaque personne (recette ci-dessus). Un id doit exister dans `persons.json`.
+**Ajouter un match** : une entrée dans `matches.json > manual`. **Ajouter un résultat / titre** : une entrée dans `games.json > data[slug].titles|results`, placée comme les autres (le site trie par date).
+**Ajouter une actualité / une vidéo** : une entrée en tête de `news.json` / `videos.json`. **Supprimer une fiche** : retirer l'id de `persons.json` ET de toutes les listes de `games.json` ; garder l'image (ne jamais supprimer d'image).
+**Ajouter un jeu** (rare, touche le code d'affichage) : entrée dans `games.json > games` + `data`, logo `images/logos/games/<slug>.png` + `logos.json > games`.
+
+## Automatisations (GitHub Actions)
+Tout passe par **Pull Request**, sauf `palmares-auto.yml` et `profils-maj.yml`, qui publient directement les nouveautés sûres. Chaque script valide les données avant de publier ou d'ouvrir la PR.
+- `profils-maj.yml` (à la demande, tout de suite ou à une heure choisie) : toutes les fiches depuis Liquipedia ; file dans `scripts/profils_file.json` ; cas douteux en Pull Request.
+- `palmares-auto.yml` (chaque jour à 3 h 17, heure de Paris, ou à la main) : Liquipedia → `games.json` (titres, résultats, joueurs). Les cas douteux (conflit, incertitude, date future) vont dans une Pull Request. `data/sources.json > palmares` : `depuis` (`AAAA-MM-JJ`, vide = tout) et `ignorer` (codes refusés).
+- `fetch-matches.yml` (toutes les 3 h) : PandaScore → `matches.json > auto`. Secret `PANDASCORE_TOKEN` ; `data/sources.json > matches.pandascore` (`enabled`, `team_id` par section).
+- `fetch-photos.yml` (lundi) : Liquipedia (liens `lq`). Variable `LIQUIPEDIA_USER_AGENT` obligatoire. Ne télécharge que les fichiers sous licence libre (`allowed_licenses`) ; les autres vont dans `photo-candidates.json` pour décision humaine (`accept_ids`). Ne remplace jamais une photo existante.
+- `fetch-feeds.yml` (toutes les 6 h) : flux RSS / YouTube déclarés dans `data/sources.json > feeds` (ajout seulement).
+- `validate.yml` : à chaque push / PR (JSON, références, doublons, Base64, poids des images, syntaxe JS, tests). `deploy.yml` : publication du site.
+- **Hébergement : GitHub Pages uniquement** (`deploy.yml`, à chaque fusion sur `main` ou lancé à la main). Settings → Pages → Source : *GitHub Actions*. Aucun autre hébergeur n'est utilisé ; `wrangler.jsonc` et `.assetsignore` ne servent pas.
+- `deploy.yml` ne publie que `index.html`, `css/`, `js/`, `data/` et `images/` (hors fichiers internes) : tout nouveau fichier ou dossier public doit être ajouté à son étape « Préparer le site ».
+Respecter les limites d'API : ne pas augmenter les fréquences ni `--limit` sans raison.
+
+## Formulaires de gestion (onglet Actions)
+| Formulaire | Sert à |
+|---|---|
+| Profil · Informations générales | pseudo, nom, nationalité, naissance, numéro, bio, autres pseudos, lien Liquipedia |
+| Profil · Situation actuelle | rejoindre un jeu, rôle / équipe, inactif, réactivation, départ, catégorie |
+| Profil · Historique des équipes | dates, rôles, anciennes équipes ; saisie manuelle ou Liquipedia |
+| Palmarès · Saisie manuelle | titres, résultats, distinctions (jeu ou profil) |
+| Importer le palmarès et les résultats | Liquipedia : aperçu, sélection, puis Pull Request |
+| Profil · Maintenance | fusion, id, doublons, rosters, champ avancé |
+
+Champs ajoutés pour l'import (tous facultatifs) :
+- `persons[id].career` : palmarès HORS Gentle Mates, forme d'une ligne de `titles`/`results`/`awards` + `k` (liste) et `g` (jeu). Les résultats Gentle Mates vont uniquement dans `games.json`.
+- `persons[id].ext` : équipes autres que Gentle Mates `{g, team, role, start, end}` (`hist` reste réservé à Gentle Mates).
+- `persons[id].sources` : provenance `{champ: {u, ret}}`.
+- lignes de palmarès : `src` (page lue), `ret` (date de lecture), `to` (organisateur, dates, dotation), `ids` (personnes dont la participation est indiquée par Liquipedia).
+
+Liquipedia : passer uniquement par `scripts/liquipedia.py` (API, limites, cache). Jamais de lecture des pages HTML du site.
+
+## Ne pas casser le site
+- Ne pas changer l'ordre de `SCRIPTS` dans `js/boot.js` ni l'ordre des `<link>` CSS.
+- Les statuts, états et formats de date ci-dessus sont lus par le code : une valeur inattendue casse l'affichage.
+- Les noms de jeux dans `persons.games` / `hist[0]` doivent correspondre exactement à `games.json > games[i][1]`.
+- Si une page s'affiche vide : ouvrir la console du navigateur ; l'erreur nomme le fichier JSON fautif.
