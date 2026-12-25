@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-25 20:38 — Validation en échec (tests liés à la fiche Boaster)
+- Auteur : Claude
+- Modification : les tests d'import utilisaient la vraie fiche `boaster` et le vrai palmarès VALORANT ; toute mise à jour de ces données les faisait échouer. Ils créent maintenant leur propre fiche d'essai dans une copie temporaire.
+- Fichiers : `scripts/tests/test_liquipedia_import.py`, `scripts/tests/test_profils_maj.py`
+- Vérification : 90 tests sur les données du zip, avec Boaster mis à jour, puis avec toutes les fiches remplies. Pas vérifié sur les données actuelles du dépôt.
+
 ### 2026-12-25 01:00 — Page Call of Duty Academy du site officiel
 - Auteur : Claude
 - Modification : ajout de `call-of-duty-academy` aux pages de gentlemates.com lues par le script des photos officielles (page signalée par l'utilisateur).
