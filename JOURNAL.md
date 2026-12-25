@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-25 21:45 — Règles Call of Duty (04/12/2024) et cofondateurs
+- Auteur : Claude
+- Modification : demande de l'utilisateur. Suppression des données Call of Duty antérieures au 04/12/2024 liées aux Guerrillas ; brawks, gotaga et squeezie ne sont plus joueurs Rocket League (staff « Cofondateur »). Les données sont nettoyées par le workflow `regles.yml`, à lancer une fois. Conservés : l'équipe « Gentle Mates » 2024 et les passages des joueurs dans d'autres équipes (à confirmer).
+- Fichiers : `scripts/regles.py`, `scripts/lib.py`, `scripts/import_liquipedia.py`, `scripts/tests/test_regles.py`, `.github/workflows/regles.yml`, `CLAUDE.md`
+- Vérification : 93 tests et essai sur une copie des données du zip ; pas encore appliqué au dépôt.
+
 ### 2026-12-25 20:38 — Validation en échec (tests liés à la fiche Boaster)
 - Auteur : Claude
 - Modification : les tests d'import utilisaient la vraie fiche `boaster` et le vrai palmarès VALORANT ; toute mise à jour de ces données les faisait échouer. Ils créent maintenant leur propre fiche d'essai dans une copie temporaire.
