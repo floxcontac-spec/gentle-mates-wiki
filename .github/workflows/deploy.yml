@@ -18,6 +18,12 @@ jobs:
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Préparer les photos de la une
+        run: |
+          pip install "opencv-python-headless>=4.10,<5" "numpy<3" pillow
+          python scripts/hero_images.py
       - name: Préparer le site (uniquement les fichiers publics)
         run: |
           mkdir _site && cp -r index.html css js data images _site/ && touch _site/.nojekyll
