@@ -34,7 +34,8 @@ class ProfilsMaj(unittest.TestCase):
             def wikitexts(s, wiki, titles): return {t: "{{Infobox player\n|id=%s\n}}" % s.pseudo for t in titles}
         old = pm.il.read_page
         P, G = pm.lib.load("persons"), pm.lib.load("games")
-        pid = next(k for k, p in P.items() if "career" not in p and any(l[0] == "VALORANT" for l in p.get("lq", [])))
+        pid = next(k for k, p in P.items() if any(l[0] == "VALORANT" for l in p.get("lq", [])))
+        P[pid].pop("career", None)                       # le cas testé, quel que soit l'état du dépôt
         Faux.pseudo = P[pid]["pseudo"]
         G["data"]["valorant"]["awards"] = [{"d": "2026-01-01", "c": "Cup", "a": "MVP", "pl": P[pid]["pseudo"], "u": ""}]
         aw = {"d": "2026-01-01", "c": "Cup", "a": "MVP", "t": "S-Tier", "u": ""}
