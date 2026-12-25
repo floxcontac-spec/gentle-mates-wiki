@@ -3918,7 +3918,7 @@
     "role": "Joueur",
     "hist": [["Call of Duty", "Paris Gentle Mates", "Joueur", "", "2026-06-03", "", "current", ""]],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/JoeDeceives"]],
-    "bio": "JoeDeceives (Joseph Romero), États-Unis. Date de naissance : 23 septembre 2004. Gentle Mates, Call of Duty (Joueur) : depuis le 3 juin 2026. Autres équipes : Carnage Gaming Academy, LAG Academy, Los Angeles Guerrillas, Los Angeles Thieves, LAT, FC Black, Toronto Ultra, Toronto KOI.",
+    "bio": "JoeDeceives (Joseph Romero), États-Unis. Date de naissance : 23 septembre 2004. Gentle Mates, Call of Duty (Joueur) : depuis le 3 juin 2026. Autres équipes : Carnage Gaming Academy, LAG Academy, Los Angeles Thieves, LAT, FC Black, Toronto Ultra, Toronto KOI.",
     "stats": [],
     "photo": "images/players/joedeceives.webp",
     "num": "10",
@@ -3929,7 +3929,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "243386fc6223"
+        "auto": "18d17912ede7"
       }
     },
     "ext": [
@@ -3948,15 +3948,6 @@
         "role": "",
         "start": "2022-11-10",
         "end": "2023-01-03",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives",
-        "ret": "2026-12-24"
-      },
-      {
-        "g": "Call of Duty",
-        "team": "Los Angeles Guerrillas",
-        "role": "",
-        "start": "2023-01-03",
-        "end": "2023-06-26",
         "src": "https://liquipedia.net/callofduty/JoeDeceives",
         "ret": "2026-12-24"
       },
@@ -4987,142 +4978,6 @@
         "ret": "2026-12-24"
       },
       {
-        "d": "2023-05-26",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2023: Stage 5 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_5/Major",
-        "pl": "",
-        "pr": "",
-        "s": "0 : 3",
-        "o": "New York Subliners",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-05-21",
-        "p": "11e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2023: Stage 5 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_5",
-        "pl": "",
-        "pr": "",
-        "s": "1/4",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "11th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-04-23",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2023: Stage 4 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_4/Major",
-        "pl": "",
-        "pr": "",
-        "s": "2 : 3",
-        "o": "Seattle Surge",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-04-16",
-        "p": "11e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2023: Stage 4 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_4",
-        "pl": "",
-        "pr": "",
-        "s": "0/5",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "11th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-03-10",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2023: Stage 3 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_3/Major",
-        "pl": "",
-        "pr": "",
-        "s": "1 : 3",
-        "o": "Las Vegas Legion",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-03-05",
-        "p": "8e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2023: Stage 3 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_3",
-        "pl": "",
-        "pr": "",
-        "s": "2/3",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-02-04",
-        "p": "7e - 8e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2023: Stage 2 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_2/Major",
-        "pl": "",
-        "pr": "$10,000",
-        "s": "0 : 3",
-        "o": "Boston Breach",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "7th - 8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-01-29",
-        "p": "7e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2023: Stage 2 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_2",
-        "pl": "",
-        "pr": "",
-        "s": "2/3",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "7th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/JoeDeceives/Results",
-        "ret": "2026-12-24"
-      },
-      {
         "d": "2022-12-18",
         "p": "1er",
         "t": "A-Tier",
@@ -5329,7 +5184,7 @@
       ["Call of Duty", "Paris Gentle Mates", "Joueur", "RFA", "2026-08-11", "", "former", ""]
     ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Estreal"]],
-    "bio": "Estreal (Justice McMillan), États-Unis. Date de naissance : 17 décembre 2002. Gentle Mates, Call of Duty (Joueur) : du 28 mai 2026 au 11 août 2026. Gentle Mates, Call of Duty (Joueur). Autres équipes : Unjustified Gaming, Adept Club, Electrify Steel Gaming, Aw0babobs NA, Boys a Liar, Hyped Esports, Decimate Gaming, Los Angeles Guerrillas, Minnesota RØKKR, G2 Minnesota, PAR ( RFA ), M80 Boston.",
+    "bio": "Estreal (Justice McMillan), États-Unis. Date de naissance : 17 décembre 2002. Gentle Mates, Call of Duty (Joueur) : du 28 mai 2026 au 11 août 2026. Gentle Mates, Call of Duty (Joueur). Autres équipes : Unjustified Gaming, Adept Club, Electrify Steel Gaming, Aw0babobs NA, Boys a Liar, Hyped Esports, Decimate Gaming, Minnesota RØKKR, G2 Minnesota, PAR ( RFA ), M80 Boston.",
     "stats": [],
     "photo": "images/players/Estreal.webp",
     "num": "",
@@ -5340,7 +5195,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "0ba7439ae9e4"
+        "auto": "508d9c3ce698"
       }
     },
     "ext": [
@@ -5404,15 +5259,6 @@
         "role": "",
         "start": "2023-03-29",
         "end": "2023-09-01",
-        "src": "https://liquipedia.net/callofduty/Estreal",
-        "ret": "2026-12-24"
-      },
-      {
-        "g": "Call of Duty",
-        "team": "Los Angeles Guerrillas",
-        "role": "",
-        "start": "2023-11-28",
-        "end": "2024-07-23",
         "src": "https://liquipedia.net/callofduty/Estreal",
         "ret": "2026-12-24"
       },
@@ -6048,57 +5894,6 @@
         "ret": "2026-12-24"
       },
       {
-        "d": "2024-07-19",
-        "p": "7e - 8e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Playoffs",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Playoffs",
-        "pl": "",
-        "pr": "$40,000",
-        "s": "0 : 3",
-        "o": "Toronto Ultra",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "7th - 8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-06-30",
-        "p": "3e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 4 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_4/Major",
-        "pl": "",
-        "pr": "$60,000",
-        "s": "0 : 3",
-        "o": "New York Subliners",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "3rd",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-06-24",
-        "p": "9e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 4 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_4",
-        "pl": "",
-        "pr": "",
-        "s": "3/4",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
         "d": "2024-05-29",
         "p": "7e - 8e",
         "t": "B-Tier",
@@ -6116,108 +5911,6 @@
           "pool": "10000",
           "devise": "USD"
         },
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-05-17",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 3 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_3/Major",
-        "pl": "",
-        "pr": "",
-        "s": "1 : 3",
-        "o": "Carolina Royal Ravens",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-05-14",
-        "p": "10e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 3 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_3",
-        "pl": "",
-        "pr": "",
-        "s": "2/5",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "10th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-03-23",
-        "p": "5e - 6e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 2 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_2/Major",
-        "pl": "",
-        "pr": "$15,000",
-        "s": "1 : 3",
-        "o": "Toronto Ultra",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "5th - 6th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-03-19",
-        "p": "12e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 2 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_2",
-        "pl": "",
-        "pr": "",
-        "s": "1/6",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-01-28",
-        "p": "5e - 6e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 1 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_1/Major",
-        "pl": "",
-        "pr": "$15,000",
-        "s": "2 : 3",
-        "o": "Minnesota RØKKR",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "5th - 6th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Estreal/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-01-23",
-        "p": "10e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 1 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_1",
-        "pl": "",
-        "pr": "",
-        "s": "2/5",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "10th",
         "k": "results",
         "g": "Call of Duty",
         "src": "https://liquipedia.net/callofduty/Estreal/Results",
@@ -6796,7 +6489,7 @@
       ["Call of Duty", "Paris Gentle Mates", "Joueur", "RFA", "2026-08-11", "", "former", ""]
     ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Neptune"]],
-    "bio": "Neptune (Travis McCloud), États-Unis. Date de naissance : 9 avril 2002. Gentle Mates, Call of Duty (Joueur) : du 26 novembre 2025 au 3 juin 2026. Gentle Mates, Call of Duty (Joueur) : du 3 juin 2026 au 11 août 2026. Gentle Mates, Call of Duty (Joueur). Autres équipes : FLA, Florida Mutineers, New York Subliners, NYSL, WhateverItTakes, Shady Kings, Los Angeles Guerrillas, LAG Academy, LAG, Millennium 7, Retired, Souls Perception, SGP Midnight, OMiT Brooklyn, Vancouver Surge, PAR, PAR ( RFA ), M80 Boston. Titres enregistrés avec Gentle Mates : 2.",
+    "bio": "Neptune (Travis McCloud), États-Unis. Date de naissance : 9 avril 2002. Gentle Mates, Call of Duty (Joueur) : du 26 novembre 2025 au 3 juin 2026. Gentle Mates, Call of Duty (Joueur) : du 3 juin 2026 au 11 août 2026. Gentle Mates, Call of Duty (Joueur). Autres équipes : FLA, Florida Mutineers, New York Subliners, NYSL, WhateverItTakes, Shady Kings, LAG Academy, LAG, Millennium 7, Retired, Souls Perception, SGP Midnight, OMiT Brooklyn, Vancouver Surge, PAR, PAR ( RFA ), M80 Boston. Titres enregistrés avec Gentle Mates : 2.",
     "stats": [],
     "photo": "images/players/Neptune.webp",
     "num": "",
@@ -6807,7 +6500,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "564f95be6cb0"
+        "auto": "003ddf067800"
       }
     },
     "ext": [
@@ -6880,15 +6573,6 @@
         "role": "",
         "start": "2022-05-24",
         "end": "2022-06-16",
-        "src": "https://liquipedia.net/callofduty/Neptune",
-        "ret": "2026-12-24"
-      },
-      {
-        "g": "Call of Duty",
-        "team": "Los Angeles Guerrillas",
-        "role": "",
-        "start": "2022-06-16",
-        "end": "2023-01-03",
         "src": "https://liquipedia.net/callofduty/Neptune",
         "ret": "2026-12-24"
       },
@@ -7909,57 +7593,6 @@
         "ret": "2026-12-24"
       },
       {
-        "d": "2022-12-16",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2023: Stage 1 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_1/Major",
-        "pl": "",
-        "pr": "",
-        "s": "1 : 3",
-        "o": "Minnesota RØKKR",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Neptune/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2022-12-11",
-        "p": "8e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2023: Stage 1 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_1",
-        "pl": "",
-        "pr": "",
-        "s": "2/2",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Neptune/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2022-07-17",
-        "p": "10e",
-        "t": "S-Tier",
-        "c": "Call of Duty League - 2022 Regular Season",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_3/Regular_Season",
-        "pl": "",
-        "pr": "",
-        "s": "",
-        "o": "-",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "10th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Neptune/Results",
-        "ret": "2026-12-24"
-      },
-      {
         "d": "2022-07-17",
         "p": "8e",
         "t": "S-Tier",
@@ -7971,40 +7604,6 @@
         "o": "-",
         "tm": "New York Subliners",
         "raw": "8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Neptune/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2022-07-15",
-        "p": "7e - 8e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2022: Stage 4 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_3/Stage_4/Major",
-        "pl": "",
-        "pr": "$10,000",
-        "s": "0 : 3",
-        "o": "Atlanta FaZe",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "7th - 8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Neptune/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2022-07-10",
-        "p": "9e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2022: Stage 4 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_3/Stage_4",
-        "pl": "",
-        "pr": "",
-        "s": "2/-/3",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th",
         "k": "results",
         "g": "Call of Duty",
         "src": "https://liquipedia.net/callofduty/Neptune/Results",
@@ -21427,40 +21026,6 @@
           "pool": "100000",
           "devise": "USD"
         },
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Veohz",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-07-19",
-        "p": "7e - 8e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Playoffs",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Playoffs",
-        "pl": "",
-        "pr": "$40,000",
-        "s": "0 : 3",
-        "o": "Toronto Ultra",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "7th - 8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Veohz",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-06-30",
-        "p": "3e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 4 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_4/Major",
-        "pl": "",
-        "pr": "$60,000",
-        "s": "0 : 3",
-        "o": "New York Subliners",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "3rd",
         "k": "results",
         "g": "Call of Duty",
         "src": "https://liquipedia.net/callofduty/Veohz",
@@ -38767,7 +38332,7 @@
       ["Call of Duty Academy", "Gentle Green", "Joueur", "", "2026-11-25", "", "current", ""]
     ],
     "lq": [["Call of Duty", "https://liquipedia.net/callofduty/Diamondcon"]],
-    "bio": "Diamondcon (Conor Johst), Canada. Date de naissance : 16 avril 2000. Gentle Mates, Call of Duty (Joueur) : du 4 juillet 2025 au 25 juillet 2025. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026. Autres équipes : Reign NA, Elite and Helix, Forfeit Gaming, Mount Olympus Gaming, Sixth Gear, Triumph, Subliners Academy, New York Subliners, NYSL, Team Canada, Team WaR, 705 Esports, LAG Academy, OMiT (Temp Sub), Decimate Gaming, ESG x RØKKR, Los Angeles Guerrillas, Minnesota RØKKR, Singapore Syndicate, › LAGM, WaR ( RFA ), NexT Threat, NexT Threat Black, Project Notorious. Titres enregistrés avec Gentle Mates : 1.",
+    "bio": "Diamondcon (Conor Johst), Canada. Date de naissance : 16 avril 2000. Gentle Mates, Call of Duty (Joueur) : du 4 juillet 2025 au 25 juillet 2025. Gentle Mates, Call of Duty Academy (Joueur) : depuis le 25 novembre 2026. Autres équipes : Reign NA, Elite and Helix, Forfeit Gaming, Mount Olympus Gaming, Sixth Gear, Triumph, Subliners Academy, New York Subliners, NYSL, Team Canada, Team WaR, 705 Esports, LAG Academy, OMiT (Temp Sub), Decimate Gaming, ESG x RØKKR, Minnesota RØKKR, Singapore Syndicate, › LAGM, WaR ( RFA ), NexT Threat, NexT Threat Black, Project Notorious. Titres enregistrés avec Gentle Mates : 1.",
     "stats": [],
     "photo": "images/players/Diamondcon.webp",
     "num": "",
@@ -38778,7 +38343,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "97b46ca5db71"
+        "auto": "b2e1923a2d19"
       }
     },
     "ext": [
@@ -38959,15 +38524,6 @@
         "role": "",
         "start": "2023-04-13",
         "end": "2023-11-28",
-        "src": "https://liquipedia.net/callofduty/Diamondcon",
-        "ret": "2026-12-24"
-      },
-      {
-        "g": "Call of Duty",
-        "team": "Los Angeles Guerrillas",
-        "role": "",
-        "start": "2023-11-28",
-        "end": "2024-07-23",
         "src": "https://liquipedia.net/callofduty/Diamondcon",
         "ret": "2026-12-24"
       },
@@ -40003,159 +39559,6 @@
         "o": "Grp S.",
         "tm": "G2 Esports",
         "raw": "13th - 16th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-07-19",
-        "p": "7e - 8e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Playoffs",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Playoffs",
-        "pl": "",
-        "pr": "$40,000",
-        "s": "0 : 3",
-        "o": "Toronto Ultra",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "7th - 8th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-06-30",
-        "p": "3e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 4 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_4/Major",
-        "pl": "",
-        "pr": "$60,000",
-        "s": "0 : 3",
-        "o": "New York Subliners",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "3rd",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-06-24",
-        "p": "9e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 4 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_4",
-        "pl": "",
-        "pr": "",
-        "s": "3/4",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-05-17",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 3 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_3/Major",
-        "pl": "",
-        "pr": "",
-        "s": "1 : 3",
-        "o": "Carolina Royal Ravens",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-05-14",
-        "p": "10e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 3 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_3",
-        "pl": "",
-        "pr": "",
-        "s": "2/5",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "10th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-03-23",
-        "p": "5e - 6e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 2 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_2/Major",
-        "pl": "",
-        "pr": "$15,000",
-        "s": "1 : 3",
-        "o": "Toronto Ultra",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "5th - 6th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-03-19",
-        "p": "12e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 2 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_2",
-        "pl": "",
-        "pr": "",
-        "s": "1/6",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-01-28",
-        "p": "5e - 6e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2024: Stage 1 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_1/Major",
-        "pl": "",
-        "pr": "$15,000",
-        "s": "2 : 3",
-        "o": "Minnesota RØKKR",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "5th - 6th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2024-01-23",
-        "p": "10e",
-        "t": "Qualifier",
-        "c": "Call of Duty League 2024: Stage 1 Major Qualifiers",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_5/Stage_1",
-        "pl": "",
-        "pr": "",
-        "s": "2/5",
-        "o": "Grp S.",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "10th",
         "k": "results",
         "g": "Call of Duty",
         "src": "https://liquipedia.net/callofduty/Diamondcon/Results",
@@ -51449,23 +50852,6 @@
         "g": "Call of Duty",
         "via": "equipe",
         "src": "https://liquipedia.net/callofduty/NexT_Threat/Results",
-        "ret": "2026-12-24"
-      },
-      {
-        "d": "2023-03-10",
-        "p": "9e - 12e",
-        "t": "S-Tier",
-        "c": "Call of Duty League 2023: Stage 3 Major",
-        "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_4/Stage_3/Major",
-        "pl": "",
-        "pr": "",
-        "s": "1 : 3",
-        "o": "Las Vegas Legion",
-        "tm": "Los Angeles Guerrillas",
-        "raw": "9th - 12th",
-        "k": "results",
-        "g": "Call of Duty",
-        "src": "https://liquipedia.net/callofduty/MarkyB/Results",
         "ret": "2026-12-24"
       },
       {
@@ -73099,14 +72485,14 @@
     "role": "Joueur",
     "hist": [["Counter-Strike 2", "", "Joueur", "", "2025-08-25", "2026-08-07", "former", "Iberian Soul"]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/Mopoz"]],
-    "bio": "mopoz (Alejandro Fernández), Espagne. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Titres enregistrés avec Gentle Mates : 3.",
+    "bio": "mopoz (Alejandro Fernández-Quejo Cano), Espagne. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Autres équipes : TOPZONE, ASES e-Sports Club, Wizards e-Sports Club, SUMMA.GG, Newskill Infinity, gBots eSports Club, CADIEM eSports Club, KPI Gaming, Movistar Riders, KOI, Iberian Soul. Titres enregistrés avec Gentle Mates : 3.",
     "stats": [],
     "photo": "images/players/mopoz.webp",
     "num": "",
     "aliases": ["mopGOD"],
     "sources": {
       "bio": {
-        "auto": "5e2b94ad7727"
+        "auto": "4f41db3fdc93"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/Mopoz",
@@ -81125,13 +80511,13 @@
     "role": "Joueur",
     "hist": [["Counter-Strike 2", "", "Joueur", "", "2025-08-25", "2026-08-07", "former", "Iberian Soul"]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/Dav1g"]],
-    "bio": "dav1g (David Granado), Espagne. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Titres enregistrés avec Gentle Mates : 3.",
+    "bio": "dav1g (David Granado Bermudo), Espagne. Date de naissance : 6 juin 2001. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Autres équipes : Myrtia Wolves, VodkaJuniors, S2V Esports, Caronte Gaming, Iberian Family, Movistar Riders, Riders, Project G, KOI, Iberian Soul. Titres enregistrés avec Gentle Mates : 3.",
     "stats": [],
     "photo": "images/players/dav1g.webp",
     "num": "",
     "sources": {
       "bio": {
-        "auto": "cbfa73d58bf7"
+        "auto": "b394ffbca43c"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/Dav1g",
@@ -86383,13 +85769,13 @@
     "role": "Joueur",
     "hist": [["Counter-Strike 2", "", "Joueur", "", "2025-08-25", "2026-08-07", "former", "Iberian Soul"]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/Sausol"]],
-    "bio": "sausol (Pere Solsona), Espagne. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Titres enregistrés avec Gentle Mates : 3.",
+    "bio": "sausol (Pere Solsona Saumell), Espagne. Date de naissance : 31 mai 2000. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Autres équipes : Team Queso, Team EXILE, Cream Esports, Cream Real Betis, ZERØZONE, MAD Lions, Coalesce, Partizan Esports, Movistar Riders, Sangal Esports, CPHW, KOI, Iberian Soul. Titres enregistrés avec Gentle Mates : 3.",
     "stats": [],
     "photo": "images/players/sausol.webp",
     "num": "",
     "sources": {
       "bio": {
-        "auto": "f2d0c74e48fc"
+        "auto": "0f87585dad6f"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/Sausol",
@@ -91364,14 +90750,14 @@
     "role": "Joueur",
     "hist": [["Counter-Strike 2", "", "Joueur", "", "2025-08-25", "2026-08-07", "former", "Iberian Soul"]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/Alex_(Spanish_player)"]],
-    "bio": "alex (Alejandro Masanet), Espagne. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Titres enregistrés avec Gentle Mates : 3.",
+    "bio": "alex (Alejandro Masanet Candela), Espagne. Date de naissance : 15 décembre 1995. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 août 2026. Autres équipes : gBots eSports Club, OverGaming, x6tence, Atlantis eSports, Epsilon eSports, EU4IA, k1ck eSports.es, KPI Gaming, Movistar Riders, Giants Gaming, Ninjas in Pyjamas, NIP, Iberian Soul, KOI. Titres enregistrés avec Gentle Mates : 3.",
     "stats": [],
     "photo": "images/players/Alex.webp",
     "num": "",
     "aliases": ["alexitownz"],
     "sources": {
       "bio": {
-        "auto": "b0cefe89df69"
+        "auto": "f999c3fa8697"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/Alex_(Spanish_player)",
@@ -100404,13 +99790,13 @@
     "role": "Coach",
     "hist": [["Counter-Strike 2", "", "Inactive Coach", "", "2026-04-21", "2026-04-21", "former", ""]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/DeLonge"]],
-    "bio": "deLonge (Eloy Suárez), Espagne. Gentle Mates, Counter-Strike 2 (Coach) : du 25 août 2025 au 5 août 2026.",
+    "bio": "deLonge (Eloy Torregrosa Suárez), Espagne. Date de naissance : 19 janvier 1995. Gentle Mates, Counter-Strike 2 (Inactive Coach) : du 21 avril 2026 au 21 avril 2026. Autres équipes : Team Alientech, MRDS.B, OFFSET Esports, Dogmination, GTZ Bulls Esports, Caronte, Iberia, GTZ Bulls, Gravity 0, BJAYS, BLUEJAYS, Nexus Gaming, KOI, Iberian Soul.",
     "stats": [],
     "photo": "images/players/delonge.webp",
     "num": "",
     "sources": {
       "bio": {
-        "auto": "e4622c03fa17"
+        "auto": "0bc97add645e"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/DeLonge",
@@ -102933,14 +102319,14 @@
     "role": "Joueur",
     "hist": [["Counter-Strike 2", "", "Joueur", "", "2025-08-25", "2026-07-07", "former", "HEROIC"]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/Martinez"]],
-    "bio": "Martinez (Antonio Martínez), Espagne. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 juillet 2026. Titres enregistrés avec Gentle Mates : 3.",
+    "bio": "Martinez (Antonio Martínez Sánchez), Espagne. Date de naissance : 29 janvier 2001. Gentle Mates, Counter-Strike 2 (Joueur) : du 25 août 2025 au 7 juillet 2026. Autres équipes : VELOX, Movistar Riders, 9z Team, Iberian Soul, HEROIC. Titres enregistrés avec Gentle Mates : 3.",
     "stats": [],
     "photo": "images/players/martinez.webp",
     "num": "",
     "aliases": ["MartinezSa"],
     "sources": {
       "bio": {
-        "auto": "2812fc8ed42f"
+        "auto": "4470797ff7bf"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/Martinez",
@@ -106110,13 +105496,13 @@
     "role": "Assistant Coach",
     "hist": [["Counter-Strike 2", "", "Asst. Coach", "", "2025-08-25", "2026-08-07", "former", "Iberian Soul (Assistant Coach)"]],
     "lq": [["Counter-Strike 2", "https://liquipedia.net/counterstrike/Repk3ys"]],
-    "bio": "repk3ys (Ángel Navarro), Espagne. Gentle Mates, Counter-Strike 2 (Assistant Coach) : du 25 août 2025 au 7 août 2026.",
+    "bio": "repk3ys (Ángel Gracia Navarro), Espagne. Date de naissance : 20 mai 2001. Gentle Mates, Counter-Strike 2 (Asst. Coach) : du 25 août 2025 au 7 août 2026. Autres équipes : Team Queso, Riders, Iberian Soul, Iber. Soul, KOI.",
     "stats": [],
     "photo": "images/players/repk3ys.webp",
     "num": "",
     "sources": {
       "bio": {
-        "auto": "a4cd1ed53459"
+        "auto": "89713694f7a4"
       },
       "real": {
         "u": "https://liquipedia.net/counterstrike/Repk3ys",
@@ -106673,7 +106059,7 @@
       ["Fortnite", "M8 (Content Creator)", "", "", "2026-11-25", "", "current", ""]
     ],
     "lq": [["Fortnite", "https://liquipedia.net/fortnite/Snayzy"]],
-    "bio": "Snayzy (Idris Aichouche), France. Date de naissance : 25 avril 2003. Gentle Mates, Fortnite (CONTENT CREATOR) : du 14 avril 2023 au 2 décembre 2024. Autres équipes : Team Oplon, GameWard, Stratum Esports, Grizi Esport, Team Vitality, Team HavoK, HvK (Ambassador), Retired. Titres enregistrés avec Gentle Mates : 1.",
+    "bio": "Snayzy (Idris Aichouche), France. Date de naissance : 25 avril 2003. Gentle Mates, Fortnite (CONTENT CREATOR) : du 14 avril 2023 au 2 décembre 2024. Gentle Mates, Fortnite (CONTENT CREATOR) : depuis le 25 novembre 2026. Autres équipes : Team Oplon, GameWard, Stratum Esports, Grizi Esport, Team Vitality, Team HavoK, HvK (Ambassador), Retired. Titres enregistrés avec Gentle Mates : 1.",
     "stats": [],
     "photo": "images/players/snayzy.webp",
     "num": "",
@@ -106688,7 +106074,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "8fe7e47d7259"
+        "auto": "ad4f2687d4f4"
       },
       "hist:Fortnite:2026-11-25": {
         "u": "https://liquipedia.net/fortnite/Snayzy",
@@ -163735,7 +163121,7 @@
     "role": "Joueur",
     "hist": [["Fortnite", "", "Joueur", "", "2025-04-08", "2026-10-07", "former", ""]],
     "lq": [["Fortnite", "https://liquipedia.net/fortnite/MariusCOW"]],
-    "bio": "MariusCOW (Marius Wendt), Danemark. Date de naissance : 14 novembre 2006. Gentle Mates, Fortnite (Joueur) : du 8 avril 2025 au 7 octobre 2026. Autres équipes : Team Atlantic Academy, Team Atlantic, Exceed, › Guild Esports. Titres enregistrés avec Gentle Mates : 17.",
+    "bio": "MariusCOW (Marius Wendt), Danemark. Date de naissance : 14 novembre 2006. Gentle Mates, Fortnite (Joueur) : du 8 avril 2025 au 7 octobre 2026. Autres équipes : ????-??-?? 1Night, Team Atlantic Academy, Team Atlantic, Exceed, › Guild Esports. Titres enregistrés avec Gentle Mates : 17.",
     "stats": [],
     "photo": "images/players/mariuscow.webp",
     "num": "",
@@ -163746,7 +163132,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "3120fb5dd99b"
+        "auto": "824613aa9b6c"
       }
     },
     "ext": [
@@ -175304,7 +174690,7 @@
       ["Fortnite", "", "Joueur", "", "2026-11-25", "", "current", ""]
     ],
     "lq": [["Fortnite", "https://liquipedia.net/fortnite/Pollo"]],
-    "bio": "Pollo (Miguel Moreno), Mexique. Date de naissance : 8 mai 2008. Gentle Mates, Fortnite (Joueur) : du 8 avril 2025 au 20 janvier 2026. Gentle Mates, Fortnite (Joueur) : depuis le 25 novembre 2026. Autres équipes : Team Assault, Xen, Ignite Beyond, FUSION, Exceed, Team Falcons. Titres enregistrés avec Gentle Mates : 15.",
+    "bio": "Pollo (Miguel Moreno), Mexique. Date de naissance : 8 mai 2008. Gentle Mates, Fortnite (Joueur) : du 8 avril 2025 au 20 janvier 2026. Gentle Mates, Fortnite (Joueur) : depuis le 25 novembre 2026. Autres équipes : Stellar Synergy, Team Assault, Xen, Ignite Beyond, FUSION, Exceed, Team Falcons. Titres enregistrés avec Gentle Mates : 15.",
     "stats": [],
     "photo": "images/players/pollo.webp",
     "num": "",
@@ -175315,7 +174701,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "adf169983804"
+        "auto": "6f43b2c3261b"
       }
     },
     "ext": [
@@ -182325,7 +181711,7 @@
     "role": "Head of Fortnite",
     "hist": [["Fortnite", "", "Head of Fortnite", "", "2025-11-26", "2025-11-26", "former", "Gentle Mates (CEO)"]],
     "lq": [["Fortnite", "https://liquipedia.net/fortnite/Nikof"]],
-    "bio": "Nikof (Nicolas Frejavise), France. Date de naissance : 4 février 2000. Gentle Mates, Fortnite (Head of Fortnite) : du 14 avril 2023 au 26 novembre 2025. Autres équipes : Project Conquerors, KLIM eSports, Team LDLC, Bastille Legacy, Solary, Team Vitality, VIT (Esports Insider). Titres enregistrés avec Gentle Mates : 1.",
+    "bio": "Nikof (Nicolas Frejavise), France. Date de naissance : 4 février 2000. Gentle Mates, Fortnite (Head of Fortnite) : du 26 novembre 2025 au 26 novembre 2025. Autres équipes : Project Conquerors, KLIM eSports, Team LDLC, Bastille Legacy, Solary, Team Vitality, VIT (Esports Insider). Titres enregistrés avec Gentle Mates : 1.",
     "stats": [],
     "photo": "images/players/nikof.webp",
     "num": "",
@@ -182336,7 +181722,7 @@
         "ret": "2026-12-24"
       },
       "bio": {
-        "auto": "bb4371757c50"
+        "auto": "94ad78351b8f"
       },
       "hist:Fortnite:2025-11-26": {
         "u": "https://liquipedia.net/fortnite/Nikof",
@@ -194132,7 +193518,7 @@
     "role": "Joueur",
     "hist": [["League of Legends", "", "Joueur", "Support", "2024-01-04", "2024-11-01", "former", "Movistar KOI Fénix"]],
     "lq": [["League of Legends", "https://liquipedia.net/leagueoflegends/Kamilius"]],
-    "bio": "Kamilius (Kamil Košťál), Slovaquie. Date de naissance : 6 juillet 2000. Gentle Mates, League of Legends (Joueur) : du 4 janvier 2024 au 1er novembre 2024. Autres équipes : MnM Gaming, eSuba, PENTA 1860, ad hoc gaming, Vodafone Giants, MOUZ, GameWard, Team GO, MKOI Fénix, CITA Kaizen.",
+    "bio": "Kamilius (Kamil Košťál), Slovaquie. Date de naissance : 6 juillet 2000. Gentle Mates, League of Legends (Joueur) : du 4 janvier 2024 au 1er novembre 2024. Autres équipes : eSuba, MnM Gaming, PENTA 1860, ad hoc gaming, Vodafone Giants, MOUZ, GameWard, Team GO, MKOI Fénix, CITA Kaizen.",
     "stats": [],
     "photo": "images/players/kamilius.webp",
     "num": "",
@@ -194143,7 +193529,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "2fea7702f632"
+        "auto": "1ef9ee7a853c"
       }
     },
     "ext": [
@@ -199578,7 +198964,7 @@
     "role": "Head Coach",
     "hist": [["League of Legends", "", "Head Coach", "", "2024-12-04", "2025-11-07", "former", "Natus Vincere"]],
     "lq": [["League of Legends", "https://liquipedia.net/leagueoflegends/GotoOne"]],
-    "bio": "GotoOne (Adrien Picard), France. Date de naissance : 8 juin 1994. Gentle Mates, League of Legends (Head Coach) : du 4 décembre 2024 au 7 novembre 2025. Autres équipes : Millenium Spirit, GrosBill Esport, Bastille Legacy, Immortals, GameWard, Team BDS Academy, Team BDS, Natus Vincere.",
+    "bio": "GotoOne (Adrien Picard), France. Date de naissance : 8 juin 1994. Gentle Mates, League of Legends (Head Coach) : du 4 décembre 2024 au 7 novembre 2025. Autres équipes : Millenium Spirit, GG Call Nash, GrosBill Esport, Bastille Legacy, Immortals, GameWard, Team BDS Academy, Team BDS, Natus Vincere.",
     "stats": [],
     "photo": "images/players/GotoOne.webp",
     "num": "",
@@ -199589,7 +198975,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "5c1705689878"
+        "auto": "289124c5e1ff"
       }
     },
     "ext": [
@@ -210793,7 +210179,7 @@
     "role": "Joueur",
     "hist": [["Rocket League", "", "Joueur", "", "2026-10-28", "", "current", ""]],
     "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Zen"]],
-    "bio": "zen (Alexis Bernier), France. Date de naissance : 20 février 2007. Gentle Mates, Rocket League (Joueur) : depuis le 28 octobre 2026. Autres équipes : Glory4Builders, Team Vitality. Titres enregistrés avec Gentle Mates : 2.",
+    "bio": "zen (Alexis Bernier), France. Date de naissance : 20 février 2007. Gentle Mates, Rocket League (Joueur) : depuis le 28 octobre 2026. Autres équipes : Space Knights, Glory4Builders, Team Vitality. Titres enregistrés avec Gentle Mates : 2.",
     "stats": [],
     "photo": "images/players/zen.webp",
     "num": "",
@@ -210804,7 +210190,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "ea7b7edc48ae"
+        "auto": "62eb259ff315"
       }
     },
     "ext": [
@@ -223772,7 +223158,7 @@
     "role": "Joueur",
     "hist": [["Rocket League", "", "Joueur", "", "2025-04-12", "2025-10-08", "former", "GentleBench"]],
     "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Yujin"]],
-    "bio": "yujin (Liam Daillac), France. Date de naissance : 27 novembre 2007. Gentle Mates, Rocket League (Joueur) : du 12 avril 2025 au 8 octobre 2025. Autres équipes : Vizionary Esports, something, mGa eSport, oida, Nordschleife, Caldya Esport, Startpoint, GentleBench, Magnifico, Magnolia, NOKAR Esport, Ikkaku.",
+    "bio": "yujin (Liam Daillac), France. Date de naissance : 27 novembre 2007. Gentle Mates, Rocket League (Joueur) : du 12 avril 2025 au 8 octobre 2025. Autres équipes : Not trying to lose, Vizionary Esports, something, mGa eSport, oida, Nordschleife, Caldya Esport, Startpoint, GentleBench, Magnifico, Magnolia, NOKAR Esport, Ikkaku.",
     "stats": [],
     "photo": "images/players/yujin.webp",
     "num": "",
@@ -223783,7 +223169,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "5036e2dbb6b2"
+        "auto": "9be13d8eab19"
       }
     },
     "ext": [
@@ -227875,7 +227261,7 @@
     "role": "Joueur",
     "hist": [["Rocket League", "", "Joueur", "", "2024-12-04", "2025-03-26", "former", "Ninjas in Pyjamas"]],
     "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Radosin"]],
-    "bio": "Radosin (Andrea Radovanović), France. Date de naissance : 12 janvier 2004. Gentle Mates, Rocket League (Joueur) : du 4 décembre 2024 au 26 mars 2025. Autres équipes : Oserv Esport, KCI, CALIENTE, Atlantide Wave, Williams Resolve, Team Vitality, Ninjas in Pyjamas, GentleBench, Kaydop Corp.",
+    "bio": "Radosin (Andrea Radovanović), France. Date de naissance : 12 janvier 2004. Gentle Mates, Rocket League (Joueur) : du 4 décembre 2024 au 26 mars 2025. Autres équipes : Oserv Esport, Space Knights, KCI, CALIENTE, Atlantide Wave, Williams Resolve, Team Vitality, Ninjas in Pyjamas, GentleBench, Kaydop Corp.",
     "stats": [],
     "photo": "images/players/Radosin.webp",
     "num": "",
@@ -227886,7 +227272,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "f8664d196a56"
+        "auto": "f39eb448d7c9"
       }
     },
     "ext": [
@@ -244690,7 +244076,7 @@
     "role": "Manager",
     "hist": [["Rocket League", "", "Manager", "", "2024-02-09", "2024-12-04", "former", ""]],
     "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Mout"]],
-    "bio": "Mout (Alexandre Moutarde), France. Date de naissance : 31 juillet 1995. Gentle Mates, Rocket League (Manager) : du 9 février 2024 au 4 décembre 2024. Autres équipes : Envy Academy, Zebra Nose, Team Vitality.",
+    "bio": "Mout (Alexandre Moutarde), France. Date de naissance : 31 juillet 1995. Gentle Mates, Rocket League (Manager) : du 9 février 2024 au 4 décembre 2024. Autres équipes : Bootz 'N Catz, Sector One, LO, Envy Academy, Zebra Nose, Team Vitality.",
     "stats": [],
     "photo": "",
     "num": "",
@@ -244701,7 +244087,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "709e3fb665a1"
+        "auto": "737c713035da"
       }
     },
     "ext": [
@@ -249840,7 +249226,7 @@
       ["VALORANT", "", "Joueur", "", "2025-11-20", "2026-08-05", "former", "Gentle Mates (Inactive)"]
     ],
     "lq": [["VALORANT", "https://liquipedia.net/valorant/Bipo"]],
-    "bio": "bipo (Taranvir Singh), Italie. Date de naissance : 7 août 2003. Gentle Mates, VALORANT (Joueur) : du 20 novembre 2025 au 5 août 2026. Gentle Mates, VALORANT (Joueur) : du 20 novembre 2025 au 5 août 2026. Autres équipes : Dsyre, Angry Titans, GMT Esports, GMT, NOVO Esports, MOUZ, SGE.",
+    "bio": "bipo (Taranvir Singh), Italie. Date de naissance : 7 août 2003. Gentle Mates, VALORANT (Joueur) : du 20 novembre 2025 au 5 août 2026. Gentle Mates, VALORANT (Joueur) : du 5 août 2026 au 24 novembre 2026. Autres équipes : Dsyre, Angry Titans, GMT Esports, GMT, NOVO Esports, MOUZ, SGE.",
     "stats": [],
     "photo": "images/players/bipo.webp",
     "num": "",
@@ -249855,7 +249241,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "c6f4ae18c731"
+        "auto": "5626f43349e5"
       },
       "hist:VALORANT:2026-08-05": {
         "u": "https://liquipedia.net/valorant/Bipo",
@@ -251529,7 +250915,7 @@
       ["VALORANT", "", "Créateur de contenu", "", "2024-12-04", "", "current", ""]
     ],
     "lq": [["VALORANT", "https://liquipedia.net/valorant/BeyAz"]],
-    "bio": "beyAz (Beyazıt Körpe), France. Date de naissance : 4 novembre 1996. Gentle Mates, VALORANT (Joueur) : du 8 janvier 2023 au 22 octobre 2024. Gentle Mates, VALORANT (Créateur de contenu) : depuis le 4 décembre 2024. Autres équipes : StartedFromCS, Sangal Esports, Sangal, Digital Athletics. Titres enregistrés avec Gentle Mates : 2.",
+    "bio": "beyAz (Beyazıt Körpe), France. Date de naissance : 4 novembre 1996. Gentle Mates, VALORANT (Joueur) : du 8 janvier 2023 au 22 octobre 2024. Gentle Mates, VALORANT (Créateur de contenu) : depuis le 4 décembre 2024. Autres équipes : StartedFromCS, Sangal Esports, Sangal, Megastitut, Digital Athletics. Titres enregistrés avec Gentle Mates : 2.",
     "stats": [],
     "photo": "images/players/beyaz.webp",
     "num": "10",
@@ -251540,7 +250926,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "7473fcfedff4"
+        "auto": "ed9acd345aa5"
       }
     },
     "ext": [
@@ -322793,14 +322179,14 @@
     "pseudo": "Brawks",
     "real": "Kevin Georges",
     "nat": "France",
-    "type": "player",
+    "type": "staff",
     "status": "Actuel",
     "join": "2023-04-13",
-    "games": ["Rocket League"],
-    "role": "Joueur",
-    "hist": [["Rocket League", "", "Joueur", "", "2023-04-13", "", "current", ""]],
-    "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Brawks"]],
-    "bio": "Brawks (Kevin Georges), France. Date de naissance : 19 octobre 1991. Gentle Mates, Rocket League (Joueur) : depuis le 13 avril 2023.",
+    "games": [],
+    "role": "Cofondateur",
+    "hist": [],
+    "lq": [],
+    "bio": "Brawks (Kevin Georges), France. Date de naissance : 19 octobre 1991.",
     "stats": [],
     "photo": "",
     "num": "",
@@ -322811,7 +322197,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "0ab8d10de771"
+        "auto": "51bed7aaa7af"
       }
     }
   },
@@ -322820,14 +322206,14 @@
     "pseudo": "Gotaga",
     "real": "Corentin Houssein",
     "nat": "France",
-    "type": "player",
+    "type": "staff",
     "status": "Actuel",
     "join": "2023-04-13",
-    "games": ["Rocket League"],
-    "role": "Joueur",
-    "hist": [["Rocket League", "", "Joueur", "", "2023-04-13", "", "current", ""]],
-    "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Gotaga"]],
-    "bio": "Gotaga (Corentin Houssein), France. Date de naissance : 7 septembre 1993. Gentle Mates, Rocket League (Joueur) : depuis le 13 avril 2023. Titres enregistrés avec Gentle Mates : 2.",
+    "games": [],
+    "role": "Cofondateur",
+    "hist": [],
+    "lq": [],
+    "bio": "Gotaga (Corentin Houssein), France. Date de naissance : 7 septembre 1993. Titres enregistrés avec Gentle Mates : 2.",
     "stats": [],
     "photo": "",
     "num": "",
@@ -322838,7 +322224,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "c55b0667191b"
+        "auto": "95f10ff0ba20"
       }
     }
   },
@@ -322847,14 +322233,14 @@
     "pseudo": "Squeezie",
     "real": "Lucas Hauchard",
     "nat": "France",
-    "type": "player",
+    "type": "staff",
     "status": "Actuel",
     "join": "2023-04-13",
-    "games": ["Rocket League"],
-    "role": "Joueur",
-    "hist": [["Rocket League", "", "Joueur", "", "2023-04-13", "", "current", ""]],
-    "lq": [["Rocket League", "https://liquipedia.net/rocketleague/Squeezie"]],
-    "bio": "Squeezie (Lucas Hauchard), France. Date de naissance : 27 janvier 1996. Gentle Mates, Rocket League (Joueur) : depuis le 13 avril 2023.",
+    "games": [],
+    "role": "Cofondateur",
+    "hist": [],
+    "lq": [],
+    "bio": "Squeezie (Lucas Hauchard), France. Date de naissance : 27 janvier 1996.",
     "stats": [],
     "photo": "",
     "num": "",
@@ -322865,7 +322251,7 @@
         "ret": "2026-12-25"
       },
       "bio": {
-        "auto": "e88188f56c89"
+        "auto": "922f954c2a63"
       }
     }
   },
