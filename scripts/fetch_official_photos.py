@@ -15,7 +15,7 @@ from lib import ROOT, load, save, norm, link_local_photos
 from fetch_photos import to_webp
 
 BASE = "https://www.gentlemates.com/esports"
-GAMES = ["valorant", "call-of-duty", "fortnite", "warzone", "teamfight-tactics", "valorant-game-changers", "fighting-games"]
+GAMES = ["valorant", "call-of-duty", "call-of-duty-academy", "fortnite", "warzone", "teamfight-tactics", "valorant-game-changers", "fighting-games"]
 UA = os.environ.get("LIQUIPEDIA_USER_AGENT") or "GentleMatesWikiBot/1.0 (projet de fans)"
 LICENSE = "Site officiel Gentle Mates — droits réservés (autorisation de l'organisation à confirmer)"
 
