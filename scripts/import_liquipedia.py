@@ -10,7 +10,7 @@
 import argparse, copy, hashlib, json, os, re, sys, urllib.parse
 from datetime import date
 sys.path.insert(0, os.path.dirname(__file__))
-import lib, edit_person as ep, create_person as cp, liquipedia as lq
+import lib, regles, edit_person as ep, create_person as cp, liquipedia as lq
 
 CATS = ("identite", "equipes", "titres", "resultats", "distinctions")
 MARK = {"nouveau": "🆕 nouveau", "completer": "➕ complète un vide", "conflit": "⚠️ conflit", "incertain": "❓ incertain", "doublon": "✔ déjà présent"}
@@ -225,7 +225,7 @@ def collect_profile(client, P, G, flags, pid, slug="", page="", cats=CATS):
                 # distinction déjà dans games.json : la correction doit viser cette ligne, pas « career » de la fiche
                 if ref and ref[2] == "awards": ref[0], ref[1] = "games", gslug
                 items.append(it)
-    return items, warn
+    return regles.filtrer(items), warn
 
 def team_items(p, gname, hist, src, ret):
     out = []
@@ -295,7 +295,7 @@ def collect_game(client, G, slug, page="", cats=CATS, since=""):
             for a in aw:
                 ex = [("awards", i, e) for i, e in enumerate(d.get("awards", []))]
                 items.append(event_item(build_entry(a, "distinctions"), "distinctions", ["games", slug, "awards"], ex, src, ret))
-    return items, warn
+    return regles.filtrer(items), warn
 
 def unique(items):
     """Une même donnée lue sur deux pages n'est proposée (et ajoutée) qu'une fois."""
