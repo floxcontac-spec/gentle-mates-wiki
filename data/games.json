@@ -26922,9 +26922,9 @@
             "pool": "2,490,000",
             "devise": "TRY"
           },
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/Jtay",
           "ret": "2026-12-25",
-          "ids": ["comeback", "kamyk", "proxh", "minny"]
+          "ids": ["comeback", "kamyk", "proxh", "minny", "mcjuankar", "jtay"]
         },
         {
           "d": "2023-07-16",
@@ -27185,9 +27185,9 @@
             "pool": "250000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/Jtay",
           "ret": "2026-12-25",
-          "ids": ["comeback", "kamyk", "proxh", "minny"]
+          "ids": ["comeback", "kamyk", "proxh", "minny", "jtay"]
         },
         {
           "d": "2025-05-19",
@@ -27238,8 +27238,8 @@
           "o": "FNC",
           "tm": "",
           "raw": "7th - 8th",
-          "ids": ["click", "zyppan", "kadavra", "robbiebk", "minny"],
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "ids": ["click", "zyppan", "kadavra", "robbiebk", "minny", "mcjuankar", "jtay"],
+          "src": "https://liquipedia.net/valorant/Jtay",
           "ret": "2026-12-25"
         },
         {
@@ -27348,7 +27348,8 @@
         "kundi",
         "mavera",
         "pakko",
-        "bipo"
+        "bipo",
+        "jtay"
       ]
     },
     "valorant-game-changers": {
@@ -27377,8 +27378,9 @@
             "pool": "33,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "ret": "2026-12-25",
+          "ids": ["berryx", "marti", "nami", "wens"]
         }
       ],
       "results": [
@@ -27441,8 +27443,9 @@
             "pool": "500,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
-          "ret": "2026-12-23"
+          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "ret": "2026-12-25",
+          "ids": ["berryx", "marti", "nami", "wens"]
         },
         {
           "d": "2026-08-30",
@@ -27463,8 +27466,9 @@
             "pool": "35000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "ret": "2026-12-25",
+          "ids": ["berryx", "marti", "nami", "wens"]
         },
         {
           "d": "2026-05-24",
@@ -27485,8 +27489,9 @@
             "pool": "33000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/valorant/Gentle_Mates_GC/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/valorant/Wens/Results",
+          "ret": "2026-12-25",
+          "ids": ["berryx", "marti", "nami", "wens"]
         }
       ],
       "awards": [],
