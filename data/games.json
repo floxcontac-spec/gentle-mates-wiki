@@ -26957,9 +26957,9 @@
             "pool": "2,490,000",
             "devise": "TRY"
           },
-          "src": "https://liquipedia.net/valorant/Jtay",
+          "src": "https://liquipedia.net/valorant/Veqaj/Results",
           "ret": "2026-12-25",
-          "ids": ["comeback", "kamyk", "proxh", "minny", "mcjuankar", "jtay"]
+          "ids": ["comeback", "kamyk", "proxh", "minny", "mcjuankar", "jtay", "veqaj"]
         },
         {
           "d": "2023-07-16",
@@ -27220,9 +27220,9 @@
             "pool": "250000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/valorant/Jtay",
+          "src": "https://liquipedia.net/valorant/Veqaj/Results",
           "ret": "2026-12-25",
-          "ids": ["comeback", "kamyk", "proxh", "minny", "jtay"]
+          "ids": ["comeback", "kamyk", "proxh", "minny", "jtay", "veqaj"]
         },
         {
           "d": "2025-05-19",
@@ -27236,9 +27236,9 @@
           "o": "Natus Vincere",
           "tm": "",
           "raw": "6th",
-          "src": "https://liquipedia.net/valorant/Minny/Results",
+          "src": "https://liquipedia.net/valorant/Veqaj/Results",
           "ret": "2026-12-25",
-          "ids": ["kamyk", "proxh", "zyppan", "minny"]
+          "ids": ["kamyk", "proxh", "zyppan", "minny", "veqaj"]
         },
         {
           "d": "2025-05-18",
