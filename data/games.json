@@ -6521,8 +6521,9 @@
             "pool": "223,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-11-19",
@@ -6605,8 +6606,9 @@
             "pool": "0",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-11-14",
@@ -6905,8 +6907,9 @@
             "pool": "253,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-10-24",
@@ -7011,8 +7014,9 @@
             "pool": "3000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-10-20",
@@ -7114,8 +7118,9 @@
             "org": "Epic Games, BLAST",
             "end": "2026-10-10"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-10-10",
@@ -7457,8 +7462,9 @@
             "pool": "23,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-09-21",
@@ -7818,8 +7824,9 @@
             "pool": "11,900",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-09-02",
@@ -8137,8 +8144,9 @@
             "pool": "50,000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-08-15",
@@ -9033,8 +9041,9 @@
             "pool": "11,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-06-18",
@@ -9396,8 +9405,9 @@
             "pool": "2000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-05-27",
@@ -9417,8 +9427,9 @@
             "pool": "2000",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-05-23",
@@ -10218,8 +10229,9 @@
             "pool": "5,600",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-03-29",
@@ -10494,8 +10506,9 @@
             "pool": "5,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-03-14",
@@ -11224,8 +11237,9 @@
             "pool": "23,100",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-02-01",
@@ -11288,8 +11302,9 @@
             "pool": "79,250",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2026-01-25",
@@ -11669,8 +11684,9 @@
             "pool": "7000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-12-30",
@@ -11691,8 +11707,9 @@
             "pool": "7,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-12-30",
@@ -11800,8 +11817,9 @@
             "pool": "38,250",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-12-20",
@@ -12935,8 +12953,9 @@
             "pool": "121,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-10-26",
@@ -13022,8 +13041,9 @@
             "pool": "100350",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-10-25",
@@ -14022,8 +14042,9 @@
             "org": "Erazer, MYI Agency",
             "end": "2025-09-22"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-09-20",
@@ -14284,8 +14305,9 @@
             "pool": "78,800",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-09-04",
@@ -14305,8 +14327,9 @@
             "pool": "49,520",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-09-02",
@@ -15334,8 +15357,9 @@
             "pool": "1,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-07-23",
@@ -16528,8 +16552,9 @@
             "pool": "100,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-04-30",
@@ -16549,8 +16574,9 @@
             "pool": "62,500",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-04-30",
@@ -17198,8 +17224,9 @@
             "pool": "32,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-04-06",
@@ -18448,8 +18475,9 @@
             "pool": "1,000",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2025-01-05",
@@ -18743,8 +18771,9 @@
             "pool": "99,250",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/fortnite/Gentle_Mates/Player_Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/fortnite/Akiira/Results",
+          "ret": "2026-12-25",
+          "ids": ["akiira"]
         },
         {
           "d": "2024-11-26",
@@ -24025,8 +24054,9 @@
             "pool": "26,110",
             "devise": "EUR"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Gobosteur/Results",
+          "ret": "2026-12-25",
+          "ids": ["gobosteur"]
         },
         {
           "d": "2026-12-18",
@@ -24093,8 +24123,9 @@
             "pool": "311300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Gobosteur/Results",
+          "ret": "2026-12-25",
+          "ids": ["gobosteur"]
         },
         {
           "d": "2026-12-13",
@@ -24137,8 +24168,9 @@
             "pool": "311300",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Double61/Results",
+          "ret": "2026-12-25",
+          "ids": ["double61"]
         },
         {
           "d": "2026-12-13",
@@ -24182,8 +24214,9 @@
             "pool": "2250",
             "devise": "USD"
           },
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Double61/Results",
+          "ret": "2026-12-25",
+          "ids": ["double61"]
         },
         {
           "d": "2026-11-27",
@@ -24197,8 +24230,9 @@
           "o": "",
           "tm": "",
           "raw": "121st",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Gobosteur/Results",
+          "ret": "2026-12-25",
+          "ids": ["gobosteur"]
         },
         {
           "d": "2026-11-27",
@@ -24212,8 +24246,9 @@
           "o": "",
           "tm": "",
           "raw": "20th",
-          "src": "https://liquipedia.net/tft/Gentle_Mates/Results",
-          "ret": "2026-12-24"
+          "src": "https://liquipedia.net/tft/Double61/Results",
+          "ret": "2026-12-25",
+          "ids": ["double61"]
         },
         {
           "d": "2026-11-27",
