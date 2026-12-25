@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-25 22:52 — Logos des sponsors
+- Auteur : Claude
+- Modification : logos en PNG transparent sur un fond sombre commun, logos foncés passés en blanc, fond bleu de Bitstack retiré. Visa et Logitech G refaits en haute définition depuis le paquet npm simple-icons (Visa sans la mention « Premier »). SCUF, Volvic Juicy et Lofi Girl restent en basse définition : fichiers à obtenir.
+- Fichiers : `images/logos/sponsors/*.png`, `data/logos.json`, `css/pages.css`
+- Vérification : validation et capture de la page dans un navigateur. Les anciens `.webp` ne sont plus utilisés.
+
 ### 2026-12-25 21:45 — Règles Call of Duty (04/12/2024) et cofondateurs
 - Auteur : Claude
 - Modification : demande de l'utilisateur. Suppression des données Call of Duty antérieures au 04/12/2024 liées aux Guerrillas ; brawks, gotaga et squeezie ne sont plus joueurs Rocket League (staff « Cofondateur »). Les données sont nettoyées par le workflow `regles.yml`, à lancer une fois. Conservés : l'équipe « Gentle Mates » 2024 et les passages des joueurs dans d'autres équipes (à confirmer).

@@ -17,52 +17,52 @@
   "invert2": ["rocket-league"],
   "sponsors": {
     "visa-premier": {
-      "file": "images/logos/sponsors/visa-premier.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/visa-premier.png",
+      "bg": "#2b2638"
     },
     "volvic-juicy": {
-      "file": "images/logos/sponsors/volvic-juicy.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/volvic-juicy.png",
+      "bg": "#2b2638"
     },
     "scuf": {
-      "file": "images/logos/sponsors/scuf.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/scuf.png",
+      "bg": "#2b2638"
     },
     "lofi-girl": {
-      "file": "images/logos/sponsors/lofi-girl.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/lofi-girl.png",
+      "bg": "#2b2638"
     },
     "logitech-g": {
-      "file": "images/logos/sponsors/logitech-g.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/logitech-g.png",
+      "bg": "#2b2638"
     },
     "fyzio": {
-      "file": "images/logos/sponsors/fyzio.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/fyzio.png",
+      "bg": "#2b2638"
     },
     "hellowork": {
-      "file": "images/logos/sponsors/hellowork.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/hellowork.png",
+      "bg": "#2b2638"
     },
     "aldi": {
-      "file": "images/logos/sponsors/aldi.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/aldi.png",
+      "bg": "#2b2638"
     },
     "alpine": {
-      "file": "images/logos/sponsors/alpine.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/alpine.png",
+      "bg": "#2b2638"
     },
     "deezer": {
-      "file": "images/logos/sponsors/deezer.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/deezer.png",
+      "bg": "#2b2638"
     },
     "bitstack": {
-      "file": "images/logos/sponsors/bitstack.webp",
-      "bg": "#3d5cff"
+      "file": "images/logos/sponsors/bitstack.png",
+      "bg": "#2b2638"
     },
     "tcl": {
-      "file": "images/logos/sponsors/tcl.webp",
-      "bg": "#f2f2f2"
+      "file": "images/logos/sponsors/tcl.png",
+      "bg": "#2b2638"
     }
   }
 }
