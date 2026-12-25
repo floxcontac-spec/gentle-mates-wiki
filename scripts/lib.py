@@ -20,6 +20,8 @@ def load(name):
     with open(os.path.join(DATA, name + ".json"), encoding="utf-8") as f: return json.load(f)
 
 def save(name, obj):
+    import regles
+    for line in regles.nettoyer(name, obj): print("règle du site :", line)
     new = fmt(obj) + "\n"; p = os.path.join(DATA, name + ".json")
     old = open(p, encoding="utf-8").read() if os.path.exists(p) else None
     if old == new: return False
