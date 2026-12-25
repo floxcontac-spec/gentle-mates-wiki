@@ -8,7 +8,7 @@ accueil:()=>{const u=upc(7),cur=GAMES.filter(g=>!g[3]);return `<section class="h
 <path d="M26 26v62M26 26h62" fill="none" stroke="#ff2e93" stroke-width="5"/><path d="M1134 26v62M1134 26h-62" fill="none" stroke="#b4f03c" stroke-width="5"/>
 <rect x="0" y="962" width="1160" height="6" fill="url(#fl)"/><rect x="0" y="950" width="1160" height="1.5" fill="#fff" opacity=".28"/></svg>
 <h1 style="all:unset;display:block"><img class="h3logo" src="${LOGO}" alt="Gentle Mates"></h1>
-<div class="h3team" style="aspect-ratio:${HERO.W}/${HERO.H}">${["L","C","R"].map(k=>{const q=P[HERO_IDS[k]];return q?`<a class="hz3 ${k}" href="#joueur/${q.id}" aria-label="Page de ${q.pseudo}" style="clip-path:${HERO.polys[k]}"><img src="${HERO.layers[k]}" alt="${q.pseudo}"></a>`:""}).join("")}${[["L",20],["C",50],["R",90]].map(z=>{const q=P[HERO_IDS[z[0]]];return q?`<span class="h3tag ${z[0]}" style="left:${z[1]}%">${q.pseudo}<small>${q.games.join(" · ")}</small></span>`:""}).join("")}</div>
+${heroScene()}
 </div> 
 <div class="h3p"><p>L’encyclopédie des fans sur l’organisation esport française : histoire, jeux, joueurs, résultats et partenaires.</p></div></section>
 <h2>News</h2>${gal(NEWS.length?newsList().map(n=>{const r=n.w&&n.h?n.w/n.h:1.6,d=n.text&&jd({join:n.date})?fdate(n.date):n.date||"";return `<a class="art ${r<1?"v":"h"}" style="--r:${r.toFixed(3)}"${n.tsize>0?` data-ts="${+n.tsize}"`:""} href="${n.text?"#actu/"+n.id:n.url||"#"}"><div class="im">${n.img?`<img src="${n.img}" alt="">`:"Artwork"}</div><div class="tx"><h3>${esc(n.title)}</h3><small>${d}</small></div></a>`}).join(""):[1,2,3,4,5].map(()=>`<div class="art h"><div class="im">Emplacement artwork</div><div class="tx"><h3 class="mu">Actualité à venir</h3></div></div>`).join(""))}
