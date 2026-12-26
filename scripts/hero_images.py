@@ -10,17 +10,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FACE, TOP = 600, 900, 150, 130   # toile commune ; largeur et haut du visage
 
 def cheveux(im):
-    """Cheveux coupés par le bord haut de la photo : arrondis en prolongeant leur texture."""
+    """Cheveux coupés par le bord haut : ajoute des mèches irrégulières (texture décalée, sans effet miroir)."""
     a = np.array(im); xs = np.where(a[0, :, 3] > 40)[0]
     if len(xs) < 12: return im, 0
-    add = int(min(40, (xs[-1] - xs[0]) * .17))
+    add = int(min(34, (xs[-1] - xs[0]) * .14))
     b = np.zeros((a.shape[0] + add, a.shape[1], 4), np.uint8); b[add:] = a
-    c, r, rng = (xs[0] + xs[-1]) / 2, (xs[-1] - xs[0]) / 2, np.random.default_rng(1)
+    c, r, rng = (xs[0] + xs[-1]) / 2, (xs[-1] - xs[0]) / 2 + 1, np.random.default_rng(3)
+    meches = np.convolve(rng.uniform(-1, 1, a.shape[1] + 8), np.ones(4) / 4, "same")
     for x in range(xs[0], xs[-1] + 1):
-        h = add * max(0, 1 - ((x - c) / r) ** 2) ** .5 + rng.uniform(-1.5, 1.5)
-        for k in range(1, int(max(0, h)) + 1):
-            px = a[min(k, a.shape[0] - 1), x].copy()
-            px[3] = int(px[3] * min(1, (h - k + 1) / 3)); b[add - k, x] = px
+        h = int(np.clip(add * max(0, 1 - ((x - c) / r) ** 2) ** .45 + meches[x] * 9 + rng.uniform(-2, 2), 0, add))
+        for k in range(1, h + 1):
+            # même sens que la photo : on recopie la bande située juste sous le bord, penchée comme des mèches
+            sx = int(np.clip(x + k // 3 + rng.integers(-1, 2), xs[0], xs[-1]))
+            px = a[2 + (h - k) % 16, sx].copy()
+            px[3] = int(px[3] * min(1, (h - k + 1) / 5)); b[add - k, x] = px
     return Image.fromarray(b), add
 
 def visage(cas, im):
@@ -47,6 +50,8 @@ def main():
     out = {}
     for pid in dict.fromkeys(i for d in games.values() for i in d.get("players", [])):
         photo = persons.get(pid, {}).get("photo")
+        autre = site["hero"].get("photos", {}).get(pid)   # photo propre à la une
+        if autre and os.path.exists(os.path.join(ROOT, autre)): photo = autre
         if not photo: continue
         src = Image.open(os.path.join(ROOT, photo)).convert("RGBA")
         src, add = cheveux(src)
@@ -59,7 +64,8 @@ def main():
         r = src.resize((round(src.width * s), round(src.height * s)), Image.LANCZOS)
         im = Image.new("RGBA", (W, H)); im.paste(r, (round(W / 2 - (x + w / 2) * s), round(TOP - y * s)))
         im.save(os.path.join(ROOT, f"images/hero/{pid}.webp"), quality=90)
-        out[pid] = contour(im)
+        plein = (np.array(im)[:, :, 3] > 40).sum(1)        # dernière ligne où le corps est encore large
+        out[pid] = [contour(im), int(np.where(plein > plein.max() * .45)[0].max())]
     with open(os.path.join(ROOT, "data/hero-images.json"), "w", encoding="utf-8") as fh:
         json.dump(out, fh)
     print(f"{len(out)} photos préparées")
