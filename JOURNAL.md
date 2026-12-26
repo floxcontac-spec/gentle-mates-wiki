@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-26 13:44 — Récapitulatif du formulaire « Une de l'accueil »
+- Auteur : Claude
+- Modification : problème signalé (aucun changement visible). La page du lancement affiche le choix reçu et enregistré.
+- Fichiers : `scripts/une.py`
+- Vérification : affichage et formulaire simulés en local, sans défaut trouvé. Cause sur le site en ligne non identifiée.
+
 ### 2026-12-26 12:56 — Photos de Nami et MarineLord, victoires Fortnite, relance du déploiement
 - Auteur : Claude
 - Modification : demande de l'utilisateur. Photos officielles pour la une ; une victoire Fortnite n'affiche que les vainqueurs encore au roster ; « Une de l'accueil » crée un commit à chaque lancement, même sans changement.
