@@ -16,7 +16,7 @@ def main():
     inconnus = [n for n in noms if n not in index or not persons[index[n]].get("photo")]
     if inconnus: sys.exit("Joueur inconnu ou sans photo : " + ", ".join(inconnus))
     ids = list(dict.fromkeys(index[n] for n in noms))
-    if len(ids) > 6: sys.exit("6 joueurs maximum")
+    if len(ids) > 5: sys.exit("5 joueurs maximum")
     forcer = None
     if ids or tableau != "automatique":
         forcer = {"joueurs": ids} if ids else {"une": tableau}
