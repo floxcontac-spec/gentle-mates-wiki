@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-26 14:09 — Validation plus rapide
+- Auteur : Claude
+- Modification : demande de l'utilisateur. Tests lancés en parallèle, seulement si `scripts/` ou les workflows changent ; suppression de l'installation de Node (déjà présent).
+- Fichiers : `.github/workflows/validate.yml`, `scripts/run_tests.py`
+- Vérification : les 93 tests passent avec le nouveau lanceur, en local. Durée sur GitHub non mesurée.
+
 ### 2026-12-26 13:44 — Récapitulatif du formulaire « Une de l'accueil »
 - Auteur : Claude
 - Modification : problème signalé (aucun changement visible). La page du lancement affiche le choix reçu et enregistré.
