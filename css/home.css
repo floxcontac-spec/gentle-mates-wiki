@@ -20,7 +20,7 @@
 .une-t{position:relative;aspect-ratio:1410/807;clip-path:inset(-20% 0 0 0)}
 .hz{position:absolute;display:block;aspect-ratio:600/900;outline:none}.hz img{width:100%;height:100%;display:block;pointer-events:none;transition:filter .25s}
 .hz:hover img,.hz:focus-visible img{filter:drop-shadow(0 0 2px #ff2e93) drop-shadow(0 0 10px rgba(255,46,147,.8))}
-.une-t:has(.hz:hover,.hz:focus-visible) .hz:not(:hover,:focus-visible) img{filter:grayscale(1) brightness(.5)}
+.une-t:has(.hz:hover,.hz:focus-visible) .hz:not(:hover,:focus-visible) img{filter:grayscale(.55) brightness(.75)}
 .h3tag{position:absolute;z-index:8;bottom:2.5%;transform:translateX(-50%);background:var(--p);color:#000;font:clamp(9px,1.9cqw,23px)/1.2 var(--d);text-transform:uppercase;padding:.15em .6em;pointer-events:none;white-space:nowrap;text-align:center}
 .h3tag small{display:block;font:700 .5em/1.3 var(--b)}.hz:hover+.h3tag,.hz:focus-visible+.h3tag{background:#fff}
 .une-ch{position:absolute;z-index:9;left:50%;bottom:12%;transform:translateX(-50%);width:max-content;max-width:94%;text-align:center;pointer-events:none}
