@@ -26753,6 +26753,36 @@
           "ret": "2026-12-24"
         },
         {
+          "d": "2026-12-06",
+          "p": "9e - 12e",
+          "t": "S-Tier",
+          "c": "Call of Duty League 2027: Kickoff Classic",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 3",
+          "o": "Los Angeles Thieves",
+          "tm": "Gentle Green",
+          "raw": "9th - 12th",
+          "src": "https://liquipedia.net/callofduty/Gentle_Green/Results",
+          "ret": "2026-12-26"
+        },
+        {
+          "d": "2026-12-05",
+          "p": "13e - 16e",
+          "t": "S-Tier",
+          "c": "Call of Duty League 2027: Kickoff Classic",
+          "u": "https://liquipedia.net/callofduty/Call_of_Duty_League/Season_8/Stage_1/Minor_1",
+          "pl": "",
+          "pr": "",
+          "s": "0 : 3",
+          "o": "M80 Boston",
+          "tm": "Gentle Pink",
+          "raw": "13th - 16th",
+          "src": "https://liquipedia.net/callofduty/Gentle_Pink/Results",
+          "ret": "2026-12-26"
+        },
+        {
           "d": "2026-11-22",
           "p": "4e",
           "t": "A-Tier",
