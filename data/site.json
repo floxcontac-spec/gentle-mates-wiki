@@ -22,13 +22,14 @@
     "cod_watermark": "images/other/cod-watermark.webp"
   },
   "hero": {
+    "photos": {"nami": "images/players/nami-2.webp", "marinelord": "images/players/marinelord-2.webp", "diamondcon": "images/players/diamondcon-2.webp", "rax": "images/players/rax-2.webp"},
     "ids": {"valorant": "boaster", "valorant-game-changers": "nami", "rocket-league": "vatira", "fortnite": "pollo", "fortnite-2": "akiira", "call-of-duty-warzone": "enkeo"},
     "jours_champion": 3,
     "groupes": [["sky", "pollo", "scroll"], ["vanyak3kk", "akiira", "rax"]],
     "reglages": {"vanyak3kk": [210, 112, 165], "rax": [246, 58, 136]},
     "rotation": [
       {"jeu": "valorant", "ids": ["ruxic", "alfajer", "boaster", "kozzy", "magnum"], "slots": [[177, 573, 162, 2], [440, 524, 215, 3], [720, 496, 202, 5], [984, 544, 173, 3], [1199, 574, 203, 2]], "nom": "valorant"},
-      {"mix": 1, "ids": ["wawa", "marinelord"], "slots": [[472, 471, 164, 3], [951, 498, 178, 3]], "nom": "wawa-marinelord"},
+      {"mix": 1, "ids": ["wawa", "marinelord"], "slots": [[472, 471, 164, 3], [951, 498, 178, 3]], "nom": "wawa-marinelord", "miroir": ["marinelord"]},
       {"jeu": "rocket-league", "ids": ["atow", "vatira", "zen"], "slots": [[388, 484, 213, 3], [710, 440, 232, 5], [987, 478, 229, 3]], "nom": "rocket-league"},
       {"jeu": "call-of-duty-academy", "equipe": "Gentle Green", "ids": ["craze", "diamondcon", "flames", "gwinn"], "slots": [[308, 503, 180, 2], [563, 516, 169, 4], [845, 517, 178, 5], [1120, 501, 180, 2]], "nom": "gentle-green"},
       {"mix": 1, "ids": ["marinelord", "zen", "wens"], "slots": [[395, 556, 165, 3], [704, 446, 231, 5], [1046, 510, 179, 3]], "nom": "mixte-zen"},
@@ -36,7 +37,7 @@
       {"jeu": "fortnite", "groupe": 0, "ids": ["sky", "pollo", "scroll"], "slots": [[409, 551, 149, 3], [707, 535, 163, 5], [1002, 551, 145, 3]], "nom": "fortnite-1"},
       {"jeu": "teamfight-tactics", "ids": ["double61", "jedusor", "l3scoco", "gobosteur"], "slots": [[246, 555, 173, 2], [540, 550, 180, 4], [849, 581, 193, 5], [1150, 539, 185, 2]], "nom": "tft"},
       {"jeu": "call-of-duty", "ids": ["04", "joedeceives", "drazah", "abuzah"], "slots": [[253, 528, 159, 2], [583, 544, 162, 4], [834, 521, 146, 5], [1145, 550, 151, 2]], "nom": "call-of-duty"},
-      {"mix": 1, "ids": ["marinelord", "jedusor", "wawa"], "slots": [[409, 551, 149, 3], [707, 535, 163, 5], [1002, 551, 145, 3]], "nom": "mixte-tft"},
+      {"mix": 1, "ids": ["wawa", "jedusor", "marinelord"], "slots": [[420, 505, 185, 3], [705, 525, 185, 5], [995, 505, 185, 3]], "nom": "mixte-tft", "miroir": ["marinelord"]},
       {"jeu": "call-of-duty-academy", "equipe": "Gentle Pink", "ids": ["kb", "manny", "prodahh", "ruper"], "slots": [[288, 530, 171, 2], [564, 521, 158, 5], [820, 508, 168, 4], [1110, 512, 163, 2]], "nom": "gentle-pink"},
       {"jeu": "call-of-duty-warzone", "ids": ["gromalok", "enkeo", "niasen"], "slots": [[352, 496, 192, 3], [719, 437, 166, 5], [1031, 472, 169, 3]], "nom": "warzone"},
       {"jeu": "fortnite", "groupe": 1, "ids": ["vanyak3kk", "akiira", "rax"], "slots": [[405, 505, 190, 3], [705, 540, 190, 5], [1005, 505, 190, 3]], "nom": "fortnite-2"},
@@ -47,8 +48,7 @@
       "2": [[472, 471, 164, 3], [951, 498, 178, 3]],
       "3": [[409, 551, 149, 3], [707, 535, 163, 5], [1002, 551, 145, 3]],
       "4": [[308, 503, 180, 2], [563, 516, 169, 4], [845, 517, 178, 5], [1120, 501, 180, 2]],
-      "5": [[177, 573, 162, 2], [440, 524, 215, 3], [720, 496, 202, 5], [984, 544, 173, 3], [1199, 574, 203, 2]],
-      "6": [[400, 490, 150, 2], [705, 460, 150, 2], [1010, 490, 150, 2], [250, 570, 170, 4], [705, 550, 180, 5], [1160, 570, 170, 4]]
+      "5": [[177, 573, 162, 2], [440, 524, 215, 3], [720, 496, 202, 5], [984, 544, 173, 3], [1199, 574, 203, 2]]
     }
   }
 }
