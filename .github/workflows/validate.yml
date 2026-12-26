@@ -11,10 +11,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0, filter: "blob:none" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - uses: actions/setup-node@v4
-        with: { node-version: 22 }
       - run: pip install pillow
       - name: Données (JSON, références, doublons, Base64 interdit)
         run: python3 scripts/validate.py
@@ -24,5 +23,17 @@ jobs:
         run: python3 -m py_compile scripts/*.py
       - name: Syntaxe JavaScript
         run: for f in js/*.js; do node --check "$f"; done
-      - name: Tests des scripts d'automatisation
-        run: python3 -m unittest discover -s scripts/tests
+      # Les tests (les plus longs) ne tournent que si le code change, ou si la validation est lancée à la main.
+      - name: Le code a-t-il changé ?
+        id: code
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$BASE" ] && git cat-file -e "$BASE^{commit}" 2>/dev/null && git diff --quiet "$BASE" HEAD -- scripts .github/workflows; then
+            echo "tests=non" >> "$GITHUB_OUTPUT"
+          else
+            echo "tests=oui" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Tests des scripts d'automatisation (en parallèle)
+        if: steps.code.outputs.tests == 'oui'
+        run: python3 scripts/run_tests.py
