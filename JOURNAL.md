@@ -10,6 +10,18 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-26 12:56 — Photos de Nami et MarineLord, victoires Fortnite, relance du déploiement
+- Auteur : Claude
+- Modification : demande de l'utilisateur. Photos officielles pour la une ; une victoire Fortnite n'affiche que les vainqueurs encore au roster ; « Une de l'accueil » crée un commit à chaque lancement, même sans changement.
+- Fichiers : `images/players/nami-2.webp`, `images/players/marinelord-2.webp`, `data/site.json`, `js/hero.js`, `.github/workflows/une.yml`
+- Vérification : validation et captures en local. La cause de l'échec de déploiement avec `mixte-zen` n'est pas confirmée.
+
+### 2026-12-26 12:50 — Corrections de la une
+- Auteur : Claude
+- Modification : demande de l'utilisateur. Grisé plus léger, joueurs descendus jusqu'en bas, cheveux sans effet miroir, MarineLord retourné, 5 joueurs maximum (Fortnite global retiré), nouvelle photo de Diamondcon imposée à la une, déploiement avec second essai.
+- Fichiers : `js/hero.js`, `css/home.css`, `scripts/hero_images.py`, `scripts/une.py`, `data/site.json`, `.github/workflows/une.yml`, `.github/workflows/deploy.yml`
+- Vérification : validation, tests et captures en local. La correction du déploiement n'est pas vérifiée sur GitHub.
+
 ### 2026-12-26 00:19 — Formulaire « Une de l'accueil »
 - Auteur : Claude
 - Modification : demande de l'utilisateur. Formulaire pour choisir le tableau ou des joueurs, avec simulation de victoire (mention « simulation », fin à minuit).
