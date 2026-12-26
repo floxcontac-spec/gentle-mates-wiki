@@ -46,6 +46,10 @@ L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même :
 - Choix manuel : formulaire « Une de l'accueil » (`une.yml`, `scripts/une.py`, `hero.forcer`) ; il passe avant les vraies victoires.
 - En local, lancer ce script avant de tester. Aperçus : `?une=rocket-league`, `?date=2026-12-20`.
 
+## Application (PWA)
+- `manifest.json`, `service-worker.js`, icônes et logo de chargement dans `images/app/`. Le logo du wiki ne sert qu'à ces usages.
+- Nouveau fichier dans `css/`, `js/` ou `data/` : l'ajouter à `SOCLE` dans `service-worker.js`.
+
 ## Architecture
 ```
 index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier
