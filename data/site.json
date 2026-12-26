@@ -22,6 +22,7 @@
     "cod_watermark": "images/other/cod-watermark.webp"
   },
   "hero": {
+    "forcer": {"une": "mixte-zen"},
     "photos": {"nami": "images/players/nami-2.webp", "marinelord": "images/players/marinelord-2.webp", "diamondcon": "images/players/diamondcon-2.webp", "rax": "images/players/rax-2.webp"},
     "ids": {"valorant": "boaster", "valorant-game-changers": "nami", "rocket-league": "vatira", "fortnite": "pollo", "fortnite-2": "akiira", "call-of-duty-warzone": "enkeo"},
     "jours_champion": 3,
