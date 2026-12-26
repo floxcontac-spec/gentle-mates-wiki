@@ -22,7 +22,7 @@
     "cod_watermark": "images/other/cod-watermark.webp"
   },
   "hero": {
-    "forcer": {"une": "mixte-tft"},
+    "forcer": {"une": "mixte-zen"},
     "ids": {"valorant": "boaster", "valorant-game-changers": "nami", "rocket-league": "vatira", "fortnite": "pollo", "fortnite-2": "akiira", "call-of-duty-warzone": "enkeo"},
     "jours_champion": 3,
     "groupes": [["sky", "pollo", "scroll"], ["vanyak3kk", "akiira", "rax"]],
