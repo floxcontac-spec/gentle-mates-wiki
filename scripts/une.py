@@ -30,6 +30,11 @@ def main():
     json.loads(texte)
     open(path, "w", encoding="utf-8").write(texte)
     print("Une :", forcer or "automatique")
+    resume = os.environ.get("GITHUB_STEP_SUMMARY")   # affiché sur la page du lancement
+    if resume:
+        with open(resume, "a", encoding="utf-8") as fh:
+            fh.write(f"### Une enregistrée : {forcer or 'rotation normale (aucun choix)'}\n"
+                     f"Reçu du formulaire : tableau `{tableau}`, joueurs `{', '.join(noms) or '-'}`, simulation `{victoire}`\n")
 
 if __name__ == "__main__":
     main()
