@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-27 00:41 — Logo du wiki : écran de chargement, favicon et PWA
+- Auteur : Claude
+- Modification : demande de l'utilisateur. Cœur du logo déplacé sur le premier i ; écran de chargement ; favicon ; installation sur l'écran d'accueil et mode hors connexion.
+- Fichiers : `index.html`, `manifest.json`, `service-worker.js`, `images/app/`, `.github/workflows/deploy.yml`, `CLAUDE.md`
+- Vérification : en local, sous un sous-chemin, avec coupure réseau. Pas testé sur iPhone ni en ligne.
+
 ### 2026-12-26 14:09 — Validation plus rapide
 - Auteur : Claude
 - Modification : demande de l'utilisateur. Tests lancés en parallèle, seulement si `scripts/` ou les workflows changent ; suppression de l'installation de Node (déjà présent).
