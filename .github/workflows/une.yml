@@ -37,5 +37,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/site.json
           git commit --allow-empty -m "Une de l'accueil"
-          git pull --rebase --keep-empty origin main && git push origin HEAD:main
+          # une commande par ligne : si l'envoi échoue, le lancement doit s'afficher en erreur
+          git pull --rebase origin main
+          git push origin HEAD:main
           gh workflow run deploy.yml --ref main
