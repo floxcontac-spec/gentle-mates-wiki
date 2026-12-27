@@ -147,6 +147,7 @@ Tout passe par **Pull Request**, sauf `fetch-matches.yml`, `palmares-auto.yml` e
 - `profils-maj.yml` (à la demande, tout de suite ou à une heure choisie) : toutes les fiches depuis Liquipedia ; file dans `scripts/profils_file.json` ; cas douteux en Pull Request.
 - `palmares-auto.yml` (chaque jour à 3 h 17, heure de Paris, ou à la main) : Liquipedia → `games.json` (titres, résultats, joueurs). Les cas douteux (conflit, incertitude, date future) vont dans une Pull Request. `data/sources.json > palmares` : `depuis` (`AAAA-MM-JJ`, vide = tout) et `ignorer` (codes refusés).
 - `fetch-matches.yml` (toutes les 3 h) : PandaScore → `matches.json > auto`, publié directement puis déploiement. Secret `PANDASCORE_TOKEN` ; `data/sources.json > matches.pandascore` (`enabled`, `team_id` par section).
+- `calendrier-liquipedia.yml` (chaque jour à 5 h 41) : tournois des jeux absents de PandaScore → `matches.json > auto` (`allday`, `end`), publication directe. Jeux dans `data/sources.json > matches.liquipedia`.
 - `fetch-photos.yml` (lundi) : Liquipedia (liens `lq`). Variable `LIQUIPEDIA_USER_AGENT` obligatoire. Ne télécharge que les fichiers sous licence libre (`allowed_licenses`) ; les autres vont dans `photo-candidates.json` pour décision humaine (`accept_ids`). Ne remplace jamais une photo existante.
 - `fetch-feeds.yml` (toutes les 6 h) : flux RSS / YouTube déclarés dans `data/sources.json > feeds` (ajout seulement).
 - `validate.yml` : à chaque push / PR (JSON, références, doublons, Base64, poids des images, syntaxe JS, tests). `deploy.yml` : publication du site.
