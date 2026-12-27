@@ -112,3 +112,4 @@ dialog{max-width:900px}
 .prf .fiche span:first-child{color:#a8a8ad}
 .prf h2+p{padding-left:17px;max-width:none;font-size:14px}
 @media(max-width:680px){.prf{padding-left:11px}.prf-head{grid-template-columns:minmax(0,1fr);gap:20px}.prf-head::before{left:-11px;width:3px;height:90px}.prf-photo{width:100%;max-width:240px;justify-self:center}.prf .prf-title h1{font-size:56px}.prf-title{gap:14px}.prf-real{font-size:25px}.prf-info th,.prf-info td{padding:8px 12px}.prf h2{font-size:17px;padding-left:10px}.prf h2::after{margin-left:2px;min-width:16px}.prf .fiche{padding:2px 6px}.prf .fiche div{grid-template-columns:minmax(0,1fr)}.prf h2+p{padding-left:13px}}
+.eqlg{width:22px;height:22px;object-fit:contain;vertical-align:-5px;margin-right:8px}
