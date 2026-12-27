@@ -2,7 +2,7 @@
 // Les JSON sont exposés en variables globales sous les noms utilisés par le code historique.
 (function(){
   var FILES=["site","persons","games","matches","news","videos","media","club","sponsors","logos","flags","timeline"];
-  var SCRIPTS=["logos","state","core","games","players","sources","palmares","calendar","gallery","timeline","media","hero","pages","players-list","router","search","init"];
+  var SCRIPTS=["logos","state","core","games","players","sources","palmares","calendar","gallery","timeline","media","hero","chiffres","pages","players-list","router","search","init"];
   var fail=function(msg){
     var a=document.getElementById("app");
     if(a)a.innerHTML='<div class="warn"><b>Le site n’a pas pu charger ses données.</b><p>'+msg+'</p><p>Si vous ouvrez le fichier directement (file://), lancez un serveur local : <code>python3 -m http.server</code> puis ouvrez http://localhost:8000.</p></div>';
@@ -24,7 +24,7 @@
     Object.assign(window,{
       SITE_ASSETS:site.assets,LOGO:site.assets.logo,LOGO2:site.assets.logo2,PICTO:site.assets.picto,
       DONATE_URL:site.donate_url,YT_CHANNEL_ID:site.youtube_channel_id,FEATURED:site.featured,NAV:site.nav,
-      HERO:site.hero,HIMG:d.heroimg,
+      HERO:site.hero,ENTETES:site.entetes||{},HIMG:d.heroimg,
       GMD:{persons:d.persons,games:d.games.data},
       GAMES:d.games.games,FGCAT:d.games.fighting_games_category,FG:d.games.fighting_games_subgames,NOTES:d.games.notes,
       MATCHES:d.matches.manual,LIQUIPEDIA_MATCHES:d.matches.auto,
