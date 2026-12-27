@@ -35,3 +35,24 @@
 .vid h3{margin:10px 0 4px;padding:0;line-height:1.3;height:2.6em;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis}
 .vid small{display:block;color:var(--mu)}
 a.vid:hover h3{color:var(--p)}
+
+/* News et vidéos : cartes « coupe maillot », toutes de la même taille. --n = cartes visibles à la fois */
+.galw:has(>.cartes){container-type:inline-size;--n:1}
+@media(min-width:600px){.galw:has(>.cartes){--n:2}}
+@media(min-width:980px){.galw:has(>.cartes){--n:3}}
+.gal.cartes{--w:calc((100cqw - (var(--n) - 1)*16px)/var(--n));--ih:calc(var(--w)*9/16);--ah:calc(var(--ih) + 112px);scroll-snap-type:x mandatory}
+.gal.cartes>*{width:var(--w);height:var(--ah);box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:always;border:0;background:none;overflow:hidden}
+.gal.cartes .art{--ih:calc(var(--w)*9/16);--ah:calc(var(--ih) + 112px);height:var(--ah)}
+.gal.cartes .vid{display:flex;flex-direction:column}.gal.cartes .vt{order:-2}
+.gal.cartes .im,.gal.cartes .vt{flex:none;aspect-ratio:auto;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
+.gal.cartes .art.h{width:var(--w)}.gal.cartes .art.h .im,.gal.cartes .vt{width:100%;height:var(--ih)}
+.gal.cartes .art.h .tx{height:auto;flex:1;min-height:0;padding:0;overflow:visible;position:relative}
+.gal.cartes .art.h .tx h3{margin-top:8px}
+.gal.cartes .art.v{gap:10px}
+.gal.cartes .art.v .im{height:100%;width:min(calc(var(--ah)*var(--r,.8)),73%)}
+.gal.cartes .art.v .tx{flex:1;width:auto;padding:2px 0 0}
+.gal.cartes small{align-self:flex-start;flex:none;position:relative;background:var(--p);color:#000;font:400 14px/1 var(--d);text-transform:uppercase;white-space:nowrap;padding:5px 14px 4px 10px;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.gal.cartes .art.h small,.gal.cartes .vid small{order:-1;margin:-11px 0 0 10px}
+.gal.cartes .art.v small{white-space:normal;max-width:100%;line-height:1.15;margin:6px 0 2px;font-size:11.5px;padding:5px 9px 4px 6px}
+.gal.cartes .vid h3{flex:none;height:auto;margin:8px 0 0;font-size:22px;line-height:1.15}
+@media(max-width:600px){.gal.cartes .vid h3{font-size:20px}}
