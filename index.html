@@ -50,8 +50,7 @@
 <script>(function(){
 // Retire l'écran de chargement quand la page est affichée (1 s minimum, pour voir l'animation).
 var s=document.getElementById("splash"),a=document.getElementById("app"),debut=Date.now(),fait=false;
-function fin(){if(fait)return;fait=true;setTimeout(function(){s.className="fini";setTimeout(function(){s.remove()},500)},Math.max(0,1000-(Date.now()-debut)))}
-new MutationObserver(function(m,o){if(!a.children.length)return;o.disconnect();
+function fin(){if(fait)return;fait=true;setTimeout(function(){s.className="fini";setTimeout(function(){s.remove()},500)},Math.max(0,1500-(Date.now()-debut)))}new MutationObserver(function(m,o){if(!a.children.length)return;o.disconnect();
 var images=[].slice.call(a.querySelectorAll(".une img"));
 Promise.all(images.map(function(i){return i.complete?1:new Promise(function(r){i.onload=i.onerror=r})})).then(fin);setTimeout(fin,3000)}).observe(a,{childList:true});
 setTimeout(fin,7000);
