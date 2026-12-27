@@ -5,10 +5,11 @@
   },
   "matches": {
     "pandascore": {
-      "enabled": false,
+      "enabled": true,
       "teams": [
         {"slug": "valorant", "game": "VALORANT", "team_id": null, "name": "Gentle Mates"},
-        {"slug": "rocket-league", "game": "Rocket League", "team_id": null, "name": "Gentle Mates"}
+        {"slug": "rocket-league", "game": "Rocket League", "team_id": null, "name": "Gentle Mates"},
+        {"slug": "call-of-duty", "game": "Call of Duty", "team_id": null, "name": "Paris Gentle Mates"}
       ]
     }
   },
