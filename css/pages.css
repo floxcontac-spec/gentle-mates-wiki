@@ -81,3 +81,18 @@ a.ev{display:block;color:inherit}a.ev:hover h3,a.ev:focus-visible h3{color:var(-
 .fpanel[hidden]{display:none}
 .fpanel .ccats{flex-basis:100%}
 @media(max-width:600px){.bar .fld{flex:1 1 0;min-width:0}}
+
+/* En-tête des pages de jeu (réglages : data/site.json > entetes) */
+.ent{position:relative;container-type:inline-size;margin:52px 0 16px;display:flex;min-height:320px}
+.ent-fond{position:absolute;inset:0;overflow:hidden;background:#0c0a0d}
+.ent-wm{position:absolute;right:-4%;top:-10%;height:120%;width:55%;opacity:.13;display:flex;align-items:center;justify-content:center}.ent-wm>*{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain}
+.ent-bande{position:absolute;left:0;top:0;bottom:0;width:28%;background:var(--c);clip-path:polygon(0 0,100% 0,76% 100%,0 100%);display:flex;align-items:center;justify-content:center;padding-right:5%}
+.ent-bande>*{width:60%!important;height:50%!important;max-width:none!important;max-height:none!important;object-fit:contain;background-position:center!important;filter:brightness(0) invert(1)}
+.ent-img{position:absolute;left:-1%;bottom:0;width:34%;height:calc(100% + 52px);object-fit:contain;object-position:bottom;filter:drop-shadow(12px 4px 14px rgba(0,0,0,.65))}
+.ent-tx{position:relative;margin-left:35%;padding:28px 18px;align-self:center;min-width:0;flex:1}
+.ent-tx h1{margin:0 0 18px;padding:0;background:none;clip-path:none;transform:none;color:#fff;font-size:clamp(30px,7cqw,76px);line-height:1.05;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ent-tx h1::before,.ent-tx h1::after{content:none}
+.ent dl{margin:0}.ent dl div{display:flex;align-items:baseline;gap:16px;margin-top:6px;flex-wrap:wrap}
+.ent dt{width:130px;color:var(--mu);font-size:12px;font-weight:600;text-transform:uppercase}.ent dd{margin:0;font:400 28px/1.2 var(--d)}
+.ent dl.multi dd{font:600 14px/1.4 var(--b)}
+@media(max-width:600px){.ent{min-height:230px;margin-top:40px}.ent-bande{width:36%}.ent-img{width:46%;left:-4%;height:calc(100% + 32px);max-height:270px}.ent-tx{margin-left:42%;padding:16px 8px}.ent-tx h1{font-size:clamp(24px,9.5cqw,40px);margin-bottom:10px;gap:8px}.ent dl div{display:block}.ent dt{width:auto;font-size:10px}.ent dd{font-size:19px}}
