@@ -66,3 +66,19 @@ a.vid:hover h3{color:var(--p)}
 .galw:has(>.cartes)>.ga::after{content:"";display:block;width:9px;height:9px;margin:auto;border:solid #fff;border-width:3px 3px 0 0;transform:translateX(-3px) rotate(45deg)}
 .galw:has(>.cartes)>.ga.l::after{transform:translateX(3px) rotate(-135deg)}
 @media(hover:hover){.galw:has(>.cartes)>.ga:hover{background:rgba(255,46,147,.7)}}
+
+/* Chiffres clés */
+.cle{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.cle a{position:relative;overflow:hidden;min-height:230px;padding:18px 16px 14px;display:flex;flex-direction:column;align-items:flex-start;color:var(--tx);background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.025) 22px 24px),linear-gradient(150deg,#2a0f1d,#100c12 60%);border-top:3px solid var(--p);clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%);transition:filter .2s}
+.cle a:hover,.cle a:focus-visible{filter:brightness(1.25)}
+.cle img{position:absolute;right:-30px;bottom:0;height:88%;object-fit:contain;-webkit-mask:linear-gradient(90deg,transparent,#000 35%);mask:linear-gradient(90deg,transparent,#000 35%)}
+.cle b,.cle .tag,.cle p,.cle .go{position:relative;z-index:1;text-shadow:0 0 8px #000}
+.cle b{font:400 60px/1.1em var(--d);white-space:nowrap}
+.cle .roue{display:inline-block;height:1.1em;overflow:hidden;vertical-align:top;font-style:normal}.cle .roue u{display:block;text-decoration:none}.cle .roue span{display:block;height:1.1em;text-align:center}
+.cle.boum b{animation:boum .45s}@keyframes boum{40%{transform:scale(1.12);color:var(--p)}}
+.cle .tag{background:var(--p);color:#000;text-shadow:none;font:400 16px/1.2 var(--d);text-transform:uppercase;padding:3px 10px}
+.cle p{margin:12px 0;font-size:13px;line-height:1.45;max-width:64%}.cle em{font-style:normal;font-weight:700;color:#fff}
+.cle .go{margin-top:auto;color:var(--p);font-size:13px;font-weight:600}
+.cle .barres{display:flex;align-items:flex-end;gap:8px;font-size:11px}.cle .barres>span{display:flex;flex-direction:column;align-items:center;white-space:nowrap}.cle .barres u{display:block;width:22px;background:var(--p)}
+@media(max-width:900px){.cle{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.cle{gap:8px}.cle a{padding:12px 10px;min-height:220px}.cle b{font-size:40px}.cle .tag{font-size:13px}.cle p{max-width:100%;font-size:12px}.cle img{height:55%;opacity:.45}}
