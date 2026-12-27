@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-27 22:40 — Matchs publiés automatiquement
+- Auteur : Claude
+- Modification : demande de l'utilisateur (aucune saisie ni validation à la main). Les matchs sont publiés directement, sans Pull Request ; PandaScore activé ; section Call of Duty ajoutée. L'option « derniers résultats » du formulaire est retirée. Il reste à créer le secret `PANDASCORE_TOKEN` et à renseigner les `team_id`.
+- Fichiers : `.github/workflows/fetch-matches.yml`, `data/sources.json`, `CLAUDE.md`
+- Vérification : validation et tests en local. Pas testé sur GitHub ni avec la vraie API PandaScore.
+
 ### 2026-12-27 20:20 — Chiffres clés animés et en-tête des jeux
 - Auteur : Claude
 - Modification : choix de l'utilisateur (cartes « avec les joueurs » et en-tête « bande verticale »). Image de Phoenix pour VALORANT.
