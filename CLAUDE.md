@@ -50,6 +50,9 @@ L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même :
 - `manifest.json`, `service-worker.js`, icônes et logo de chargement dans `images/app/`. Le logo du wiki ne sert qu'à ces usages.
 - Nouveau fichier dans `css/`, `js/` ou `data/` : l'ajouter à `SOCLE` dans `service-worker.js`.
 
+## Logos des anciennes équipes
+- `data/equipes.json` : `"Nom exact de l'équipe": "fichier.png"`, image dans `images/teams/`. Valeur vide = pas de logo.
+
 ## Architecture
 ```
 index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier
