@@ -26,7 +26,7 @@ def merge(auto, fresh, now):
         old = by.get(m["id"])
         if old and complete(old) and not complete(m): continue          # ne jamais dégrader une donnée fiable
         by[m["id"]] = {**old, **{k: v for k, v in m.items() if v not in ("", None, [])}} if old else m
-    keep = [m for m in by.values() if datetime.datetime.fromisoformat(m["start"]) > now - datetime.timedelta(hours=12)]
+    keep = [m for m in by.values() if datetime.datetime.fromisoformat(m.get("end") or m["start"]) > now - datetime.timedelta(hours=12)]
     return sorted(keep, key=lambda m: m["start"])
 
 def run(token, get=http_json, now=None):
