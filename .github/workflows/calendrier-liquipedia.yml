@@ -1,0 +1,40 @@
+name: Calendrier (Liquipedia)
+on:
+  schedule:
+    - cron: "41 5 * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: liquipedia-import
+  cancel-in-progress: false
+jobs:
+  calendrier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Lire les tournois sur Liquipedia
+        env:
+          LIQUIPEDIA_USER_AGENT: ${{ vars.LIQUIPEDIA_USER_AGENT }}
+        run: python3 scripts/calendrier_liquipedia.py
+      - name: Valider avant toute publication
+        run: python3 scripts/validate.py
+      - name: Publier
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/matches.json; then echo "Rien de nouveau à publier."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json
+          git commit -m "data: calendrier Liquipedia"
+          git pull --rebase origin main
+          python3 scripts/validate.py
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
