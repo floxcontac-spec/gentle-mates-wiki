@@ -93,7 +93,7 @@ for lst in ("manual","auto"):
         try: datetime.fromisoformat(m["start"].replace("Z", "+00:00"))
         except Exception: E(f"matches.{lst}[{i}] : « start » invalide (ISO 8601 avec fuseau, ex. 2026-11-05T18:00:00+01:00)")
         if lst == "auto" and not (m.get("id") and m.get("source")): E(f"matches.auto[{i}] : « id » et « source » obligatoires")
-        if not m.get("teams") or len(m["teams"]) < 2: W(f"matches.{lst}[{i}] : adversaire à confirmer")
+        if not m.get("allday") and (not m.get("teams") or len(m["teams"]) < 2): W(f"matches.{lst}[{i}] : adversaire à confirmer")
 for name, key in (("news","url"),("news","id"),("videos","id")):
     vals = [x.get(key) for x in D[name] if x.get(key)]
     if len(vals) != len(set(vals)): E(f"data/{name}.json : doublons sur « {key} »")
