@@ -10,7 +10,7 @@ const $=s=>document.querySelector(s),app=$("#app");
 const lg=s=>GLOGO[s]?`<span class="lg lgi lgi-${s} ${GINV.includes(s)?"inv":GINV2.includes(s)?"inv2":""}" role="img" aria-label="Logo"></span>`:`<span class="lg miss"></span>`;
 const lgs=s=>`<span class="lgs">${lg(s)}</span>`;
 const row=(h,slug,t,p,st,pk)=>`<a class="row" href="${h}">${lg(slug)}<div><h3 class="${t.length>16?"lh":""}">${t}</h3>${p?`<p>${p}</p>`:""}</div>${st?`<span class="st ${pk?"p":""}">${st}</span>`:""}</a>`;
-const crumb=(...a)=>`<div class="crumb"><a href="#accueil">Accueil</a> / ${a.join(" / ")}</div>`;
+const crumb=()=>""; // fil d'Ariane (Accueil / …) retiré de toutes les pages
 const empty=t=>`<div class="empty">${t}</div>`;
 const src=c=>`<div class="note">Source : ${c}. Informations non encore renseignées — <a href="#sources" style="text-decoration:underline">page Sources</a>.</div>`;
 const ini=n=>(n||"?")[0].toUpperCase();
@@ -30,3 +30,7 @@ const sibs=(slug,t)=>["titles","results"].flatMap(k=>((DATA[slug]||{})[k]||[]).m
 const merge=a=>a.filter(x=>x.slug!="fortnite"||sibs(x.slug,x.t)[0].t===x.t);
 const mRow=(x,sg)=>{const s=x.slug=="fortnite"?sibs(x.slug,x.t):[];if(s.length<2)return resRow(x.slug,x.kind,x.i,x.t,isWin(x),sg);const b=s[0];return resRow(b.slug,b.kind,b.i,{...b.t,pr:"",p:[...new Set(s.map(y=>y.t.p))].join(" · ")},isWin(b),sg)};
 const resRow=(slug,kind,i,t,win,sg)=>{const aw=kind=="awards";return `<button class="tt ${win?"win":""}" onclick="openR('${slug}','${kind}',${i})"><span class="y">${yr(t.d)}</span><div><h3>${aw?t.a:t.c}</h3><p>${sg?lgs(slug)+GN(slug)+" · ":""}${aw?t.c+" · "+t.pl:[t.t,t.tm,t.pr].filter(Boolean).join(" · ")}</p></div><span class="pl">${aw?"Distinction":t.p}</span></button>`};
+
+// Logo d'une équipe (data/equipes.json : "Nom de l'équipe": "fichier.png" dans images/teams/).
+const cleEq=n=>String(n).replace(/\s*\(.*?\)\s*$/,"").trim().toLowerCase();
+const logoEq=n=>{const k=Object.keys(EQUIPES).find(x=>cleEq(x)==cleEq(n));return k&&EQUIPES[k]?`<img class="eqlg" src="images/teams/${encodeURIComponent(EQUIPES[k])}" alt="" onerror="this.remove()">`:""};
