@@ -36,23 +36,33 @@
 .vid small{display:block;color:var(--mu)}
 a.vid:hover h3{color:var(--p)}
 
-/* News et vidéos : cartes « coupe maillot », toutes de la même taille. --n = cartes visibles à la fois */
+/* News et vidéos : style « coupe maillot ». Les news gardent les dimensions de css/layout.css
+   (affiche haute = affiche large + son titre). Vidéos toutes égales, --n visibles à la fois. */
 .galw:has(>.cartes){container-type:inline-size;--n:1}
 @media(min-width:600px){.galw:has(>.cartes){--n:2}}
 @media(min-width:980px){.galw:has(>.cartes){--n:3}}
-.gal.cartes{--w:calc((100cqw - (var(--n) - 1)*16px)/var(--n));--ih:calc(var(--w)*9/16);--ah:calc(var(--ih) + 112px);scroll-snap-type:x mandatory}
-.gal.cartes>*{width:var(--w);height:var(--ah);box-sizing:border-box;scroll-snap-align:start;scroll-snap-stop:always;border:0;background:none;overflow:hidden}
-.gal.cartes .art{--ih:calc(var(--w)*9/16);--ah:calc(var(--ih) + 112px);height:var(--ah)}
-.gal.cartes .vid{display:flex;flex-direction:column}.gal.cartes .vt{order:-2}
-.gal.cartes .im,.gal.cartes .vt{flex:none;aspect-ratio:auto;clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
-.gal.cartes .art.h{width:var(--w)}.gal.cartes .art.h .im,.gal.cartes .vt{width:100%;height:var(--ih)}
-.gal.cartes .art.h .tx{height:auto;flex:1;min-height:0;padding:0;overflow:visible;position:relative}
-.gal.cartes .art.h .tx h3{margin-top:8px}
-.gal.cartes .art.v{gap:10px}
-.gal.cartes .art.v .im{height:100%;width:min(calc(var(--ah)*var(--r,.8)),73%)}
-.gal.cartes .art.v .tx{flex:1;width:auto;padding:2px 0 0}
+/* Les bandes des flèches occupent les marges : elles ne recouvrent jamais la carte en cours */
+.galw:has(>.cartes){margin:0 -18px}
+.gal.cartes{scroll-snap-type:x mandatory;padding:0 26px;scroll-padding:0 26px}
+.gal.cartes>*{scroll-snap-align:start;scroll-snap-stop:always;border:0;background:none}
+.gal.cartes .im,.gal.cartes .vt{clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
 .gal.cartes small{align-self:flex-start;flex:none;position:relative;background:var(--p);color:#000;font:400 14px/1 var(--d);text-transform:uppercase;white-space:nowrap;padding:5px 14px 4px 10px;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 100%,0 100%)}
-.gal.cartes .art.h small,.gal.cartes .vid small{order:-1;margin:-11px 0 0 10px}
-.gal.cartes .art.v small{white-space:normal;max-width:100%;line-height:1.15;margin:6px 0 2px;font-size:11.5px;padding:5px 9px 4px 6px}
+.gal.cartes .art.h .tx{padding-top:0;overflow:visible}
+.gal.cartes .art.h small{order:-1;margin:-11px 0 0 10px}
+.gal.cartes .art.h h3{margin-top:7px}
+.gal.cartes .art.v{max-width:100%}
+.gal.cartes .art.v .im{height:var(--ah)}
+.gal.cartes .art.v .tx{flex:1 1 auto}
+.gal.cartes .art.v small{margin-top:8px}
+@media(max-width:600px){.gal.cartes .art.v{gap:8px}.gal.cartes .art.v .tx{flex-basis:0}.gal.cartes .art.v small{font-size:12.5px;padding-right:12px}}
+.gal.cartes .vid{--w:calc((100cqw - 52px - (var(--n) - 1)*16px)/var(--n));--ih:calc(var(--w)*9/16);width:var(--w);height:calc(var(--ih) + 112px);box-sizing:border-box;overflow:hidden;display:flex;flex-direction:column}
+.gal.cartes .vt{order:-2;flex:none;aspect-ratio:auto;width:100%;height:var(--ih)}
+.gal.cartes .vid small{order:-1;margin:-11px 0 0 10px}
 .gal.cartes .vid h3{flex:none;height:auto;margin:8px 0 0;font-size:22px;line-height:1.15}
 @media(max-width:600px){.gal.cartes .vid h3{font-size:20px}}
+/* Flèches : bandes translucides sur toute la hauteur, identiques sur tous les appareils */
+.galw:has(>.cartes)>.ga{top:0;bottom:0;width:24px;height:auto;padding:0;border:0;border-radius:0;background:rgba(0,0,0,.55);font-size:0;text-shadow:none;-webkit-tap-highlight-color:transparent}
+.galw:has(>.cartes)>.ga.l{left:0}.galw:has(>.cartes)>.ga.r{right:0}
+.galw:has(>.cartes)>.ga::after{content:"";display:block;width:9px;height:9px;margin:auto;border:solid #fff;border-width:3px 3px 0 0;transform:translateX(-3px) rotate(45deg)}
+.galw:has(>.cartes)>.ga.l::after{transform:translateX(3px) rotate(-135deg)}
+@media(hover:hover){.galw:has(>.cartes)>.ga:hover{background:rgba(255,46,147,.7)}}
