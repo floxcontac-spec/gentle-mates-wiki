@@ -7,7 +7,7 @@ const SOCLE = [
   "./", "manifest.json", "images/app/logo-splash.webp",
   ...liste("css", "base layout players pages home", ".css?v=__V__"),
   ...liste("js", "boot logos state core games players sources palmares calendar gallery timeline media hero pages players-list router search init", ".js?v=__V__"),
-  ...liste("data", "site persons games matches news videos media club sponsors logos flags timeline", ".json")
+  ...liste("data", "site persons games matches news videos media club sponsors logos flags timeline equipes", ".json")
 ];
 
 self.addEventListener("install", e => e.waitUntil((async () => {
