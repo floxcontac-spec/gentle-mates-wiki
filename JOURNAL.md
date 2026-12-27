@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-27 14:47 — News et vidéos : design « coupe maillot »
+- Auteur : Claude
+- Modification : design B choisi par l'utilisateur ; cartes de même taille ; flèches et balayage calés sur les cartes.
+- Fichiers : `css/home.css`, `js/gallery.js`, `js/pages.js`
+- Vérification : validation et navigateur local en trois largeurs. Pas testé sur téléphone réel ni en ligne.
+
 ### 2026-12-27 01:53 — Fil d'Ariane, logos d'équipes, jeux arrêtés, jeux de l'accueil
 - Auteur : Claude
 - Modification : demande de l'utilisateur. Fil d'Ariane retiré ; logos des anciennes équipes via `data/equipes.json` ; dernier roster affiché sur LoL et CS2 ; Call of Duty à la place de Game Changers sur l'accueil.
