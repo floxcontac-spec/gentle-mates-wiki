@@ -53,6 +53,9 @@ L'utilisateur parle français et met souvent les fichiers sur GitHub lui-même :
 ## Logos des anciennes équipes
 - `data/equipes.json` : `"Nom exact de l'équipe": "fichier.png"`, image dans `images/teams/`. Valeur vide = pas de logo.
 
+## En-têtes des jeux
+- `data/site.json > entetes` : `"slug": {"image": "images/headers/….webp", "couleur": "#…"}`. Sans entrée : logo du jeu dans une bande rose.
+
 ## Architecture
 ```
 index.html            squelette (en-tête, pied de page, 2 <dialog>) — ne pas modifier
