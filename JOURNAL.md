@@ -10,6 +10,18 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-27 22:56 — Call of Duty Academy sur PandaScore
+- Auteur : Claude
+- Modification : identifiants de Gentle Green et Gentle Pink fournis par l'utilisateur. L'Academy passe de Liquipedia à PandaScore.
+- Fichiers : `data/sources.json`
+- Vérification : validation et tests en local. Pas testé avec la vraie API.
+
+### 2026-12-27 22:51 — Calendrier : PandaScore configuré et tournois Liquipedia
+- Auteur : Claude
+- Modification : identifiants PandaScore fournis par l'utilisateur (VALORANT, VALORANT GC, Rocket League, Call of Duty). Les autres jeux affichent leurs tournois à venir ou en cours lus sur Liquipedia.
+- Fichiers : `data/sources.json`, `scripts/calendrier_liquipedia.py`, `scripts/fetch_matches.py`, `scripts/validate.py`, `scripts/tests/test_calendrier.py`, `.github/workflows/calendrier-liquipedia.yml`, `js/calendar.js`, `js/pages.js`, `CLAUDE.md`
+- Vérification : validation, tests et syntaxe JS en local. Pas testé avec le vrai Liquipedia ni sur GitHub ; affichage non vérifié en navigateur.
+
 ### 2026-12-27 22:40 — Matchs publiés automatiquement
 - Auteur : Claude
 - Modification : demande de l'utilisateur (aucune saisie ni validation à la main). Les matchs sont publiés directement, sans Pull Request ; PandaScore activé ; section Call of Duty ajoutée. L'option « derniers résultats » du formulaire est retirée. Il reste à créer le secret `PANDASCORE_TOKEN` et à renseigner les `team_id`.
