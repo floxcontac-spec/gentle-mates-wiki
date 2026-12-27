@@ -15,7 +15,7 @@ ${heroScene()}
 <h2>Matchs à l’affiche</h2>${u.length?grouped(u):nomatch}
 <h2>Derniers résultats</h2><!-- Seuls les tournois de tier S et A sont affichés dans « Derniers résultats ». -->${recent()}
 <h2>Dernières vidéos</h2>${VIDEOS.length?cartes(VIDEOS.slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))).map(v=>`<a class="vid" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener"><div class="vt"><img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy"></div><h3>${esc(v.title)}</h3><small>${jd({join:v.date})?fdate(v.date):v.date||""}</small></a>`).join("")):empty("Aucune vidéo affichée pour le moment : la mise à jour automatique nécessite une connexion serveur au flux de la chaîne YouTube officielle de Gentle Mates (voir YT_CHANNEL_ID). Aucune vidéo n’est inventée.")}<h2>Jeux</h2><div class="rows big">${["valorant","call-of-duty","rocket-league","fortnite"].map(s=>GAMES.find(g=>g[0]==s)).filter(Boolean).map(g=>row("#jeux/"+g[0],g[0],g[1],"")).join("")}</div><p><a href="#jeux" style="color:var(--p);font-weight:600">Voir tous les jeux</a></p>
-<h2>Chiffres clés</h2><div class="strip">${statStrip()}</div>`},
+<h2>Chiffres clés</h2>${chiffresCles()}`},
 jeux:()=>`<h1>Jeux</h1><p>Retrouvez l’ensemble des jeux sur lesquels Gentle Mates possède ou a possédé un roster, avec leurs joueurs actuels et anciens, leur historique et leurs résultats compétitifs.</p>
 <div class="rows big">${GAMES.filter(g=>!g[3]).map(g=>row("#jeux/"+g[0],g[0],g[1],"")).join("")}</div>
 <div class="ancien">Anciens jeux</div><div class="rows big">${GAMES.filter(g=>g[3]).map(g=>row("#jeux/"+g[0],g[0],g[1],"","Ancien jeu")).join("")}</div>
