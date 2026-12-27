@@ -16,8 +16,10 @@
   };
   // data/hero-images.json est créé au déploiement : son absence ne doit pas bloquer le site.
   var heroimg=get("hero-images").catch(function(e){console.warn(e.message);return{}});
-  Promise.all(FILES.map(get).concat(heroimg)).then(function(D){
-    var d={};FILES.forEach(function(f,i){d[f]=D[i]});d.heroimg=D[FILES.length];
+  // data/equipes.json est rempli à la main : une erreur dedans ne doit pas bloquer le site.
+  var equipes=get("equipes").catch(function(e){console.warn(e.message);return{}});
+  Promise.all(FILES.map(get).concat(heroimg,equipes)).then(function(D){
+    var d={};FILES.forEach(function(f,i){d[f]=D[i]});d.heroimg=D[FILES.length];window.EQUIPES=D[FILES.length+1];
     var site=d.site,logos=d.logos;
     Object.assign(window,{
       SITE_ASSETS:site.assets,LOGO:site.assets.logo,LOGO2:site.assets.logo2,PICTO:site.assets.picto,
