@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-27 20:20 — Chiffres clés animés et en-tête des jeux
+- Auteur : Claude
+- Modification : choix de l'utilisateur (cartes « avec les joueurs » et en-tête « bande verticale »). Image de Phoenix pour VALORANT.
+- Fichiers : `js/chiffres.js`, `js/games.js`, `js/pages.js`, `js/boot.js`, `css/home.css`, `css/pages.css`, `data/site.json`, `images/headers/valorant.webp`, `service-worker.js`, `CLAUDE.md`
+- Vérification : navigateur local, ordinateur et mobile. Pas testé en ligne.
+
 ### 2026-12-27 14:47 — News et vidéos : design « coupe maillot »
 - Auteur : Claude
 - Modification : design B choisi par l'utilisateur ; cartes de même taille ; flèches et balayage calés sur les cartes.
