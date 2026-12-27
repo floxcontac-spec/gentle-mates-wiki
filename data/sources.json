@@ -7,10 +7,17 @@
     "pandascore": {
       "enabled": true,
       "teams": [
-        {"slug": "valorant", "game": "VALORANT", "team_id": null, "name": "Gentle Mates"},
-        {"slug": "rocket-league", "game": "Rocket League", "team_id": null, "name": "Gentle Mates"},
-        {"slug": "call-of-duty", "game": "Call of Duty", "team_id": null, "name": "Paris Gentle Mates"}
+        {"slug": "valorant", "game": "VALORANT", "team_id": 133115, "name": "Gentle Mates"},
+        {"slug": "rocket-league", "game": "Rocket League", "team_id": 134452, "name": "Gentle Mates"},
+        {"slug": "call-of-duty", "game": "Call of Duty", "team_id": 137632, "name": "Paris Gentle Mates"},
+        {"slug": "valorant-game-changers", "game": "VALORANT Game Changers", "team_id": 137995, "name": "Gentle Mates GC"},
+        {"slug": "call-of-duty-academy", "game": "Call of Duty Academy", "team_id": 139666, "name": "Gentle Green"},
+        {"slug": "call-of-duty-academy", "game": "Call of Duty Academy", "team_id": 139665, "name": "Gentle Pink"}
       ]
+    },
+    "liquipedia": {
+      "enabled": true,
+      "jeux": ["fortnite", "teamfight-tactics", "fighting-games", "age-of-empires-iv", "call-of-duty-warzone"]
     }
   },
   "feeds": {
