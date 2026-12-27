@@ -10,6 +10,12 @@ Règles de tenue : voir `CLAUDE.md`. Heures de Paris.
 
 ## Modifications
 
+### 2026-12-27 01:53 — Fil d'Ariane, logos d'équipes, jeux arrêtés, jeux de l'accueil
+- Auteur : Claude
+- Modification : demande de l'utilisateur. Fil d'Ariane retiré ; logos des anciennes équipes via `data/equipes.json` ; dernier roster affiché sur LoL et CS2 ; Call of Duty à la place de Game Changers sur l'accueil.
+- Fichiers : `js/core.js`, `js/players.js`, `js/games.js`, `js/pages.js`, `js/boot.js`, `css/players.css`, `data/equipes.json`, `service-worker.js`, `CLAUDE.md`
+- Vérification : validation et pages dans un navigateur local. Pas testé en ligne.
+
 ### 2026-12-27 00:41 — Logo du wiki : écran de chargement, favicon et PWA
 - Auteur : Claude
 - Modification : demande de l'utilisateur. Cœur du logo déplacé sur le premier i ; écran de chargement ; favicon ; installation sur l'écran d'accueil et mode hors connexion.
