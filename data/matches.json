@@ -1,4 +1,85 @@
 {
   "manual": [],
-  "auto": []
+  "auto": [
+    {
+      "id": "pandascore:1885058",
+      "source": "pandascore",
+      "game": "VALORANT",
+      "slug": "valorant",
+      "teams": ["Mix My Miks", "Gentle Mates"],
+      "start": "2027-01-14T16:00:00+00:00",
+      "comp": "VCT · EMEA Kickoff 2027",
+      "url": "https://www.twitch.tv/valorant_emea"
+    },
+    {
+      "id": "pandascore:1845238",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates", "FaZe Vegas"],
+      "start": "2027-01-15T19:00:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
+      "id": "pandascore:1845243",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates", "Carolina Royal Ravens"],
+      "start": "2027-01-16T22:00:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
+      "id": "pandascore:1845256",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates", "Los Angeles Thieves"],
+      "start": "2027-01-24T19:00:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
+      "id": "pandascore:1845259",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates", "OpTic Texas"],
+      "start": "2027-01-29T19:00:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
+      "id": "pandascore:1845266",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates", "M80 Boston"],
+      "start": "2027-02-01T19:00:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
+      "id": "pandascore:1845271",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates", "Miami Heretics"],
+      "start": "2027-02-05T20:30:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
+      "id": "pandascore:1845273",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Vancouver Surge", "Paris Gentle Mates"],
+      "start": "2027-02-06T19:00:00+00:00",
+      "comp": "Call of Duty League · Major 1 Qualifiers 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    }
+  ]
 }
