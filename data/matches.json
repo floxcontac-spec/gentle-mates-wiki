@@ -2,6 +2,18 @@
   "manual": [],
   "auto": [
     {
+      "id": "liquipedia:fortnite:Myke/Winter Rivals/Orgs and Nations",
+      "source": "liquipedia",
+      "game": "Fortnite",
+      "slug": "fortnite",
+      "teams": ["Akiira", "Gentle Mates", "Rax"],
+      "start": "2026-12-27T00:00:00+01:00",
+      "end": "2027-01-03T23:59:00+01:00",
+      "allday": true,
+      "comp": "Myke Winter Rivals - Orgs and Nations",
+      "url": "https://liquipedia.net/fortnite/Myke/Winter_Rivals/Orgs_and_Nations"
+    },
+    {
       "id": "pandascore:1885058",
       "source": "pandascore",
       "game": "VALORANT",
