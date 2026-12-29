@@ -14,6 +14,16 @@
       "url": "https://liquipedia.net/fortnite/Myke/Winter_Rivals/Orgs_and_Nations"
     },
     {
+      "id": "pandascore:1903018",
+      "source": "pandascore",
+      "game": "Call of Duty",
+      "slug": "call-of-duty",
+      "teams": ["Paris Gentle Mates"],
+      "start": "2027-01-09T22:00:00+00:00",
+      "comp": "Call of Duty League · Stage 2 Minor 2027",
+      "url": "https://www.twitch.tv/callofduty_esports"
+    },
+    {
       "id": "pandascore:1885058",
       "source": "pandascore",
       "game": "VALORANT",
